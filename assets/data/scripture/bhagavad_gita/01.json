@@ -1,0 +1,1131 @@
+[
+  {
+    "id": "bhagavad_gita_1_1",
+    "categoryId": "bhagavad_gita",
+    "title": "The Blind King's Question",
+    "subtitle": "Chapter 1, Verse 1",
+    "order": 1,
+    "position": {
+      "workId": "bhagavad_gita",
+      "chapter": 1,
+      "verse": "1",
+      "speaker": "Dhritarashtra"
+    },
+    "tags": [
+      "dharmakshetra",
+      "kurukshetra",
+      "opening"
+    ],
+    "translations": {
+      "sanskrit": "धृतराष्ट्र उवाच ।\nधर्मक्षेत्रे कुरुक्षेत्रे समवेता युयुत्सवः ।\nमामकाः पाण्डवाश्चैव किमकुर्वत सञ्जय ॥१॥",
+      "transliteration": "dhṛtarāṣṭra uvāca |\ndharmakṣetre kurukṣetre samavetā yuyutsavaḥ |\nmāmakāḥ pāṇḍavāścaiva kimakurvata sañjaya ||1||",
+      "hindiMeaning": "धृतराष्ट्र ने कहा — हे संजय! धर्मभूमि कुरुक्षेत्र में युद्ध की इच्छा से इकट्ठे हुए मेरे और पाण्डु के पुत्रों ने क्या किया?\n\nभाव: पूरी गीता में धृतराष्ट्र यही एक बार बोलते हैं, और इसी एक वाक्य में उनका सारा दोष खुल जाता है — 'मेरे' और 'पाण्डु के'। भतीजे भी अपने ही थे, पर उन्होंने दो कर दिया। युद्ध यहीं से शुरू होता है, कुरुक्षेत्र में नहीं।",
+      "gujaratiMeaning": "ધૃતરાષ્ટ્રે કહ્યું — હે સંજય! ધર્મભૂમિ કુરુક્ષેત્રમાં યુદ્ધની ઇચ્છાથી એકઠા થયેલા મારા અને પાંડુના પુત્રોએ શું કર્યું?\n\nભાવાર્થ: આખી ગીતામાં ધૃતરાષ્ટ્ર આ એક જ વાર બોલે છે, અને આ એક જ વાક્યમાં તેમનો આખો દોષ ઊઘડી જાય છે — 'મારા' અને 'પાંડુના'. ભત્રીજા પણ પોતાના જ હતા, પણ તેમણે બે કરી નાખ્યા. યુદ્ધ અહીંથી શરૂ થાય છે, કુરુક્ષેત્રમાં નહીં."
+    }
+  },
+  {
+    "id": "bhagavad_gita_1_2",
+    "categoryId": "bhagavad_gita",
+    "title": "Duryodhana Goes to His Teacher",
+    "subtitle": "Chapter 1, Verse 2",
+    "order": 2,
+    "position": {
+      "workId": "bhagavad_gita",
+      "chapter": 1,
+      "verse": "2",
+      "speaker": "Sanjaya"
+    },
+    "tags": [
+      "duryodhana",
+      "drona",
+      "sanjaya"
+    ],
+    "translations": {
+      "sanskrit": "सञ्जय उवाच ।\nदृष्ट्वा तु पाण्डवानीकं व्यूढं दुर्योधनस्तदा ।\nआचार्यमुपसङ्गम्य राजा वचनमब्रवीत् ॥२॥",
+      "transliteration": "sañjaya uvāca |\ndṛṣṭvā tu pāṇḍavānīkaṁ vyūḍhaṁ duryodhanastadā |\nācāryamupasaṅgamya rājā vacanamabravīt ||2||",
+      "hindiMeaning": "संजय ने कहा — पाण्डवों की व्यूह-रचना में खड़ी सेना देखकर राजा दुर्योधन आचार्य द्रोण के पास जाकर यह वचन बोला।\n\nभाव: ध्यान दीजिए — वह अपने सेनापति भीष्म के पास नहीं, गुरु द्रोण के पास जाता है। और जाता तब है जब शत्रु की सजी सेना देख लेता है। यह आत्मविश्वास की चाल नहीं, भीतर उठे डर की है।",
+      "gujaratiMeaning": "સંજયે કહ્યું — પાંડવોની વ્યૂહરચનામાં ગોઠવાયેલી સેના જોઈને રાજા દુર્યોધન આચાર્ય દ્રોણ પાસે જઈને આ વચન બોલ્યો.\n\nભાવાર્થ: ધ્યાન આપો — તે પોતાના સેનાપતિ ભીષ્મ પાસે નહીં, ગુરુ દ્રોણ પાસે જાય છે. અને જાય છે ત્યારે જ્યારે શત્રુની સજ્જ સેના જોઈ લે છે. આ આત્મવિશ્વાસની ચાલ નથી, અંદર ઊઠેલા ડરની છે."
+    }
+  },
+  {
+    "id": "bhagavad_gita_1_3",
+    "categoryId": "bhagavad_gita",
+    "title": "Behold This Mighty Army",
+    "subtitle": "Chapter 1, Verse 3",
+    "order": 3,
+    "position": {
+      "workId": "bhagavad_gita",
+      "chapter": 1,
+      "verse": "3",
+      "speaker": "Duryodhana"
+    },
+    "tags": [
+      "duryodhana",
+      "drupada",
+      "dhrishtadyumna"
+    ],
+    "translations": {
+      "sanskrit": "पश्यैतां पाण्डुपुत्राणामाचार्य महतीं चमूम् ।\nव्यूढां द्रुपदपुत्रेण तव शिष्येण धीमता ॥३॥",
+      "transliteration": "paśyaitāṁ pāṇḍuputrāṇāmācārya mahatīṁ camūm |\nvyūḍhāṁ drupadaputreṇa tava śiṣyeṇa dhīmatā ||3||",
+      "hindiMeaning": "हे आचार्य! पाण्डु-पुत्रों की इस विशाल सेना को देखिए, जिसे आपके ही बुद्धिमान शिष्य द्रुपद-पुत्र धृष्टद्युम्न ने व्यूह में सजाया है।\n\nभाव: 'आपके ही शिष्य' — यह प्रशंसा नहीं, चुभन है। दुर्योधन गुरु को याद दिला रहा है कि सामने खड़ा सेनापति उन्हीं का सिखाया हुआ है, और उन्हीं को मारने आया है।",
+      "gujaratiMeaning": "હે આચાર્ય! પાંડુપુત્રોની આ વિશાળ સેના જુઓ, જેને આપના જ બુદ્ધિમાન શિષ્ય દ્રુપદપુત્ર ધૃષ્ટદ્યુમ્ને વ્યૂહમાં ગોઠવી છે.\n\nભાવાર્થ: 'આપના જ શિષ્ય' — આ પ્રશંસા નથી, ચૂભન છે. દુર્યોધન ગુરુને યાદ કરાવે છે કે સામે ઊભેલો સેનાપતિ તેમનો જ શીખવેલો છે, અને તેમને જ મારવા આવ્યો છે."
+    }
+  },
+  {
+    "id": "bhagavad_gita_1_4",
+    "categoryId": "bhagavad_gita",
+    "title": "Heroes Equal to Bhima and Arjuna",
+    "subtitle": "Chapter 1, Verse 4",
+    "order": 4,
+    "position": {
+      "workId": "bhagavad_gita",
+      "chapter": 1,
+      "verse": "4",
+      "speaker": "Duryodhana"
+    },
+    "tags": [
+      "warriors",
+      "yuyudhana",
+      "virata",
+      "drupada"
+    ],
+    "translations": {
+      "sanskrit": "अत्र शूरा महेष्वासा भीमार्जुनसमा युधि ।\nयुयुधानो विराटश्च द्रुपदश्च महारथः ॥४॥",
+      "transliteration": "atra śūrā maheṣvāsā bhīmārjunasamā yudhi |\nyuyudhāno virāṭaśca drupadaśca mahārathaḥ ||4||",
+      "hindiMeaning": "इस सेना में भीम और अर्जुन के समान युद्ध करने वाले बड़े-बड़े धनुर्धर शूरवीर हैं — युयुधान (सात्यकि), विराट और महारथी द्रुपद।\n\nभाव: यहाँ से नामों की गिनती शुरू होती है। दुर्योधन शत्रु की शक्ति गिना रहा है — जो कोई निश्चिन्त हो, वह ऐसा नहीं करता।",
+      "gujaratiMeaning": "આ સેનામાં ભીમ અને અર્જુન સમાન યુદ્ધ કરનારા મોટા મોટા ધનુર્ધર શૂરવીરો છે — યુયુધાન (સાત્યકિ), વિરાટ અને મહારથી દ્રુપદ.\n\nભાવાર્થ: અહીંથી નામોની ગણતરી શરૂ થાય છે. દુર્યોધન શત્રુની શક્તિ ગણાવે છે — જે નિશ્ચિંત હોય તે આવું કરતો નથી."
+    }
+  },
+  {
+    "id": "bhagavad_gita_1_5",
+    "categoryId": "bhagavad_gita",
+    "title": "Dhrishtaketu, Chekitana, Kashiraja",
+    "subtitle": "Chapter 1, Verse 5",
+    "order": 5,
+    "position": {
+      "workId": "bhagavad_gita",
+      "chapter": 1,
+      "verse": "5",
+      "speaker": "Duryodhana"
+    },
+    "tags": [
+      "warriors",
+      "roll call"
+    ],
+    "translations": {
+      "sanskrit": "धृष्टकेतुश्चेकितानः काशिराजश्च वीर्यवान् ।\nपुरुजित्कुन्तिभोजश्च शैब्यश्च नरपुङ्गवः ॥५॥",
+      "transliteration": "dhṛṣṭaketuścekitānaḥ kāśirājaśca vīryavān |\npurujitkuntibhojaśca śaibyaśca narapuṅgavaḥ ||5||",
+      "hindiMeaning": "धृष्टकेतु, चेकितान, पराक्रमी काशिराज, पुरुजित्, कुन्तिभोज और मनुष्यों में श्रेष्ठ शैब्य।\n\nभाव: ये सब वे राजा हैं जिन्होंने पक्ष चुना। महाभारत में तटस्थ रहना भी एक चुनाव था, और अधिकांश ने वह नहीं चुना।",
+      "gujaratiMeaning": "ધૃષ્ટકેતુ, ચેકિતાન, પરાક્રમી કાશીરાજ, પુરુજિત્, કુન્તિભોજ અને મનુષ્યોમાં શ્રેષ્ઠ શૈબ્ય.\n\nભાવાર્થ: આ બધા એ રાજાઓ છે જેમણે પક્ષ પસંદ કર્યો. મહાભારતમાં તટસ્થ રહેવું એ પણ એક પસંદગી હતી, અને મોટા ભાગનાએ તે પસંદ ન કરી."
+    }
+  },
+  {
+    "id": "bhagavad_gita_1_6",
+    "categoryId": "bhagavad_gita",
+    "title": "All of Them Great Chariot-Warriors",
+    "subtitle": "Chapter 1, Verse 6",
+    "order": 6,
+    "position": {
+      "workId": "bhagavad_gita",
+      "chapter": 1,
+      "verse": "6",
+      "speaker": "Duryodhana"
+    },
+    "tags": [
+      "warriors",
+      "abhimanyu",
+      "maharatha"
+    ],
+    "translations": {
+      "sanskrit": "युधामन्युश्च विक्रान्त उत्तमौजाश्च वीर्यवान् ।\nसौभद्रो द्रौपदेयाश्च सर्व एव महारथाः ॥६॥",
+      "transliteration": "yudhāmanyuśca vikrānta uttamaujāśca vīryavān |\nsaubhadro draupadeyāśca sarva eva mahārathāḥ ||6||",
+      "hindiMeaning": "पराक्रमी युधामन्यु, बलवान उत्तमौजा, सुभद्रा-पुत्र अभिमन्यु और द्रौपदी के पुत्र — ये सभी महारथी हैं।\n\nभाव: इस सूची में अभिमन्यु और द्रौपदी के पाँचों पुत्र हैं। युद्ध समाप्त होने तक इनमें से एक भी जीवित नहीं बचेगा। दुर्योधन इन्हें शत्रु गिन रहा है; अठारह दिन बाद ये गिनती शोक की होगी।",
+      "gujaratiMeaning": "પરાક્રમી યુધામન્યુ, બળવાન ઉત્તમૌજા, સુભદ્રાપુત્ર અભિમન્યુ અને દ્રૌપદીના પુત્રો — આ સૌ મહારથી છે.\n\nભાવાર્થ: આ યાદીમાં અભિમન્યુ અને દ્રૌપદીના પાંચેય પુત્રો છે. યુદ્ધ પૂરું થતાં સુધીમાં એમાંથી એક પણ જીવતો નહીં રહે. દુર્યોધન એમને શત્રુ ગણે છે; અઢાર દિવસ પછી આ ગણતરી શોકની હશે."
+    }
+  },
+  {
+    "id": "bhagavad_gita_1_7",
+    "categoryId": "bhagavad_gita",
+    "title": "Now Hear of Ours",
+    "subtitle": "Chapter 1, Verse 7",
+    "order": 7,
+    "position": {
+      "workId": "bhagavad_gita",
+      "chapter": 1,
+      "verse": "7",
+      "speaker": "Duryodhana"
+    },
+    "tags": [
+      "duryodhana",
+      "kaurava commanders"
+    ],
+    "translations": {
+      "sanskrit": "अस्माकं तु विशिष्टा ये तान्निबोध द्विजोत्तम ।\nनायका मम सैन्यस्य संज्ञार्थं तान्ब्रवीमि ते ॥७॥",
+      "transliteration": "asmākaṁ tu viśiṣṭā ye tānnibodha dvijottama |\nnāyakā mama sainyasya saṁjñārthaṁ tānbravīmi te ||7||",
+      "hindiMeaning": "हे द्विजश्रेष्ठ! हमारे पक्ष में जो विशिष्ट योद्धा हैं, उन्हें भी जान लीजिए। आपकी जानकारी के लिए मैं अपनी सेना के नायकों के नाम बताता हूँ।\n\nभाव: 'मम सैन्यस्य' — मेरी सेना। भीष्म सेनापति हैं, पर सेना दुर्योधन की है। यह छोटा-सा शब्द बताता है कि वह किसी को अपने ऊपर नहीं मानता।",
+      "gujaratiMeaning": "હે દ્વિજશ્રેષ્ઠ! અમારા પક્ષમાં જે વિશિષ્ટ યોદ્ધાઓ છે તેમને પણ જાણી લો. આપની જાણ માટે હું મારી સેનાના નાયકોનાં નામ કહું છું.\n\nભાવાર્થ: 'મમ સૈન્યસ્ય' — મારી સેના. ભીષ્મ સેનાપતિ છે, પણ સેના દુર્યોધનની છે. આ નાનકડો શબ્દ કહી દે છે કે તે કોઈને પોતાનાથી ઉપર માનતો નથી."
+    }
+  },
+  {
+    "id": "bhagavad_gita_1_8",
+    "categoryId": "bhagavad_gita",
+    "title": "Bhishma, Karna, Kripa",
+    "subtitle": "Chapter 1, Verse 8",
+    "order": 8,
+    "position": {
+      "workId": "bhagavad_gita",
+      "chapter": 1,
+      "verse": "8",
+      "speaker": "Duryodhana"
+    },
+    "tags": [
+      "bhishma",
+      "karna",
+      "kripa",
+      "ashwatthama"
+    ],
+    "translations": {
+      "sanskrit": "भवान्भीष्मश्च कर्णश्च कृपश्च समितिञ्जयः ।\nअश्वत्थामा विकर्णश्च सौमदत्तिस्तथैव च ॥८॥",
+      "transliteration": "bhavānbhīṣmaśca karṇaśca kṛpaśca samitiñjayaḥ |\naśvatthāmā vikarṇaśca saumadattistathaiva ca ||8||",
+      "hindiMeaning": "आप स्वयं, भीष्म, कर्ण, संग्रामविजयी कृपाचार्य, अश्वत्थामा, विकर्ण तथा सोमदत्त-पुत्र भूरिश्रवा।\n\nभाव: सूची छोटी है और दुर्योधन इसे बड़ा दिखाना चाहता है। जिन्हें वह गिना रहा है, उनमें से कई पाण्डवों से प्रेम करते हैं — भीष्म, द्रोण, कृप, विकर्ण। सेना बड़ी है, मन एक नहीं।",
+      "gujaratiMeaning": "આપ પોતે, ભીષ્મ, કર્ણ, સંગ્રામવિજયી કૃપાચાર્ય, અશ્વત્થામા, વિકર્ણ તથા સોમદત્તપુત્ર ભૂરિશ્રવા.\n\nભાવાર્થ: યાદી નાની છે અને દુર્યોધન તેને મોટી બતાવવા માગે છે. જેમને તે ગણાવે છે તેમાંથી ઘણા પાંડવોને ચાહે છે — ભીષ્મ, દ્રોણ, કૃપ, વિકર્ણ. સેના મોટી છે, મન એક નથી."
+    }
+  },
+  {
+    "id": "bhagavad_gita_1_9",
+    "categoryId": "bhagavad_gita",
+    "title": "Many Who Will Give Their Lives for Me",
+    "subtitle": "Chapter 1, Verse 9",
+    "order": 9,
+    "position": {
+      "workId": "bhagavad_gita",
+      "chapter": 1,
+      "verse": "9",
+      "speaker": "Duryodhana"
+    },
+    "tags": [
+      "loyalty",
+      "warriors"
+    ],
+    "translations": {
+      "sanskrit": "अन्ये च बहवः शूरा मदर्थे त्यक्तजीविताः ।\nनानाशस्त्रप्रहरणाः सर्वे युद्धविशारदाः ॥९॥",
+      "transliteration": "anye ca bahavaḥ śūrā madarthe tyaktajīvitāḥ |\nnānāśastrapraharaṇāḥ sarve yuddhaviśāradāḥ ||9||",
+      "hindiMeaning": "और भी बहुत-से शूरवीर हैं जिन्होंने मेरे लिए अपना जीवन त्याग दिया है, जो अनेक प्रकार के अस्त्र-शस्त्र चलाने वाले और युद्ध में निपुण हैं।\n\nभाव: 'मेरे लिए जीवन त्याग दिया' — दुर्योधन इसे अपनी उपलब्धि की तरह कहता है। जो सचमुच अपने लोगों को गिनता है, वह ऐसे नहीं गिनता।",
+      "gujaratiMeaning": "બીજા પણ ઘણા શૂરવીરો છે જેમણે મારા માટે પોતાનું જીવન ત્યજી દીધું છે, જે અનેક પ્રકારનાં અસ્ત્ર-શસ્ત્ર ચલાવનારા અને યુદ્ધમાં નિપુણ છે.\n\nભાવાર્થ: 'મારા માટે જીવન ત્યજી દીધું' — દુર્યોધન એને પોતાની સિદ્ધિની જેમ કહે છે. જે ખરેખર પોતાના લોકોને ગણે છે તે આમ ગણતો નથી."
+    }
+  },
+  {
+    "id": "bhagavad_gita_1_10",
+    "categoryId": "bhagavad_gita",
+    "title": "Our Strength, and Theirs",
+    "subtitle": "Chapter 1, Verse 10",
+    "order": 10,
+    "position": {
+      "workId": "bhagavad_gita",
+      "chapter": 1,
+      "verse": "10",
+      "speaker": "Duryodhana"
+    },
+    "tags": [
+      "bhishma",
+      "bhima",
+      "doubt"
+    ],
+    "translations": {
+      "sanskrit": "अपर्याप्तं तदस्माकं बलं भीष्माभिरक्षितम् ।\nपर्याप्तं त्विदमेतेषां बलं भीमाभिरक्षितम् ॥१०॥",
+      "transliteration": "aparyāptaṁ tadasmākaṁ balaṁ bhīṣmābhirakṣitam |\nparyāptaṁ tvidameteṣāṁ balaṁ bhīmābhirakṣitam ||10||",
+      "hindiMeaning": "भीष्म द्वारा रक्षित हमारी यह सेना अपर्याप्त है, जबकि भीम द्वारा रक्षित उनकी यह सेना पर्याप्त है।\n\nभाव: गीता का सबसे बहस-तलब श्लोक। कुछ टीकाकार 'अपर्याप्त' का अर्थ 'असीम' लेते हैं। पर सीधा अर्थ वही है जो पढ़ने में आता है — दुर्योधन डरा हुआ है, और गुरु के सामने अनजाने में सच बोल गया।",
+      "gujaratiMeaning": "ભીષ્મ દ્વારા રક્ષિત અમારી આ સેના અપર્યાપ્ત છે, જ્યારે ભીમ દ્વારા રક્ષિત તેમની આ સેના પર્યાપ્ત છે.\n\nભાવાર્થ: ગીતાનો સૌથી ચર્ચાસ્પદ શ્લોક. કેટલાક ટીકાકારો 'અપર્યાપ્ત'નો અર્થ 'અસીમ' લે છે. પણ સીધો અર્થ એ જ છે જે વાંચવામાં આવે છે — દુર્યોધન ડરેલો છે, અને ગુરુ સામે અજાણતાં સાચું બોલી ગયો."
+    }
+  },
+  {
+    "id": "bhagavad_gita_1_11",
+    "categoryId": "bhagavad_gita",
+    "title": "Guard Bhishma, All of You",
+    "subtitle": "Chapter 1, Verse 11",
+    "order": 11,
+    "position": {
+      "workId": "bhagavad_gita",
+      "chapter": 1,
+      "verse": "11",
+      "speaker": "Duryodhana"
+    },
+    "tags": [
+      "bhishma",
+      "strategy"
+    ],
+    "translations": {
+      "sanskrit": "अयनेषु च सर्वेषु यथाभागमवस्थिताः ।\nभीष्ममेवाभिरक्षन्तु भवन्तः सर्व एव हि ॥११॥",
+      "transliteration": "ayaneṣu ca sarveṣu yathābhāgamavasthitāḥ |\nbhīṣmamevābhirakṣantu bhavantaḥ sarva eva hi ||11||",
+      "hindiMeaning": "इसलिए आप सब अपने-अपने मोर्चे पर, अपनी-अपनी जगह पर स्थित रहते हुए, सब ओर से केवल भीष्म की ही रक्षा करें।\n\nभाव: अभी-अभी उसने कहा था कि भीष्म-रक्षित सेना अपर्याप्त है; अब कहता है सब मिलकर भीष्म की रक्षा करो। डर की भाषा ऐसी ही होती है — अपने ही वाक्य से उलट जाती है।",
+      "gujaratiMeaning": "તેથી આપ સૌ પોતપોતાના મોરચે, પોતપોતાની જગ્યાએ સ્થિત રહીને, ચારે બાજુથી કેવળ ભીષ્મની જ રક્ષા કરો.\n\nભાવાર્થ: હમણાં જ તેણે કહ્યું કે ભીષ્મરક્ષિત સેના અપર્યાપ્ત છે; હવે કહે છે સૌ મળીને ભીષ્મની રક્ષા કરો. ડરની ભાષા આવી જ હોય છે — પોતાના જ વાક્યથી ઊલટી પડે છે."
+    }
+  },
+  {
+    "id": "bhagavad_gita_1_12",
+    "categoryId": "bhagavad_gita",
+    "title": "The Grandsire's Lion-Roar",
+    "subtitle": "Chapter 1, Verse 12",
+    "order": 12,
+    "position": {
+      "workId": "bhagavad_gita",
+      "chapter": 1,
+      "verse": "12",
+      "speaker": "Sanjaya"
+    },
+    "tags": [
+      "bhishma",
+      "conch",
+      "battle begins"
+    ],
+    "translations": {
+      "sanskrit": "तस्य सञ्जनयन्हर्षं कुरुवृद्धः पितामहः ।\nसिंहनादं विनद्योच्चैः शङ्खं दध्मौ प्रतापवान् ॥१२॥",
+      "transliteration": "tasya sañjanayanharṣaṁ kuruvṛddhaḥ pitāmahaḥ |\nsiṁhanādaṁ vinadyoccaiḥ śaṅkhaṁ dadhmau pratāpavān ||12||",
+      "hindiMeaning": "तब कुरुवंश के वृद्ध, प्रतापी पितामह भीष्म ने दुर्योधन के हृदय में हर्ष उत्पन्न करते हुए उच्च स्वर में सिंह के समान गर्जना करके शंख बजाया।\n\nभाव: भीष्म बोलते नहीं, शंख बजाते हैं। जो कहा जा सकता था वह कहने योग्य नहीं था — वे उस पक्ष से लड़ रहे हैं जिसे वे गलत जानते हैं। शंख उत्तर भी है और चुप्पी भी।",
+      "gujaratiMeaning": "ત્યારે કુરુવંશના વૃદ્ધ, પ્રતાપી પિતામહ ભીષ્મે દુર્યોધનના હૃદયમાં હર્ષ ઉપજાવતાં ઊંચા સ્વરે સિંહ સમાન ગર્જના કરીને શંખ વગાડ્યો.\n\nભાવાર્થ: ભીષ્મ બોલતા નથી, શંખ વગાડે છે. જે કહી શકાય તેમ હતું તે કહેવા યોગ્ય નહોતું — તેઓ એ પક્ષે લડે છે જેને તેઓ ખોટો જાણે છે. શંખ ઉત્તર પણ છે અને મૌન પણ."
+    }
+  },
+  {
+    "id": "bhagavad_gita_1_13",
+    "categoryId": "bhagavad_gita",
+    "title": "A Tumultuous Uproar",
+    "subtitle": "Chapter 1, Verse 13",
+    "order": 13,
+    "position": {
+      "workId": "bhagavad_gita",
+      "chapter": 1,
+      "verse": "13",
+      "speaker": "Sanjaya"
+    },
+    "tags": [
+      "conch",
+      "drums",
+      "sound"
+    ],
+    "translations": {
+      "sanskrit": "ततः शङ्खाश्च भेर्यश्च पणवानकगोमुखाः ।\nसहसैवाभ्यहन्यन्त स शब्दस्तुमुलोऽभवत् ॥१३॥",
+      "transliteration": "tataḥ śaṅkhāśca bheryaśca paṇavānakagomukhāḥ |\nsahasaivābhyahanyanta sa śabdastumulo'bhavat ||13||",
+      "hindiMeaning": "इसके बाद शंख, नगाड़े, ढोल, मृदंग और नरसिंघे एक साथ बज उठे, और वह शब्द बड़ा भयंकर हुआ।\n\nभाव: यही युद्ध की असली घोषणा है — शब्दों की नहीं, ध्वनि की। इसके बाद पीछे लौटना किसी के हाथ में नहीं रहा।",
+      "gujaratiMeaning": "ત્યાર પછી શંખ, નગારાં, ઢોલ, મૃદંગ અને રણશિંગાં એકસાથે વાગી ઊઠ્યાં, અને તે ધ્વનિ ભયંકર બન્યો.\n\nભાવાર્થ: આ જ યુદ્ધની ખરી ઘોષણા છે — શબ્દોની નહીં, ધ્વનિની. એ પછી પાછા ફરવું કોઈના હાથમાં ન રહ્યું."
+    }
+  },
+  {
+    "id": "bhagavad_gita_1_14",
+    "categoryId": "bhagavad_gita",
+    "title": "Krishna and Arjuna Blow Their Conches",
+    "subtitle": "Chapter 1, Verse 14",
+    "order": 14,
+    "position": {
+      "workId": "bhagavad_gita",
+      "chapter": 1,
+      "verse": "14",
+      "speaker": "Sanjaya"
+    },
+    "tags": [
+      "krishna",
+      "arjuna",
+      "chariot",
+      "conch"
+    ],
+    "translations": {
+      "sanskrit": "ततः श्वेतैर्हयैर्युक्ते महति स्यन्दने स्थितौ ।\nमाधवः पाण्डवश्चैव दिव्यौ शङ्खौ प्रदध्मतुः ॥१४॥",
+      "transliteration": "tataḥ śvetairhayairyukte mahati syandane sthitau |\nmādhavaḥ pāṇḍavaścaiva divyau śaṅkhau pradadhmatuḥ ||14||",
+      "hindiMeaning": "इसके बाद सफेद घोड़ों से जुते हुए विशाल रथ पर बैठे हुए श्रीकृष्ण और अर्जुन ने भी अपने दिव्य शंख बजाए।\n\nभाव: दोनों एक ही रथ पर हैं — एक हाँकने वाला, एक लड़ने वाला। पूरी गीता इसी रथ पर कही जाएगी, और यह पहली बार है जब हम उसे देखते हैं।",
+      "gujaratiMeaning": "ત્યાર પછી સફેદ ઘોડા જોડેલા વિશાળ રથ પર બેઠેલા શ્રીકૃષ્ણ અને અર્જુને પણ પોતાના દિવ્ય શંખ વગાડ્યા.\n\nભાવાર્થ: બંને એક જ રથ પર છે — એક હાંકનારો, એક લડનારો. આખી ગીતા આ જ રથ પર કહેવાશે, અને આ પહેલી વાર છે જ્યારે આપણે તેને જોઈએ છીએ."
+    }
+  },
+  {
+    "id": "bhagavad_gita_1_15",
+    "categoryId": "bhagavad_gita",
+    "title": "Panchajanya, Devadatta, Paundra",
+    "subtitle": "Chapter 1, Verse 15",
+    "order": 15,
+    "position": {
+      "workId": "bhagavad_gita",
+      "chapter": 1,
+      "verse": "15",
+      "speaker": "Sanjaya"
+    },
+    "tags": [
+      "panchajanya",
+      "devadatta",
+      "bhima",
+      "conch"
+    ],
+    "translations": {
+      "sanskrit": "पाञ्चजन्यं हृषीकेशो देवदत्तं धनञ्जयः ।\nपौण्ड्रं दध्मौ महाशङ्खं भीमकर्मा वृकोदरः ॥१५॥",
+      "transliteration": "pāñcajanyaṁ hṛṣīkeśo devadattaṁ dhanañjayaḥ |\npauṇḍraṁ dadhmau mahāśaṅkhaṁ bhīmakarmā vṛkodaraḥ ||15||",
+      "hindiMeaning": "हृषीकेश श्रीकृष्ण ने पाञ्चजन्य, धनञ्जय अर्जुन ने देवदत्त, और भयानक कर्म करने वाले भीम ने पौण्ड्र नामक महाशंख बजाया।\n\nभाव: शंखों के नाम हैं, जैसे व्यक्तियों के होते हैं। इस परम्परा में शस्त्र और वाद्य अनाम वस्तुएँ नहीं, अपने इतिहास वाले साथी हैं।",
+      "gujaratiMeaning": "હૃષીકેશ શ્રીકૃષ્ણે પાંચજન્ય, ધનંજય અર્જુને દેવદત્ત, અને ભયાનક કર્મ કરનારા ભીમે પૌણ્ડ્ર નામનો મહાશંખ વગાડ્યો.\n\nભાવાર્થ: શંખોનાં નામ છે, જેમ વ્યક્તિઓનાં હોય છે. આ પરંપરામાં શસ્ત્ર અને વાદ્ય અનામી વસ્તુઓ નથી, પોતાનો ઇતિહાસ ધરાવતા સાથી છે."
+    }
+  },
+  {
+    "id": "bhagavad_gita_1_16",
+    "categoryId": "bhagavad_gita",
+    "title": "Yudhishthira, Nakula and Sahadeva",
+    "subtitle": "Chapter 1, Verse 16",
+    "order": 16,
+    "position": {
+      "workId": "bhagavad_gita",
+      "chapter": 1,
+      "verse": "16",
+      "speaker": "Sanjaya"
+    },
+    "tags": [
+      "yudhishthira",
+      "nakula",
+      "sahadeva",
+      "conch"
+    ],
+    "translations": {
+      "sanskrit": "अनन्तविजयं राजा कुन्तीपुत्रो युधिष्ठिरः ।\nनकुलः सहदेवश्च सुघोषमणिपुष्पकौ ॥१६॥",
+      "transliteration": "anantavijayaṁ rājā kuntīputro yudhiṣṭhiraḥ |\nnakulaḥ sahadevaśca sughoṣamaṇipuṣpakau ||16||",
+      "hindiMeaning": "कुन्तीपुत्र राजा युधिष्ठिर ने अनन्तविजय, तथा नकुल और सहदेव ने क्रमशः सुघोष और मणिपुष्पक नामक शंख बजाए।\n\nभाव: 'अनन्तविजय' — अन्तहीन विजय। जिसका शंख यह नाम रखता है, वही अठारह दिन बाद जीतकर भी हार-सा महसूस करेगा।",
+      "gujaratiMeaning": "કુન્તીપુત્ર રાજા યુધિષ્ઠિરે અનંતવિજય, તથા નકુલ અને સહદેવે અનુક્રમે સુઘોષ અને મણિપુષ્પક નામના શંખ વગાડ્યા.\n\nભાવાર્થ: 'અનંતવિજય' — અંતહીન વિજય. જેના શંખનું આ નામ છે, તે જ અઢાર દિવસ પછી જીતીને પણ હાર્યા જેવું અનુભવશે."
+    }
+  },
+  {
+    "id": "bhagavad_gita_1_17",
+    "categoryId": "bhagavad_gita",
+    "title": "Kashiraja, Shikhandi, Dhrishtadyumna",
+    "subtitle": "Chapter 1, Verse 17",
+    "order": 17,
+    "position": {
+      "workId": "bhagavad_gita",
+      "chapter": 1,
+      "verse": "17",
+      "speaker": "Sanjaya"
+    },
+    "tags": [
+      "shikhandi",
+      "dhrishtadyumna",
+      "satyaki"
+    ],
+    "translations": {
+      "sanskrit": "काश्यश्च परमेष्वासः शिखण्डी च महारथः ।\nधृष्टद्युम्नो विराटश्च सात्यकिश्चापराजितः ॥१७॥",
+      "transliteration": "kāśyaśca parameṣvāsaḥ śikhaṇḍī ca mahārathaḥ |\ndhṛṣṭadyumno virāṭaśca sātyakiścāparājitaḥ ||17||",
+      "hindiMeaning": "श्रेष्ठ धनुर्धर काशिराज, महारथी शिखण्डी, धृष्टद्युम्न, विराट और अजेय सात्यकि —\n\nभाव: शिखण्डी का नाम यहाँ बिना टिप्पणी के आता है। भीष्म उन पर शस्त्र नहीं उठाएँगे, और यही उनकी मृत्यु का द्वार बनेगा। कथा जानने वाले के लिए यह नाम अपने आप में एक चेतावनी है।",
+      "gujaratiMeaning": "શ્રેષ્ઠ ધનુર્ધર કાશીરાજ, મહારથી શિખંડી, ધૃષ્ટદ્યુમ્ન, વિરાટ અને અજેય સાત્યકિ —\n\nભાવાર્થ: શિખંડીનું નામ અહીં કોઈ ટિપ્પણી વિના આવે છે. ભીષ્મ તેમના પર શસ્ત્ર નહીં ઉઠાવે, અને એ જ તેમના મૃત્યુનું દ્વાર બનશે. કથા જાણનારા માટે આ નામ પોતે જ એક ચેતવણી છે."
+    }
+  },
+  {
+    "id": "bhagavad_gita_1_18",
+    "categoryId": "bhagavad_gita",
+    "title": "Each Blew His Own Conch",
+    "subtitle": "Chapter 1, Verse 18",
+    "order": 18,
+    "position": {
+      "workId": "bhagavad_gita",
+      "chapter": 1,
+      "verse": "18",
+      "speaker": "Sanjaya"
+    },
+    "tags": [
+      "drupada",
+      "abhimanyu",
+      "conch"
+    ],
+    "translations": {
+      "sanskrit": "द्रुपदो द्रौपदेयाश्च सर्वशः पृथिवीपते ।\nसौभद्रश्च महाबाहुः शङ्खान्दध्मुः पृथक्पृथक् ॥१८॥",
+      "transliteration": "drupado draupadeyāśca sarvaśaḥ pṛthivīpate |\nsaubhadraśca mahābāhuḥ śaṅkhāndadhmuḥ pṛthakpṛthak ||18||",
+      "hindiMeaning": "हे राजन्! द्रुपद, द्रौपदी के पाँचों पुत्र और महाबाहु अभिमन्यु — इन सबने अलग-अलग अपने-अपने शंख बजाए।\n\nभाव: 'पृथक्-पृथक्' — हर एक ने अपना। यह सामूहिक गर्जना नहीं, नामों की गिनती है, और संजय हर नाम अंधे राजा के कानों में रख रहे हैं।",
+      "gujaratiMeaning": "હે રાજન્! દ્રુપદ, દ્રૌપદીના પાંચેય પુત્રો અને મહાબાહુ અભિમન્યુ — આ સૌએ અલગ અલગ પોતપોતાના શંખ વગાડ્યા.\n\nભાવાર્થ: 'પૃથક્-પૃથક્' — દરેકે પોતાનો. આ સામૂહિક ગર્જના નથી, નામોની ગણતરી છે, અને સંજય દરેક નામ અંધ રાજાના કાનમાં મૂકે છે."
+    }
+  },
+  {
+    "id": "bhagavad_gita_1_19",
+    "categoryId": "bhagavad_gita",
+    "title": "The Sound That Tore Their Hearts",
+    "subtitle": "Chapter 1, Verse 19",
+    "order": 19,
+    "position": {
+      "workId": "bhagavad_gita",
+      "chapter": 1,
+      "verse": "19",
+      "speaker": "Sanjaya"
+    },
+    "tags": [
+      "sound",
+      "fear",
+      "kauravas"
+    ],
+    "translations": {
+      "sanskrit": "स घोषो धार्तराष्ट्राणां हृदयानि व्यदारयत् ।\nनभश्च पृथिवीं चैव तुमुलोऽभ्यनुनादयन् ॥१९॥",
+      "transliteration": "sa ghoṣo dhārtarāṣṭrāṇāṁ hṛdayāni vyadārayat |\nnabhaśca pṛthivīṁ caiva tumulo'bhyanunādayan ||19||",
+      "hindiMeaning": "आकाश और पृथ्वी को गुँजा देने वाले उस भयंकर शब्द ने धृतराष्ट्र-पुत्रों के हृदय चीर डाले।\n\nभाव: संजय यह अंधे पिता से कह रहे हैं, जिसके सौ पुत्र वहाँ खड़े हैं। पहली चोट शस्त्र की नहीं, ध्वनि की है — और वह हृदय पर पड़ी है।",
+      "gujaratiMeaning": "આકાશ અને પૃથ્વીને ગજવી દેનારા એ ભયંકર નાદે ધૃતરાષ્ટ્રપુત્રોનાં હૃદય ચીરી નાખ્યાં.\n\nભાવાર્થ: સંજય આ અંધ પિતાને કહે છે, જેના સો પુત્રો ત્યાં ઊભા છે. પહેલો ઘા શસ્ત્રનો નહીં, ધ્વનિનો છે — અને તે હૃદય પર પડ્યો છે."
+    }
+  },
+  {
+    "id": "bhagavad_gita_1_20",
+    "categoryId": "bhagavad_gita",
+    "title": "Arjuna Lifts His Bow",
+    "subtitle": "Chapter 1, Verse 20",
+    "order": 20,
+    "position": {
+      "workId": "bhagavad_gita",
+      "chapter": 1,
+      "verse": "20",
+      "speaker": "Sanjaya"
+    },
+    "tags": [
+      "arjuna",
+      "hanuman banner",
+      "gandiva"
+    ],
+    "translations": {
+      "sanskrit": "अथ व्यवस्थितान्दृष्ट्वा धार्तराष्ट्रान्कपिध्वजः ।\nप्रवृत्ते शस्त्रसम्पाते धनुरुद्यम्य पाण्डवः ॥२०॥",
+      "transliteration": "atha vyavasthitāndṛṣṭvā dhārtarāṣṭrānkapidhvajaḥ |\npravṛtte śastrasampāte dhanurudyamya pāṇḍavaḥ ||20||",
+      "hindiMeaning": "हे राजन्! तब कपिध्वज अर्जुन ने धृतराष्ट्र-पुत्रों को व्यवस्थित खड़ा देखकर, शस्त्र चलने ही वाले थे, अपना धनुष उठाया।\n\nभाव: 'कपिध्वज' — जिसकी ध्वजा पर हनुमान हैं। अर्जुन का रथ अकेला नहीं है, न ऊपर, न भीतर। यह वही धनुष है जो नौ श्लोक बाद हाथ से गिर जाएगा।",
+      "gujaratiMeaning": "હે રાજન્! ત્યારે કપિધ્વજ અર્જુને ધૃતરાષ્ટ્રપુત્રોને વ્યવસ્થિત ઊભેલા જોઈને, શસ્ત્રો ચાલવાની તૈયારીમાં જ, પોતાનું ધનુષ ઉઠાવ્યું.\n\nભાવાર્થ: 'કપિધ્વજ' — જેની ધ્વજા પર હનુમાન છે. અર્જુનનો રથ એકલો નથી, ન ઉપર, ન અંદર. આ એ જ ધનુષ છે જે નવ શ્લોક પછી હાથમાંથી પડી જશે."
+    }
+  },
+  {
+    "id": "bhagavad_gita_1_21",
+    "categoryId": "bhagavad_gita",
+    "title": "Place My Chariot Between the Two Armies",
+    "subtitle": "Chapter 1, Verse 21",
+    "order": 21,
+    "position": {
+      "workId": "bhagavad_gita",
+      "chapter": 1,
+      "verse": "21",
+      "speaker": "Arjuna"
+    },
+    "tags": [
+      "arjuna",
+      "chariot",
+      "famous"
+    ],
+    "translations": {
+      "sanskrit": "हृषीकेशं तदा वाक्यमिदमाह महीपते ।\nअर्जुन उवाच ।\nसेनयोरुभयोर्मध्ये रथं स्थापय मेऽच्युत ॥२१॥",
+      "transliteration": "hṛṣīkeśaṁ tadā vākyamidamāha mahīpate |\narjuna uvāca |\nsenayorubhayormadhye rathaṁ sthāpaya me'cyuta ||21||",
+      "hindiMeaning": "हे राजन्! उस समय अर्जुन ने हृषीकेश से यह वचन कहा — अर्जुन बोले: हे अच्युत! मेरे रथ को दोनों सेनाओं के बीच में खड़ा कीजिए।\n\nभाव: गीता में अर्जुन का पहला वाक्य एक आज्ञा है, और वह भी बहुत आत्मविश्वास से भरी। दोनों सेनाओं के बीच खड़े होना ही उसकी माँग है — और वही जगह उसे तोड़ देगी।",
+      "gujaratiMeaning": "હે રાજન્! તે સમયે અર્જુને હૃષીકેશને આ વચન કહ્યું — અર્જુન બોલ્યા: હે અચ્યુત! મારા રથને બંને સેનાઓની વચ્ચે ઊભો રાખો.\n\nભાવાર્થ: ગીતામાં અર્જુનનું પહેલું વાક્ય એક આજ્ઞા છે, અને તે પણ ખૂબ આત્મવિશ્વાસથી ભરેલી. બંને સેનાઓ વચ્ચે ઊભા રહેવું એ જ તેની માગણી છે — અને એ જ જગ્યા તેને તોડી નાખશે."
+    }
+  },
+  {
+    "id": "bhagavad_gita_1_22",
+    "categoryId": "bhagavad_gita",
+    "title": "Until I Have Looked at Them",
+    "subtitle": "Chapter 1, Verse 22",
+    "order": 22,
+    "position": {
+      "workId": "bhagavad_gita",
+      "chapter": 1,
+      "verse": "22",
+      "speaker": "Arjuna"
+    },
+    "tags": [
+      "arjuna",
+      "seeing"
+    ],
+    "translations": {
+      "sanskrit": "यावदेतान्निरीक्षेऽहं योद्धुकामानवस्थितान् ।\nकैर्मया सह योद्धव्यमस्मिन्रणसमुद्यमे ॥२२॥",
+      "transliteration": "yāvadetānnirīkṣe'haṁ yoddhukāmānavasthitān |\nkairmayā saha yoddhavyamasminraṇasamudyame ||22||",
+      "hindiMeaning": "जब तक मैं युद्ध की इच्छा से खड़े इन योद्धाओं को देख न लूँ कि इस युद्ध के उद्योग में मुझे किन-किन के साथ लड़ना है।\n\nभाव: वह देखना चाहता है — यही उसकी भूल है और यही उसकी महानता। जो न देखे, वह लड़ लेता है। अर्जुन देखेगा, और देखते ही धनुष गिर जाएगा।",
+      "gujaratiMeaning": "જ્યાં સુધી હું યુદ્ધની ઇચ્છાથી ઊભેલા આ યોદ્ધાઓને જોઈ ન લઉં કે આ યુદ્ધના ઉદ્યમમાં મારે કોની કોની સાથે લડવાનું છે.\n\nભાવાર્થ: તે જોવા માગે છે — એ જ તેની ભૂલ છે અને એ જ તેની મહાનતા. જે ન જુએ તે લડી લે છે. અર્જુન જોશે, અને જોતાં જ ધનુષ પડી જશે."
+    }
+  },
+  {
+    "id": "bhagavad_gita_1_23",
+    "categoryId": "bhagavad_gita",
+    "title": "Those Who Have Come to Please a Wicked Mind",
+    "subtitle": "Chapter 1, Verse 23",
+    "order": 23,
+    "position": {
+      "workId": "bhagavad_gita",
+      "chapter": 1,
+      "verse": "23",
+      "speaker": "Arjuna"
+    },
+    "tags": [
+      "arjuna",
+      "duryodhana"
+    ],
+    "translations": {
+      "sanskrit": "योत्स्यमानानवेक्षेऽहं य एतेऽत्र समागताः ।\nधार्तराष्ट्रस्य दुर्बुद्धेर्युद्धे प्रियचिकीर्षवः ॥२३॥",
+      "transliteration": "yotsyamānānavekṣe'haṁ ya ete'tra samāgatāḥ |\ndhārtarāṣṭrasya durbuddheryuddhe priyacikīrṣavaḥ ||23||",
+      "hindiMeaning": "मैं उन युद्ध करने वालों को देखूँ जो यहाँ दुर्बुद्धि दुर्योधन का युद्ध में प्रिय करने की इच्छा से इकट्ठे हुए हैं।\n\nभाव: यह अर्जुन का अन्तिम कठोर वाक्य है। अगले श्लोक में वह उन्हीं लोगों को देखेगा और उन्हें 'दुर्योधन के साथी' नहीं, 'अपने लोग' पाएगा। तीन श्लोकों में पूरा स्वर बदल जाता है।",
+      "gujaratiMeaning": "હું એ યુદ્ધ કરનારાઓને જોઉં જે અહીં દુર્બુદ્ધિ દુર્યોધનનું યુદ્ધમાં પ્રિય કરવાની ઇચ્છાથી એકઠા થયા છે.\n\nભાવાર્થ: આ અર્જુનનું છેલ્લું કઠોર વાક્ય છે. પછીના શ્લોકમાં તે એ જ લોકોને જોશે અને તેમને 'દુર્યોધનના સાથી' નહીં, 'પોતાના લોકો' પામશે. ત્રણ શ્લોકમાં આખો સૂર બદલાઈ જાય છે."
+    }
+  },
+  {
+    "id": "bhagavad_gita_1_24",
+    "categoryId": "bhagavad_gita",
+    "title": "Krishna Drives the Chariot Forward",
+    "subtitle": "Chapter 1, Verse 24",
+    "order": 24,
+    "position": {
+      "workId": "bhagavad_gita",
+      "chapter": 1,
+      "verse": "24",
+      "speaker": "Sanjaya"
+    },
+    "tags": [
+      "krishna",
+      "chariot",
+      "gudakesha"
+    ],
+    "translations": {
+      "sanskrit": "सञ्जय उवाच ।\nएवमुक्तो हृषीकेशो गुडाकेशेन भारत ।\nसेनयोरुभयोर्मध्ये स्थापयित्वा रथोत्तमम् ॥२४॥",
+      "transliteration": "sañjaya uvāca |\nevamukto hṛṣīkeśo guḍākeśena bhārata |\nsenayorubhayormadhye sthāpayitvā rathottamam ||24||",
+      "hindiMeaning": "संजय ने कहा — हे भरतवंशी! गुडाकेश अर्जुन के इस प्रकार कहने पर हृषीकेश श्रीकृष्ण ने उस श्रेष्ठ रथ को दोनों सेनाओं के बीच में खड़ा कर दिया।\n\nभाव: कृष्ण मना नहीं करते। जो सारथी हैं, वे वहीं ले जाते हैं जहाँ कहा जाए — और अर्जुन ने जो जगह माँगी है, वहीं उसे अपना सत्य दिखेगा।",
+      "gujaratiMeaning": "સંજયે કહ્યું — હે ભરતવંશી! ગુડાકેશ અર્જુનના આમ કહેવાથી હૃષીકેશ શ્રીકૃષ્ણે એ શ્રેષ્ઠ રથને બંને સેનાઓની વચ્ચે ઊભો રાખ્યો.\n\nભાવાર્થ: કૃષ્ણ ના પાડતા નથી. જે સારથિ છે તે ત્યાં જ લઈ જાય છે જ્યાં કહેવાય — અને અર્જુને જે જગ્યા માગી છે, ત્યાં જ તેને પોતાનું સત્ય દેખાશે."
+    }
+  },
+  {
+    "id": "bhagavad_gita_1_25",
+    "categoryId": "bhagavad_gita",
+    "title": "Behold These Kurus Gathered",
+    "subtitle": "Chapter 1, Verse 25",
+    "order": 25,
+    "position": {
+      "workId": "bhagavad_gita",
+      "chapter": 1,
+      "verse": "25",
+      "speaker": "Sanjaya"
+    },
+    "tags": [
+      "krishna",
+      "bhishma",
+      "drona",
+      "partha"
+    ],
+    "translations": {
+      "sanskrit": "भीष्मद्रोणप्रमुखतः सर्वेषां च महीक्षिताम् ।\nउवाच पार्थ पश्यैतान्समवेतान्कुरूनिति ॥२५॥",
+      "transliteration": "bhīṣmadroṇapramukhataḥ sarveṣāṁ ca mahīkṣitām |\nuvāca pārtha paśyaitānsamavetānkurūniti ||25||",
+      "hindiMeaning": "भीष्म और द्रोण के सामने तथा सब राजाओं के सामने रथ खड़ा करके श्रीकृष्ण बोले — हे पार्थ! इकट्ठे हुए इन कुरुओं को देख।\n\nभाव: कृष्ण 'शत्रुओं को देख' नहीं कहते, 'कुरुओं को देख' कहते हैं। एक ही शब्द से वे अर्जुन को वही दिखा देते हैं जिससे वह बच रहा था — ये पराए नहीं, अपने कुल के हैं।",
+      "gujaratiMeaning": "ભીષ્મ અને દ્રોણની સામે તથા સર્વ રાજાઓની સામે રથ ઊભો રાખીને શ્રીકૃષ્ણ બોલ્યા — હે પાર્થ! એકઠા થયેલા આ કુરુઓને જો.\n\nભાવાર્થ: કૃષ્ણ 'શત્રુઓને જો' નથી કહેતા, 'કુરુઓને જો' કહે છે. એક જ શબ્દથી તેઓ અર્જુનને એ જ બતાવી દે છે જેનાથી તે બચતો હતો — આ પરાયા નથી, પોતાના કુળના છે."
+    }
+  },
+  {
+    "id": "bhagavad_gita_1_26",
+    "categoryId": "bhagavad_gita",
+    "title": "He Saw Fathers, Grandfathers, Teachers",
+    "subtitle": "Chapter 1, Verse 26",
+    "order": 26,
+    "position": {
+      "workId": "bhagavad_gita",
+      "chapter": 1,
+      "verse": "26",
+      "speaker": "Sanjaya"
+    },
+    "tags": [
+      "arjuna",
+      "kinsmen",
+      "seeing"
+    ],
+    "translations": {
+      "sanskrit": "तत्रापश्यत्स्थितान्पार्थः पितॄनथ पितामहान् ।\nआचार्यान्मातुलान्भ्रातॄन्पुत्रान्पौत्रान्सखींस्तथा ॥२६॥\nश्वशुरान्सुहृदश्चैव सेनयोरुभयोरपि ।",
+      "transliteration": "tatrāpaśyatsthitānpārthaḥ pitṝnatha pitāmahān |\nācāryānmātulānbhrātṝnputrānpautrānsakhīṁstathā ||26||\nśvaśurānsuhṛdaścaiva senayorubhayorapi |",
+      "hindiMeaning": "वहाँ अर्जुन ने दोनों ही सेनाओं में खड़े हुए ताऊ-चाचों को, दादों-परदादों को, गुरुओं को, मामाओं को, भाइयों को, पुत्रों को, पौत्रों को, मित्रों को, श्वसुरों को और सुहृदों को देखा।\n\nभाव: यह गीता का असली मोड़ है। अर्जुन ने सेना नहीं देखी — उसने रिश्ते देखे। और एक बार रिश्ते दिख जाएँ तो सामने खड़ी सेना फिर कभी सेना नहीं रह जाती।",
+      "gujaratiMeaning": "ત્યાં અર્જુને બંને સેનાઓમાં ઊભેલા કાકા-બાપાઓને, દાદા-પરદાદાઓને, ગુરુઓને, મામાઓને, ભાઈઓને, પુત્રોને, પૌત્રોને, મિત્રોને, સસરાઓને અને હિતેચ્છુઓને જોયા.\n\nભાવાર્થ: આ ગીતાનો ખરો વળાંક છે. અર્જુને સેના ન જોઈ — તેણે સંબંધો જોયા. અને એક વાર સંબંધો દેખાઈ જાય પછી સામે ઊભેલી સેના ફરી કદી સેના રહેતી નથી."
+    }
+  },
+  {
+    "id": "bhagavad_gita_1_27",
+    "categoryId": "bhagavad_gita",
+    "title": "Overcome with Deep Compassion",
+    "subtitle": "Chapter 1, Verse 27",
+    "order": 27,
+    "position": {
+      "workId": "bhagavad_gita",
+      "chapter": 1,
+      "verse": "27",
+      "speaker": "Sanjaya"
+    },
+    "tags": [
+      "compassion",
+      "grief",
+      "arjuna"
+    ],
+    "translations": {
+      "sanskrit": "तान्समीक्ष्य स कौन्तेयः सर्वान्बन्धूनवस्थितान् ।\nकृपया परयाविष्टो विषीदन्निदमब्रवीत् ॥२७॥",
+      "transliteration": "tānsamīkṣya sa kaunteyaḥ sarvānbandhūnavasthitān |\nkṛpayā parayāviṣṭo viṣīdannidamabravīt ||27||",
+      "hindiMeaning": "उन सब खड़े हुए बन्धुओं को देखकर वह कुन्तीपुत्र अर्जुन अत्यन्त करुणा से भर गया और शोक करता हुआ यह बोला।\n\nभाव: 'कृपया परया आविष्टः' — करुणा से आविष्ट। यह कायरता नहीं है, और गीता कहीं इसे कायरता कहती भी नहीं। यह करुणा है, जो सही जगह उठी है पर जिससे अर्जुन को क्या करना है, यह वह नहीं जानता।",
+      "gujaratiMeaning": "એ સર્વ ઊભેલા બંધુઓને જોઈને તે કુન્તીપુત્ર અર્જુન અત્યંત કરુણાથી ભરાઈ ગયો અને શોક કરતાં આ બોલ્યો.\n\nભાવાર્થ: 'કૃપયા પરયા આવિષ્ટઃ' — કરુણાથી આવિષ્ટ. આ કાયરતા નથી, અને ગીતા ક્યાંય એને કાયરતા કહેતી પણ નથી. આ કરુણા છે, જે યોગ્ય જગ્યાએ ઊઠી છે પણ એનું શું કરવું એ અર્જુન જાણતો નથી."
+    }
+  },
+  {
+    "id": "bhagavad_gita_1_28",
+    "categoryId": "bhagavad_gita",
+    "title": "My Limbs Give Way",
+    "subtitle": "Chapter 1, Verse 28",
+    "order": 28,
+    "position": {
+      "workId": "bhagavad_gita",
+      "chapter": 1,
+      "verse": "28",
+      "speaker": "Arjuna"
+    },
+    "tags": [
+      "arjuna",
+      "despair",
+      "famous"
+    ],
+    "translations": {
+      "sanskrit": "अर्जुन उवाच ।\nदृष्ट्वेमं स्वजनं कृष्ण युयुत्सुं समुपस्थितम् ।\nसीदन्ति मम गात्राणि मुखं च परिशुष्यति ॥२८॥",
+      "transliteration": "arjuna uvāca |\ndṛṣṭvemaṁ svajanaṁ kṛṣṇa yuyutsuṁ samupasthitam |\nsīdanti mama gātrāṇi mukhaṁ ca pariśuṣyati ||28||",
+      "hindiMeaning": "अर्जुन बोले — हे कृष्ण! युद्ध की इच्छा से खड़े इन अपने ही लोगों को देखकर मेरे अंग शिथिल हुए जा रहे हैं और मुँह सूखा जा रहा है।\n\nभाव: गीता का सबसे मानवीय क्षण। यहाँ कोई दर्शन नहीं है — केवल एक शरीर है जो सत्य देखकर काँप गया। उपदेश इसके बाद आएगा; पहले यह स्वीकार आता है।",
+      "gujaratiMeaning": "અર્જુન બોલ્યા — હે કૃષ્ણ! યુદ્ધની ઇચ્છાથી ઊભેલા આ પોતાના જ લોકોને જોઈને મારાં અંગો શિથિલ થઈ રહ્યાં છે અને મોઢું સુકાઈ રહ્યું છે.\n\nભાવાર્થ: ગીતાની સૌથી માનવીય ક્ષણ. અહીં કોઈ દર્શન નથી — કેવળ એક શરીર છે જે સત્ય જોઈને ધ્રૂજી ગયું. ઉપદેશ પછી આવશે; પહેલાં આ સ્વીકાર આવે છે."
+    }
+  },
+  {
+    "id": "bhagavad_gita_1_29",
+    "categoryId": "bhagavad_gita",
+    "title": "The Gandiva Slips from My Hand",
+    "subtitle": "Chapter 1, Verse 29",
+    "order": 29,
+    "position": {
+      "workId": "bhagavad_gita",
+      "chapter": 1,
+      "verse": "29",
+      "speaker": "Arjuna"
+    },
+    "tags": [
+      "gandiva",
+      "trembling",
+      "despair"
+    ],
+    "translations": {
+      "sanskrit": "वेपथुश्च शरीरे मे रोमहर्षश्च जायते ।\nगाण्डीवं स्रंसते हस्तात्त्वक्चैव परिदह्यते ॥२९॥",
+      "transliteration": "vepathuśca śarīre me romaharṣaśca jāyate |\ngāṇḍīvaṁ sraṁsate hastāttvakcaiva paridahyate ||29||",
+      "hindiMeaning": "मेरे शरीर में कँपकँपी हो रही है और रोंगटे खड़े हो रहे हैं, गाण्डीव धनुष हाथ से गिर रहा है और त्वचा जल रही है।\n\nभाव: नौ श्लोक पहले उसी हाथ ने यही धनुष उठाया था। बीच में केवल एक बात हुई — उसने देख लिया। देखना कभी-कभी सबसे भारी काम होता है।",
+      "gujaratiMeaning": "મારા શરીરમાં ધ્રુજારી થાય છે અને રૂંવાડાં ઊભાં થાય છે, ગાંડીવ ધનુષ હાથમાંથી સરી પડે છે અને ત્વચા બળે છે.\n\nભાવાર્થ: નવ શ્લોક પહેલાં એ જ હાથે આ જ ધનુષ ઉઠાવ્યું હતું. વચ્ચે એક જ વાત બની — તેણે જોઈ લીધું. જોવું ક્યારેક સૌથી ભારે કામ હોય છે."
+    }
+  },
+  {
+    "id": "bhagavad_gita_1_30",
+    "categoryId": "bhagavad_gita",
+    "title": "I Cannot Stand, My Mind Reels",
+    "subtitle": "Chapter 1, Verse 30",
+    "order": 30,
+    "position": {
+      "workId": "bhagavad_gita",
+      "chapter": 1,
+      "verse": "30",
+      "speaker": "Arjuna"
+    },
+    "tags": [
+      "despair",
+      "omens",
+      "keshava"
+    ],
+    "translations": {
+      "sanskrit": "न च शक्नोम्यवस्थातुं भ्रमतीव च मे मनः ।\nनिमित्तानि च पश्यामि विपरीतानि केशव ॥३०॥",
+      "transliteration": "na ca śaknomyavasthātuṁ bhramatīva ca me manaḥ |\nnimittāni ca paśyāmi viparītāni keśava ||30||",
+      "hindiMeaning": "हे केशव! मैं खड़ा भी नहीं रह सकता, मेरा मन घूम-सा रहा है, और मुझे विपरीत लक्षण दिखाई दे रहे हैं।\n\nभाव: 'भ्रमति इव' — मानो घूम रहा हो। अर्जुन अपनी हालत को भी ठीक-ठीक नहीं कह पा रहा। जब भीतर सब हिल जाता है तो भाषा भी 'मानो' पर आ टिकती है।",
+      "gujaratiMeaning": "હે કેશવ! હું ઊભો પણ રહી શકતો નથી, મારું મન ઘૂમતું હોય એવું લાગે છે, અને મને વિપરીત ચિહ્નો દેખાય છે.\n\nભાવાર્થ: 'ભ્રમતિ ઇવ' — જાણે ઘૂમતું હોય. અર્જુન પોતાની હાલત પણ ચોક્કસ કહી શકતો નથી. જ્યારે અંદર બધું હલી જાય ત્યારે ભાષા પણ 'જાણે' પર આવીને ટકે છે."
+    }
+  },
+  {
+    "id": "bhagavad_gita_1_31",
+    "categoryId": "bhagavad_gita",
+    "title": "I See No Good in Killing My Own",
+    "subtitle": "Chapter 1, Verse 31",
+    "order": 31,
+    "position": {
+      "workId": "bhagavad_gita",
+      "chapter": 1,
+      "verse": "31",
+      "speaker": "Arjuna"
+    },
+    "tags": [
+      "shreyas",
+      "victory",
+      "kingdom"
+    ],
+    "translations": {
+      "sanskrit": "न च श्रेयोऽनुपश्यामि हत्वा स्वजनमाहवे ।\nन काङ्क्षे विजयं कृष्ण न च राज्यं सुखानि च ॥३१॥",
+      "transliteration": "na ca śreyo'nupaśyāmi hatvā svajanamāhave |\nna kāṅkṣe vijayaṁ kṛṣṇa na ca rājyaṁ sukhāni ca ||31||",
+      "hindiMeaning": "युद्ध में अपने ही लोगों को मारकर मुझे कोई कल्याण नहीं दिखता। हे कृष्ण! मैं न विजय चाहता हूँ, न राज्य, न सुख।\n\nभाव: यहीं पहली बार 'श्रेयस्' शब्द आता है — वही शब्द जिस पर पूरी गीता टिकेगी। अर्जुन का प्रश्न भोग का नहीं, कल्याण का है। इसीलिए उसका उत्तर उपदेश नहीं, दर्शन बनता है।",
+      "gujaratiMeaning": "યુદ્ધમાં પોતાના જ લોકોને મારીને મને કોઈ કલ્યાણ દેખાતું નથી. હે કૃષ્ણ! હું ન વિજય ઇચ્છું છું, ન રાજ્ય, ન સુખ.\n\nભાવાર્થ: અહીં પહેલી વાર 'શ્રેયસ્' શબ્દ આવે છે — એ જ શબ્દ જેના પર આખી ગીતા ટકશે. અર્જુનનો પ્રશ્ન ભોગનો નથી, કલ્યાણનો છે. તેથી જ તેનો ઉત્તર ઉપદેશ નહીં, દર્શન બને છે."
+    }
+  },
+  {
+    "id": "bhagavad_gita_1_32",
+    "categoryId": "bhagavad_gita",
+    "title": "What Use Is a Kingdom to Us?",
+    "subtitle": "Chapter 1, Verse 32",
+    "order": 32,
+    "position": {
+      "workId": "bhagavad_gita",
+      "chapter": 1,
+      "verse": "32",
+      "speaker": "Arjuna"
+    },
+    "tags": [
+      "kingdom",
+      "govinda",
+      "futility"
+    ],
+    "translations": {
+      "sanskrit": "किं नो राज्येन गोविन्द किं भोगैर्जीवितेन वा ।\nयेषामर्थे काङ्क्षितं नो राज्यं भोगाः सुखानि च ॥३२॥",
+      "transliteration": "kiṁ no rājyena govinda kiṁ bhogairjīvitena vā |\nyeṣāmarthe kāṅkṣitaṁ no rājyaṁ bhogāḥ sukhāni ca ||32||",
+      "hindiMeaning": "हे गोविन्द! हमें राज्य से क्या, भोगों से क्या, और जीने से भी क्या? जिनके लिए हम राज्य, भोग और सुख चाहते हैं —\n\nभाव: यह तर्क सच्चा है। राज्य किसके लिए? जिनके लिए है वे ही सामने खड़े हैं। अर्जुन कोई बहाना नहीं बना रहा; वह एक ऐसा प्रश्न पूछ रहा है जिसका सीधा उत्तर किसी के पास नहीं।",
+      "gujaratiMeaning": "હે ગોવિંદ! અમને રાજ્યથી શું, ભોગોથી શું, અને જીવવાથી પણ શું? જેમને માટે અમે રાજ્ય, ભોગ અને સુખ ઇચ્છીએ છીએ —\n\nભાવાર્થ: આ તર્ક સાચો છે. રાજ્ય કોના માટે? જેમના માટે છે તેઓ જ સામે ઊભા છે. અર્જુન બહાનું બનાવતો નથી; તે એવો પ્રશ્ન પૂછે છે જેનો સીધો ઉત્તર કોઈ પાસે નથી."
+    }
+  },
+  {
+    "id": "bhagavad_gita_1_33",
+    "categoryId": "bhagavad_gita",
+    "title": "They Stand Here Having Given Up Life and Wealth",
+    "subtitle": "Chapter 1, Verse 33",
+    "order": 33,
+    "position": {
+      "workId": "bhagavad_gita",
+      "chapter": 1,
+      "verse": "33",
+      "speaker": "Arjuna"
+    },
+    "tags": [
+      "kinsmen",
+      "teachers",
+      "fathers"
+    ],
+    "translations": {
+      "sanskrit": "त इमेऽवस्थिता युद्धे प्राणांस्त्यक्त्वा धनानि च ।\nआचार्याः पितरः पुत्रास्तथैव च पितामहाः ॥३३॥",
+      "transliteration": "ta ime'vasthitā yuddhe prāṇāṁstyaktvā dhanāni ca |\nācāryāḥ pitaraḥ putrāstathaiva ca pitāmahāḥ ||33||",
+      "hindiMeaning": "वे ही ये सब अपने प्राण और धन की आशा छोड़कर युद्ध में खड़े हैं — गुरुजन, ताऊ-चाचा, पुत्र और दादा-परदादा।\n\nभाव: अर्जुन नाम नहीं गिनाता, रिश्ते गिनाता है। दुर्योधन ने पहले इन्हीं को योद्धाओं की तरह गिना था। एक ही सेना, दो दृष्टियाँ।",
+      "gujaratiMeaning": "એ જ આ સૌ પોતાના પ્રાણ અને ધનની આશા છોડીને યુદ્ધમાં ઊભા છે — ગુરુજનો, કાકા-બાપા, પુત્રો અને દાદા-પરદાદા.\n\nભાવાર્થ: અર્જુન નામ નથી ગણાવતો, સંબંધો ગણાવે છે. દુર્યોધને પહેલાં એમને જ યોદ્ધાઓ તરીકે ગણ્યા હતા. એક જ સેના, બે દૃષ્ટિ."
+    }
+  },
+  {
+    "id": "bhagavad_gita_1_34",
+    "categoryId": "bhagavad_gita",
+    "title": "I Do Not Wish to Kill Them, Even If They Kill Me",
+    "subtitle": "Chapter 1, Verse 34",
+    "order": 34,
+    "position": {
+      "workId": "bhagavad_gita",
+      "chapter": 1,
+      "verse": "34",
+      "speaker": "Arjuna"
+    },
+    "tags": [
+      "madhusudana",
+      "nonviolence",
+      "kinsmen"
+    ],
+    "translations": {
+      "sanskrit": "मातुलाः श्वशुराः पौत्राः श्यालाः सम्बन्धिनस्तथा ।\nएतान्न हन्तुमिच्छामि घ्नतोऽपि मधुसूदन ॥३४॥",
+      "transliteration": "mātulāḥ śvaśurāḥ pautrāḥ śyālāḥ sambandhinastathā |\netānna hantumicchāmi ghnato'pi madhusūdana ||34||",
+      "hindiMeaning": "मामा, श्वसुर, पौत्र, साले और अन्य सम्बन्धी — हे मधुसूदन! ये मुझे मार भी डालें तो भी मैं इन्हें मारना नहीं चाहता।\n\nभाव: 'घ्नतोऽपि' — ये मुझे मारें तब भी। यह डर नहीं है। डरा हुआ आदमी 'मैं मरना नहीं चाहता' कहता है; अर्जुन कह रहा है 'मैं मारना नहीं चाहता'।",
+      "gujaratiMeaning": "મામા, સસરા, પૌત્રો, સાળા અને બીજા સંબંધીઓ — હે મધુસૂદન! આ મને મારી નાખે તોય હું એમને મારવા ઇચ્છતો નથી.\n\nભાવાર્થ: 'ઘ્નતોઽપિ' — આ મને મારે તોય. આ ડર નથી. ડરેલો માણસ 'હું મરવા નથી ઇચ્છતો' કહે છે; અર્જુન કહે છે 'હું મારવા નથી ઇચ્છતો'."
+    }
+  },
+  {
+    "id": "bhagavad_gita_1_35",
+    "categoryId": "bhagavad_gita",
+    "title": "Not for the Three Worlds",
+    "subtitle": "Chapter 1, Verse 35",
+    "order": 35,
+    "position": {
+      "workId": "bhagavad_gita",
+      "chapter": 1,
+      "verse": "35",
+      "speaker": "Arjuna"
+    },
+    "tags": [
+      "janardana",
+      "three worlds",
+      "kingdom"
+    ],
+    "translations": {
+      "sanskrit": "अपि त्रैलोक्यराज्यस्य हेतोः किं नु महीकृते ।\nनिहत्य धार्तराष्ट्रान्नः का प्रीतिः स्याज्जनार्दन ॥३५॥",
+      "transliteration": "api trailokyarājyasya hetoḥ kiṁ nu mahīkṛte |\nnihatya dhārtarāṣṭrānnaḥ kā prītiḥ syājjanārdana ||35||",
+      "hindiMeaning": "तीनों लोकों के राज्य के लिए भी नहीं, फिर इस पृथ्वी के लिए तो क्या ही कहना! हे जनार्दन! धृतराष्ट्र-पुत्रों को मारकर हमें कौन-सी प्रसन्नता मिलेगी?\n\nभाव: प्रश्न 'क्या यह उचित है' नहीं, 'इसमें प्रसन्नता कहाँ है' है। अर्जुन धर्म से नहीं, हृदय से पूछ रहा है — और गीता का उत्तर दोनों को देना पड़ेगा।",
+      "gujaratiMeaning": "ત્રણેય લોકના રાજ્ય માટે પણ નહીં, તો પછી આ પૃથ્વી માટે તો શું કહેવું! હે જનાર્દન! ધૃતરાષ્ટ્રપુત્રોને મારીને અમને કઈ પ્રસન્નતા મળશે?\n\nભાવાર્થ: પ્રશ્ન 'આ યોગ્ય છે કે નહીં' નથી, 'આમાં પ્રસન્નતા ક્યાં છે' છે. અર્જુન ધર્મથી નહીં, હૃદયથી પૂછે છે — અને ગીતાનો ઉત્તર બંનેને આપવો પડશે."
+    }
+  },
+  {
+    "id": "bhagavad_gita_1_36",
+    "categoryId": "bhagavad_gita",
+    "title": "Sin Alone Would Come to Us",
+    "subtitle": "Chapter 1, Verse 36",
+    "order": 36,
+    "position": {
+      "workId": "bhagavad_gita",
+      "chapter": 1,
+      "verse": "36",
+      "speaker": "Arjuna"
+    },
+    "tags": [
+      "papa",
+      "atatayi",
+      "sin"
+    ],
+    "translations": {
+      "sanskrit": "पापमेवाश्रयेदस्मान्हत्वैतानाततायिनः ।\nतस्मान्नार्हा वयं हन्तुं धार्तराष्ट्रान्स्वबान्धवान् ॥३६॥",
+      "transliteration": "pāpamevāśrayedasmānhatvaitānātatāyinaḥ |\ntasmānnārhā vayaṁ hantuṁ dhārtarāṣṭrānsvabāndhavān ||36||",
+      "hindiMeaning": "इन आततायियों को मारने से हमें पाप ही लगेगा। इसलिए अपने ही बान्धव धृतराष्ट्र-पुत्रों को मारना हमारे लिए उचित नहीं।\n\nभाव: यहाँ अर्जुन शास्त्र का सहारा लेता है और वहीं फिसल जाता है। शास्त्र कहते हैं आततायी को मारना पाप नहीं; अर्जुन उन्हें आततायी कहकर भी मारने से मना कर रहा है। शोक तर्क को अपने अनुकूल मोड़ लेता है।",
+      "gujaratiMeaning": "આ આતતાયીઓને મારવાથી અમને પાપ જ લાગશે. તેથી પોતાના જ બાંધવ ધૃતરાષ્ટ્રપુત્રોને મારવા અમારે માટે યોગ્ય નથી.\n\nભાવાર્થ: અહીં અર્જુન શાસ્ત્રનો આધાર લે છે અને ત્યાં જ લપસે છે. શાસ્ત્ર કહે છે આતતાયીને મારવો પાપ નથી; અર્જુન એમને આતતાયી કહીને પણ મારવાની ના પાડે છે. શોક તર્કને પોતાને અનુકૂળ વાળી લે છે."
+    }
+  },
+  {
+    "id": "bhagavad_gita_1_37",
+    "categoryId": "bhagavad_gita",
+    "title": "How Could We Be Happy?",
+    "subtitle": "Chapter 1, Verse 37",
+    "order": 37,
+    "position": {
+      "workId": "bhagavad_gita",
+      "chapter": 1,
+      "verse": "37",
+      "speaker": "Arjuna"
+    },
+    "tags": [
+      "madhava",
+      "happiness",
+      "kinsmen"
+    ],
+    "translations": {
+      "sanskrit": "स्वजनं हि कथं हत्वा सुखिनः स्याम माधव ॥३७॥",
+      "transliteration": "svajanaṁ hi kathaṁ hatvā sukhinaḥ syāma mādhava ||37||",
+      "hindiMeaning": "हे माधव! अपने ही लोगों को मारकर हम सुखी कैसे होंगे?\n\nभाव: पूरी गीता में यही एक चरण अकेला खड़ा है — आधा श्लोक, और अपने आप में एक पूरा प्रश्न। अर्जुन अब धर्म की बात नहीं कर रहा, सुख की कर रहा है। और यही अब तक का उसका सबसे ईमानदार प्रश्न है, क्योंकि इसमें कोई तर्क नहीं बचा।",
+      "gujaratiMeaning": "હે માધવ! પોતાના જ લોકોને મારીને અમે સુખી કેમ થઈશું?\n\nભાવાર્થ: આખી ગીતામાં આ એક જ ચરણ એકલું ઊભું છે — અડધો શ્લોક, અને પોતાનામાં જ એક પૂરો પ્રશ્ન. અર્જુન હવે ધર્મની વાત કરતો નથી, સુખની કરે છે. અને આ જ અત્યાર સુધીનો એનો સૌથી પ્રામાણિક પ્રશ્ન છે, કારણ કે એમાં કોઈ તર્ક બચ્યો નથી."
+    }
+  },
+  {
+    "id": "bhagavad_gita_1_38",
+    "categoryId": "bhagavad_gita",
+    "title": "Their Minds Are Overcome by Greed",
+    "subtitle": "Chapter 1, Verse 38",
+    "order": 38,
+    "position": {
+      "workId": "bhagavad_gita",
+      "chapter": 1,
+      "verse": "38",
+      "speaker": "Arjuna"
+    },
+    "tags": [
+      "greed",
+      "kula",
+      "mitradroha"
+    ],
+    "translations": {
+      "sanskrit": "यद्यप्येते न पश्यन्ति लोभोपहतचेतसः ।\nकुलक्षयकृतं दोषं मित्रद्रोहे च पातकम् ॥३८॥",
+      "transliteration": "yadyapyete na paśyanti lobhopahatacetasaḥ |\nkulakṣayakṛtaṁ doṣaṁ mitradrohe ca pātakam ||38||",
+      "hindiMeaning": "यद्यपि लोभ से भ्रष्ट-बुद्धि हुए ये लोग कुल के नाश से होने वाले दोष को और मित्रों से द्रोह के पाप को नहीं देखते —\n\nभाव: अर्जुन दूसरे पक्ष को दोष देता है, पर वही छूट अपने लिए नहीं लेता। 'वे नहीं देखते' — पर मैं देखता हूँ, इसलिए जिम्मेदारी मुझ पर है। वाक्य यहाँ पूरा नहीं होता; अगले श्लोक में होगा।",
+      "gujaratiMeaning": "જોકે લોભથી ભ્રષ્ટબુદ્ધિ થયેલા આ લોકો કુળના નાશથી થતા દોષને અને મિત્રદ્રોહના પાપને જોતા નથી —\n\nભાવાર્થ: અર્જુન સામા પક્ષને દોષ દે છે, પણ એ જ છૂટ પોતાના માટે લેતો નથી. 'તેઓ જોતા નથી' — પણ હું જોઉં છું, તેથી જવાબદારી મારા પર છે. વાક્ય અહીં પૂરું થતું નથી; આગળના શ્લોકમાં થશે."
+    }
+  },
+  {
+    "id": "bhagavad_gita_1_39",
+    "categoryId": "bhagavad_gita",
+    "title": "Why Should We Not Turn Away from This Sin?",
+    "subtitle": "Chapter 1, Verse 39",
+    "order": 39,
+    "position": {
+      "workId": "bhagavad_gita",
+      "chapter": 1,
+      "verse": "39",
+      "speaker": "Arjuna"
+    },
+    "tags": [
+      "sin",
+      "kulakshaya",
+      "janardana"
+    ],
+    "translations": {
+      "sanskrit": "कथं न ज्ञेयमस्माभिः पापादस्मान्निवर्तितुम् ।\nकुलक्षयकृतं दोषं प्रपश्यद्भिर्जनार्दन ॥३९॥",
+      "transliteration": "kathaṁ na jñeyamasmābhiḥ pāpādasmānnivartitum |\nkulakṣayakṛtaṁ doṣaṁ prapaśyadbhirjanārdana ||39||",
+      "hindiMeaning": "हे जनार्दन! कुल के नाश से होने वाले दोष को स्पष्ट देखने वाले हमें इस पाप से हट जाने का विचार क्यों नहीं करना चाहिए?\n\nभाव: जानना ही बाध्यता बन जाता है — यह अर्जुन का तर्क है। जो देख चुका, वह अनदेखा नहीं कर सकता। गीता इस बात को काटेगी नहीं; वह केवल दिखाएगी कि देखा क्या गया है।",
+      "gujaratiMeaning": "હે જનાર્દન! કુળના નાશથી થતા દોષને સ્પષ્ટ જોનારા અમારે આ પાપથી પાછા હટવાનો વિચાર કેમ ન કરવો જોઈએ?\n\nભાવાર્થ: જાણવું જ બંધન બની જાય છે — આ અર્જુનનો તર્ક છે. જેણે જોઈ લીધું તે અણદેખું કરી શકતો નથી. ગીતા આ વાત કાપશે નહીં; તે કેવળ બતાવશે કે જોવાયું શું છે."
+    }
+  },
+  {
+    "id": "bhagavad_gita_1_40",
+    "categoryId": "bhagavad_gita",
+    "title": "When the Family Perishes, Its Dharma Perishes",
+    "subtitle": "Chapter 1, Verse 40",
+    "order": 40,
+    "position": {
+      "workId": "bhagavad_gita",
+      "chapter": 1,
+      "verse": "40",
+      "speaker": "Arjuna"
+    },
+    "tags": [
+      "kuladharma",
+      "sanatana",
+      "adharma"
+    ],
+    "translations": {
+      "sanskrit": "कुलक्षये प्रणश्यन्ति कुलधर्माः सनातनाः ।\nधर्मे नष्टे कुलं कृत्स्नमधर्मोऽभिभवत्युत ॥४०॥",
+      "transliteration": "kulakṣaye praṇaśyanti kuladharmāḥ sanātanāḥ |\ndharme naṣṭe kulaṁ kṛtsnamadharmo'bhibhavatyuta ||40||",
+      "hindiMeaning": "कुल के नाश होने पर सनातन कुल-धर्म नष्ट हो जाते हैं, और धर्म के नष्ट होने पर सारे कुल को अधर्म दबा लेता है।\n\nभाव: यहाँ से अर्जुन का तर्क समाज की ओर मुड़ता है। वह अपने दुःख को एक बड़े नियम में बदलना चाहता है — क्योंकि केवल 'मुझे कष्ट होता है' कहना उसे पर्याप्त नहीं लगता।",
+      "gujaratiMeaning": "કુળનો નાશ થતાં સનાતન કુળધર્મો નાશ પામે છે, અને ધર્મ નાશ પામતાં આખા કુળને અધર્મ દબાવી લે છે.\n\nભાવાર્થ: અહીંથી અર્જુનનો તર્ક સમાજ તરફ વળે છે. તે પોતાના દુઃખને એક મોટા નિયમમાં ફેરવવા માગે છે — કારણ કે કેવળ 'મને દુઃખ થાય છે' કહેવું તેને પૂરતું લાગતું નથી."
+    }
+  },
+  {
+    "id": "bhagavad_gita_1_41",
+    "categoryId": "bhagavad_gita",
+    "title": "When Adharma Prevails",
+    "subtitle": "Chapter 1, Verse 41",
+    "order": 41,
+    "position": {
+      "workId": "bhagavad_gita",
+      "chapter": 1,
+      "verse": "41",
+      "speaker": "Arjuna"
+    },
+    "tags": [
+      "adharma",
+      "varnasankara",
+      "varshneya"
+    ],
+    "translations": {
+      "sanskrit": "अधर्माभिभवात्कृष्ण प्रदुष्यन्ति कुलस्त्रियः ।\nस्त्रीषु दुष्टासु वार्ष्णेय जायते वर्णसङ्करः ॥४१॥",
+      "transliteration": "adharmābhibhavātkṛṣṇa praduṣyanti kulastriyaḥ |\nstrīṣu duṣṭāsu vārṣṇeya jāyate varṇasaṅkaraḥ ||41||",
+      "hindiMeaning": "हे कृष्ण! अधर्म के बढ़ जाने पर कुल की स्त्रियाँ दूषित हो जाती हैं, और हे वार्ष्णेय! स्त्रियों के दूषित होने पर वर्णसंकर उत्पन्न होता है।\n\nभाव: यह अर्जुन का तर्क है, कृष्ण का नहीं — और गीता इसे स्वीकार नहीं करती। दूसरे अध्याय में कृष्ण इस पूरी शृंखला को एक शब्द भी नहीं देते; वे सीधे वहाँ जाते हैं जहाँ असली प्रश्न है। यहाँ जो कहा गया है, वह शोक में डूबे मन की समाज-कल्पना है, शास्त्र-वचन नहीं।",
+      "gujaratiMeaning": "હે કૃષ્ણ! અધર્મ વધી જતાં કુળની સ્ત્રીઓ દૂષિત થાય છે, અને હે વાર્ષ્ણેય! સ્ત્રીઓ દૂષિત થતાં વર્ણસંકર ઉત્પન્ન થાય છે.\n\nભાવાર્થ: આ અર્જુનનો તર્ક છે, કૃષ્ણનો નહીં — અને ગીતા એને સ્વીકારતી નથી. બીજા અધ્યાયમાં કૃષ્ણ આ આખી શૃંખલાને એક શબ્દ પણ આપતા નથી; તેઓ સીધા ત્યાં જાય છે જ્યાં ખરો પ્રશ્ન છે. અહીં જે કહેવાયું છે તે શોકમાં ડૂબેલા મનની સમાજકલ્પના છે, શાસ્ત્રવચન નહીં."
+    }
+  },
+  {
+    "id": "bhagavad_gita_1_42",
+    "categoryId": "bhagavad_gita",
+    "title": "The Ancestors Fall",
+    "subtitle": "Chapter 1, Verse 42",
+    "order": 42,
+    "position": {
+      "workId": "bhagavad_gita",
+      "chapter": 1,
+      "verse": "42",
+      "speaker": "Arjuna"
+    },
+    "tags": [
+      "pitru",
+      "shraddha",
+      "naraka"
+    ],
+    "translations": {
+      "sanskrit": "सङ्करो नरकायैव कुलघ्नानां कुलस्य च ।\nपतन्ति पितरो ह्येषां लुप्तपिण्डोदकक्रियाः ॥४२॥",
+      "transliteration": "saṅkaro narakāyaiva kulaghnānāṁ kulasya ca |\npatanti pitaro hyeṣāṁ luptapiṇḍodakakriyāḥ ||42||",
+      "hindiMeaning": "वर्णसंकर कुल-घातियों को और कुल को नरक में ले जाने वाला ही होता है। पिण्ड और जल की क्रिया लुप्त हो जाने से इनके पितर भी गिर जाते हैं।\n\nभाव: अर्जुन अब मरे हुओं तक पहुँच गया है। जो सामने खड़े हैं उनका शोक कम पड़ा तो वह उनका भी करने लगा जो जा चुके। शोक की यही चाल है — वह हर दिशा में फैलता है।",
+      "gujaratiMeaning": "વર્ણસંકર કુળઘાતીઓને અને કુળને નરકમાં લઈ જનારો જ થાય છે. પિંડ અને જળની ક્રિયા લુપ્ત થવાથી એમના પિતૃઓ પણ પડે છે.\n\nભાવાર્થ: અર્જુન હવે મરેલાઓ સુધી પહોંચી ગયો છે. જે સામે ઊભા છે તેમનો શોક ઓછો પડ્યો તો તેણે એમનો પણ કરવા માંડ્યો જે જઈ ચૂક્યા. શોકની આ જ ચાલ છે — તે દરેક દિશામાં ફેલાય છે."
+    }
+  },
+  {
+    "id": "bhagavad_gita_1_43",
+    "categoryId": "bhagavad_gita",
+    "title": "Eternal Dharmas Are Destroyed",
+    "subtitle": "Chapter 1, Verse 43",
+    "order": 43,
+    "position": {
+      "workId": "bhagavad_gita",
+      "chapter": 1,
+      "verse": "43",
+      "speaker": "Arjuna"
+    },
+    "tags": [
+      "jatidharma",
+      "kuladharma",
+      "shashvata"
+    ],
+    "translations": {
+      "sanskrit": "दोषैरेतैः कुलघ्नानां वर्णसङ्करकारकैः ।\nउत्साद्यन्ते जातिधर्माः कुलधर्माश्च शाश्वताः ॥४३॥",
+      "transliteration": "doṣairetaiḥ kulaghnānāṁ varṇasaṅkarakārakaiḥ |\nutsādyante jātidharmāḥ kuladharmāśca śāśvatāḥ ||43||",
+      "hindiMeaning": "कुल-घातियों के इन वर्णसंकर करने वाले दोषों से शाश्वत जाति-धर्म और कुल-धर्म नष्ट हो जाते हैं।\n\nभाव: अर्जुन अपने ही तर्क को दोहरा रहा है। जो सचमुच निश्चित होता है, वह दोहराता नहीं। यह पुनरुक्ति ही बता देती है कि वह स्वयं को समझा रहा है।",
+      "gujaratiMeaning": "કુળઘાતીઓના આ વર્ણસંકર કરનારા દોષોથી શાશ્વત જાતિધર્મ અને કુળધર્મ નાશ પામે છે.\n\nભાવાર્થ: અર્જુન પોતાના જ તર્કને દોહરાવે છે. જે ખરેખર નિશ્ચિત હોય તે દોહરાવતો નથી. આ પુનરુક્તિ જ કહી દે છે કે તે પોતાને સમજાવે છે."
+    }
+  },
+  {
+    "id": "bhagavad_gita_1_44",
+    "categoryId": "bhagavad_gita",
+    "title": "So We Have Heard",
+    "subtitle": "Chapter 1, Verse 44",
+    "order": 44,
+    "position": {
+      "workId": "bhagavad_gita",
+      "chapter": 1,
+      "verse": "44",
+      "speaker": "Arjuna"
+    },
+    "tags": [
+      "tradition",
+      "naraka",
+      "hearsay"
+    ],
+    "translations": {
+      "sanskrit": "उत्सन्नकुलधर्माणां मनुष्याणां जनार्दन ।\nनरकेऽनियतं वासो भवतीत्यनुशुश्रुम ॥४४॥",
+      "transliteration": "utsannakuladharmāṇāṁ manuṣyāṇāṁ janārdana |\nnarake'niyataṁ vāso bhavatītyanuśuśruma ||44||",
+      "hindiMeaning": "हे जनार्दन! जिनके कुल-धर्म नष्ट हो जाते हैं, उन मनुष्यों का अनिश्चित काल तक नरक में वास होता है — ऐसा हमने सुना है।\n\nभाव: 'अनुशुश्रुम' — हमने सुना है। अर्जुन स्वयं भी अपने तर्क के अन्त में सुनी-सुनाई बात पर आ टिकता है। जो जाना हुआ हो, उसके लिए यह शब्द नहीं आता।",
+      "gujaratiMeaning": "હે જનાર્દન! જેમના કુળધર્મ નાશ પામે છે, એ મનુષ્યોનો અનિશ્ચિત કાળ સુધી નરકમાં વાસ થાય છે — એવું અમે સાંભળ્યું છે.\n\nભાવાર્થ: 'અનુશુશ્રુમ' — અમે સાંભળ્યું છે. અર્જુન પોતે પણ પોતાના તર્કના અંતે સાંભળેલી વાત પર આવીને ટકે છે. જે જાણેલું હોય તેને માટે આ શબ્દ આવતો નથી."
+    }
+  },
+  {
+    "id": "bhagavad_gita_1_45",
+    "categoryId": "bhagavad_gita",
+    "title": "Alas! We Are Resolved on a Great Sin",
+    "subtitle": "Chapter 1, Verse 45",
+    "order": 45,
+    "position": {
+      "workId": "bhagavad_gita",
+      "chapter": 1,
+      "verse": "45",
+      "speaker": "Arjuna"
+    },
+    "tags": [
+      "remorse",
+      "greed",
+      "sin"
+    ],
+    "translations": {
+      "sanskrit": "अहो बत महत्पापं कर्तुं व्यवसिता वयम् ।\nयद्राज्यसुखलोभेन हन्तुं स्वजनमुद्यताः ॥४५॥",
+      "transliteration": "aho bata mahatpāpaṁ kartuṁ vyavasitā vayam |\nyadrājyasukhalobhena hantuṁ svajanamudyatāḥ ||45||",
+      "hindiMeaning": "हाय! हम बड़ा भारी पाप करने को तैयार हो गए हैं, जो राज्य और सुख के लोभ से अपने ही लोगों को मारने को उद्यत हैं।\n\nभाव: 'अहो बत' — हाय। पूरे अध्याय में यही एक स्थान है जहाँ अर्जुन तर्क छोड़कर केवल दुःख बोलता है। और यही सबसे सच्चा वाक्य है।",
+      "gujaratiMeaning": "અરેરે! અમે મોટું ભારે પાપ કરવા તૈયાર થઈ ગયા છીએ, જે રાજ્ય અને સુખના લોભથી પોતાના જ લોકોને મારવા ઉદ્યત છીએ.\n\nભાવાર્થ: 'અહો બત' — અરેરે. આખા અધ્યાયમાં આ એક જ સ્થાન છે જ્યાં અર્જુન તર્ક છોડીને કેવળ દુઃખ બોલે છે. અને એ જ સૌથી સાચું વાક્ય છે."
+    }
+  },
+  {
+    "id": "bhagavad_gita_1_46",
+    "categoryId": "bhagavad_gita",
+    "title": "Better That They Kill Me Unresisting",
+    "subtitle": "Chapter 1, Verse 46",
+    "order": 46,
+    "position": {
+      "workId": "bhagavad_gita",
+      "chapter": 1,
+      "verse": "46",
+      "speaker": "Arjuna"
+    },
+    "tags": [
+      "surrender",
+      "unarmed",
+      "despair"
+    ],
+    "translations": {
+      "sanskrit": "यदि मामप्रतीकारमशस्त्रं शस्त्रपाणयः ।\nधार्तराष्ट्रा रणे हन्युस्तन्मे क्षेमतरं भवेत् ॥४६॥",
+      "transliteration": "yadi māmapratīkāramaśastraṁ śastrapāṇayaḥ |\ndhārtarāṣṭrā raṇe hanyustanme kṣemataraṁ bhavet ||46||",
+      "hindiMeaning": "यदि शस्त्रधारी धृतराष्ट्र-पुत्र मुझ निहत्थे और प्रतिकार न करने वाले को युद्ध में मार डालें, तो वह भी मेरे लिए अधिक कल्याणकारी होगा।\n\nभाव: यह अर्जुन के गिरने की सबसे नीची सीढ़ी है। अब उसे अपनी मृत्यु भी बेहतर लग रही है। और ठीक इसी बिन्दु से गीता शुरू होती है — जब आदमी के पास कोई रास्ता नहीं बचता, तभी वह सचमुच पूछता है।",
+      "gujaratiMeaning": "જો શસ્ત્રધારી ધૃતરાષ્ટ્રપુત્રો મને નિઃશસ્ત્ર અને પ્રતિકાર ન કરનારને યુદ્ધમાં મારી નાખે, તો એ પણ મારે માટે વધુ કલ્યાણકારી થશે.\n\nભાવાર્થ: આ અર્જુનના પડવાની સૌથી નીચી પગથી છે. હવે એને પોતાનું મૃત્યુ પણ સારું લાગે છે. અને બરાબર આ જ બિંદુથી ગીતા શરૂ થાય છે — જ્યારે માણસ પાસે કોઈ રસ્તો રહેતો નથી, ત્યારે જ તે ખરેખર પૂછે છે."
+    }
+  },
+  {
+    "id": "bhagavad_gita_1_47",
+    "categoryId": "bhagavad_gita",
+    "title": "He Sat Down in the Chariot",
+    "subtitle": "Chapter 1, Verse 47",
+    "order": 47,
+    "position": {
+      "workId": "bhagavad_gita",
+      "chapter": 1,
+      "verse": "47",
+      "speaker": "Sanjaya"
+    },
+    "tags": [
+      "arjuna",
+      "bow",
+      "grief",
+      "chapter end"
+    ],
+    "translations": {
+      "sanskrit": "सञ्जय उवाच ।\nएवमुक्त्वार्जुनः सङ्ख्ये रथोपस्थ उपाविशत् ।\nविसृज्य सशरं चापं शोकसंविग्नमानसः ॥४७॥",
+      "transliteration": "sañjaya uvāca |\nevamuktvārjunaḥ saṅkhye rathopastha upāviśat |\nvisṛjya saśaraṁ cāpaṁ śokasaṁvignamānasaḥ ||47||",
+      "hindiMeaning": "संजय ने कहा — इस प्रकार कहकर शोक से उद्विग्न मन वाला अर्जुन बाण-सहित धनुष को त्यागकर युद्धभूमि में रथ के पिछले भाग पर बैठ गया।\n\nभाव: अध्याय यहीं समाप्त होता है — बिना उत्तर के। अर्जुन बैठ गया, और यही पूरा पहला अध्याय है। जो पुस्तक सात सौ श्लोकों में उत्तर देगी, वह इस बात से शुरू होती है कि प्रश्न को पूरा गिर जाने दिया जाए।",
+      "gujaratiMeaning": "સંજયે કહ્યું — આમ કહીને શોકથી ઉદ્વિગ્ન મનવાળો અર્જુન બાણ સહિત ધનુષ ત્યજીને યુદ્ધભૂમિમાં રથના પાછલા ભાગ પર બેસી ગયો.\n\nભાવાર્થ: અધ્યાય અહીં જ પૂરો થાય છે — ઉત્તર વિના. અર્જુન બેસી ગયો, અને આ જ આખો પહેલો અધ્યાય છે. જે પુસ્તક સાતસો શ્લોકમાં ઉત્તર આપશે, તે આ વાતથી શરૂ થાય છે કે પ્રશ્નને પૂરો પડી જવા દેવો."
+    }
+  }
+]

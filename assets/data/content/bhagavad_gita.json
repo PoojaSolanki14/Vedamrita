@@ -1,0 +1,151 @@
+[
+  {
+    "id": "bg_2_47",
+    "categoryId": "bhagavad_gita",
+    "title": "Karmanye Vadhikaraste",
+    "subtitle": "Chapter 2 · Verse 47 · Karma Yoga",
+    "order": 1,
+    "isDaily": true,
+    "isPopular": true,
+    "isFeatured": true,
+    "tags": ["karma", "duty", "action", "detachment", "famous"],
+    "translations": {
+      "sanskrit": "कर्मण्येवाधिकारस्ते मा फलेषु कदाचन।\nमा कर्मफलहेतुर्भूर्मा ते सङ्गोऽस्त्वकर्मणि॥",
+      "transliteration": "karmaṇy-evādhikāras te mā phaleṣhu kadāchana |\nmā karma-phala-hetur bhūr mā te saṅgo 'stv akarmaṇi ||",
+      "hindiMeaning": "तेरा अधिकार केवल कर्म करने में है, उसके फलों में कभी नहीं। इसलिए तू कर्मों के फल का कारण मत बन, और न ही कर्म न करने में तेरी आसक्ति हो।\n\nभाव: फल की चिंता छोड़कर अपना कर्तव्य पूरी निष्ठा से करो। यही गीता का सबसे प्रसिद्ध उपदेश है — काम करो, परिणाम ईश्वर पर छोड़ दो।",
+      "gujaratiMeaning": "તારો અધિકાર માત્ર કર્મ કરવામાં છે, તેનાં ફળોમાં ક્યારેય નહીં. તેથી તું કર્મફળનું કારણ ન બન, અને કર્મ ન કરવામાં પણ તારી આસક્તિ ન થાય.\n\nભાવાર્થ: ફળની ચિંતા છોડીને પોતાનું કર્તવ્ય પૂરી નિષ્ઠાથી કરો. આ ગીતાનો સૌથી પ્રસિદ્ધ ઉપદેશ છે — કામ કરો, પરિણામ ઈશ્વર પર છોડી દો."
+    }
+  },
+  {
+    "id": "bg_4_7",
+    "categoryId": "bhagavad_gita",
+    "title": "Yada Yada Hi Dharmasya",
+    "subtitle": "Chapter 4 · Verse 7 · The Divine Descent",
+    "order": 2,
+    "isPopular": true,
+    "isFeatured": true,
+    "tags": ["dharma", "avatar", "incarnation", "famous"],
+    "translations": {
+      "sanskrit": "यदा यदा हि धर्मस्य ग्लानिर्भवति भारत।\nअभ्युत्थानमधर्मस्य तदात्मानं सृजाम्यहम्॥",
+      "transliteration": "yadā yadā hi dharmasya glānir bhavati bhārata |\nabhyutthānam adharmasya tadātmānaṁ sṛijāmy aham ||",
+      "hindiMeaning": "हे भारत! जब-जब धर्म की हानि होती है और अधर्म बढ़ता है, तब-तब मैं स्वयं को प्रकट करता हूँ।\n\nभाव: संसार में जब भी अन्याय बढ़ जाता है, भगवान किसी न किसी रूप में अवतरित होकर संतुलन पुनः स्थापित करते हैं।",
+      "gujaratiMeaning": "હે ભારત! જ્યારે જ્યારે ધર્મની હાનિ થાય છે અને અધર્મ વધે છે, ત્યારે ત્યારે હું પોતાને પ્રગટ કરું છું.\n\nભાવાર્થ: સંસારમાં જ્યારે પણ અન્યાય વધી જાય છે, ત્યારે ભગવાન કોઈ ને કોઈ સ્વરૂપે અવતરીને સંતુલન પુનઃ સ્થાપિત કરે છે."
+    }
+  },
+  {
+    "id": "bg_4_8",
+    "categoryId": "bhagavad_gita",
+    "title": "Paritranaya Sadhunam",
+    "subtitle": "Chapter 4 · Verse 8 · Purpose of the Avatar",
+    "order": 3,
+    "isPopular": true,
+    "tags": ["dharma", "avatar", "protection"],
+    "translations": {
+      "sanskrit": "परित्राणाय साधूनां विनाशाय च दुष्कृताम्।\nधर्मसंस्थापनार्थाय सम्भवामि युगे युगे॥",
+      "transliteration": "paritrāṇāya sādhūnāṁ vināśhāya cha duṣhkṛitām |\ndharma-sansthāpanārthāya sambhavāmi yuge yuge ||",
+      "hindiMeaning": "सज्जनों की रक्षा के लिए, दुष्टों के विनाश के लिए और धर्म की पुनः स्थापना के लिए मैं युग-युग में प्रकट होता हूँ।\n\nभाव: यह पिछले श्लोक का उत्तरार्ध है — भगवान बताते हैं कि उनके अवतार का उद्देश्य क्या है।",
+      "gujaratiMeaning": "સજ્જનોની રક્ષા માટે, દુષ્ટોના વિનાશ માટે અને ધર્મની પુનઃસ્થાપના માટે હું યુગે યુગે પ્રગટ થાઉં છું.\n\nભાવાર્થ: આ પાછલા શ્લોકનો ઉત્તરાર્ધ છે — ભગવાન જણાવે છે કે તેમના અવતારનો હેતુ શું છે."
+    }
+  },
+  {
+    "id": "bg_2_20",
+    "categoryId": "bhagavad_gita",
+    "title": "Na Jayate Mriyate Va",
+    "subtitle": "Chapter 2 · Verse 20 · The Eternal Soul",
+    "order": 4,
+    "isDaily": true,
+    "tags": ["atma", "soul", "death", "eternal", "immortal"],
+    "translations": {
+      "sanskrit": "न जायते म्रियते वा कदाचि-\nन्नायं भूत्वा भविता वा न भूयः।\nअजो नित्यः शाश्वतोऽयं पुराणो\nन हन्यते हन्यमाने शरीरे॥",
+      "transliteration": "na jāyate mriyate vā kadāchin\nnāyaṁ bhūtvā bhavitā vā na bhūyaḥ |\najo nityaḥ śhāśhvato 'yaṁ purāṇo\nna hanyate hanyamāne śharīre ||",
+      "hindiMeaning": "आत्मा न कभी जन्म लेती है और न कभी मरती है। यह न पहले हुई थी और न फिर होगी — यह अजन्मा, नित्य, शाश्वत और सनातन है। शरीर के नष्ट होने पर भी आत्मा नष्ट नहीं होती।\n\nभाव: शोक का कोई कारण नहीं है, क्योंकि जो वास्तव में 'तुम' हो, वह कभी मरता ही नहीं।",
+      "gujaratiMeaning": "આત્મા ન તો ક્યારેય જન્મ લે છે અને ન તો ક્યારેય મરે છે. તે ન પહેલાં થઈ હતી કે ન ફરી થશે — તે અજન્મા, નિત્ય, શાશ્વત અને સનાતન છે. શરીરનો નાશ થવા છતાં આત્માનો નાશ થતો નથી.\n\nભાવાર્થ: શોકનું કોઈ કારણ નથી, કારણ કે જે ખરેખર 'તમે' છો, તે ક્યારેય મરતું જ નથી."
+    }
+  },
+  {
+    "id": "bg_18_66",
+    "categoryId": "bhagavad_gita",
+    "title": "Sarva Dharman Parityajya",
+    "subtitle": "Chapter 18 · Verse 66 · The Final Teaching",
+    "order": 5,
+    "isPopular": true,
+    "isFeatured": true,
+    "tags": ["surrender", "sharanagati", "moksha", "final", "charama shloka"],
+    "translations": {
+      "sanskrit": "सर्वधर्मान्परित्यज्य मामेकं शरणं व्रज।\nअहं त्वां सर्वपापेभ्यो मोक्षयिष्यामि मा शुचः॥",
+      "transliteration": "sarva-dharmān parityajya mām ekaṁ śharaṇaṁ vraja |\nahaṁ tvāṁ sarva-pāpebhyo mokṣhayiṣhyāmi mā śhuchaḥ ||",
+      "hindiMeaning": "सब धर्मों को छोड़कर केवल मेरी शरण में आ जा। मैं तुझे समस्त पापों से मुक्त कर दूँगा — तू शोक मत कर।\n\nभाव: इसे 'चरम श्लोक' कहा जाता है — गीता का अंतिम और सर्वोच्च उपदेश। पूर्ण समर्पण ही सबसे सरल मार्ग है।",
+      "gujaratiMeaning": "બધા ધર્મોને છોડીને કેવળ મારા શરણે આવી જા. હું તને સર્વ પાપોમાંથી મુક્ત કરી દઈશ — તું શોક ન કર.\n\nભાવાર્થ: આને 'ચરમ શ્લોક' કહેવાય છે — ગીતાનો અંતિમ અને સર્વોચ્ચ ઉપદેશ. પૂર્ણ સમર્પણ જ સૌથી સરળ માર્ગ છે."
+    }
+  },
+  {
+    "id": "bg_9_22",
+    "categoryId": "bhagavad_gita",
+    "title": "Ananyash Chintayanto Mam",
+    "subtitle": "Chapter 9 · Verse 22 · The Lord's Promise",
+    "order": 6,
+    "tags": ["devotion", "bhakti", "yogakshema", "promise"],
+    "translations": {
+      "sanskrit": "अनन्याश्चिन्तयन्तो मां ये जनाः पर्युपासते।\nतेषां नित्याभियुक्तानां योगक्षेमं वहाम्यहम्॥",
+      "transliteration": "ananyāśh chintayanto māṁ ye janāḥ paryupāsate |\nteṣhāṁ nityābhiyuktānāṁ yoga-kṣhemaṁ vahāmy aham ||",
+      "hindiMeaning": "जो भक्त अनन्य भाव से मेरा चिंतन करते हुए मेरी उपासना करते हैं, उन नित्य जुड़े हुए भक्तों का योगक्षेम मैं स्वयं वहन करता हूँ।\n\nभाव: 'योग' अर्थात् जो नहीं है उसे प्राप्त कराना, 'क्षेम' अर्थात् जो है उसकी रक्षा करना। भगवान दोनों का भार स्वयं उठाते हैं।",
+      "gujaratiMeaning": "જે ભક્તો અનન્ય ભાવે મારું ચિંતન કરતાં મારી ઉપાસના કરે છે, તે નિત્ય જોડાયેલા ભક્તોનો યોગક્ષેમ હું સ્વયં વહન કરું છું.\n\nભાવાર્થ: 'યોગ' એટલે જે નથી તે પ્રાપ્ત કરાવવું, 'ક્ષેમ' એટલે જે છે તેની રક્ષા કરવી. ભગવાન બંનેનો ભાર સ્વયં ઉઠાવે છે."
+    }
+  },
+  {
+    "id": "bg_2_62_63",
+    "categoryId": "bhagavad_gita",
+    "title": "Dhyayato Vishayan Pumsah",
+    "subtitle": "Chapter 2 · Verses 62–63 · The Ladder of Ruin",
+    "order": 7,
+    "tags": ["anger", "desire", "krodha", "kama", "mind"],
+    "translations": {
+      "sanskrit": "ध्यायतो विषयान्पुंसः सङ्गस्तेषूपजायते।\nसङ्गात्सञ्जायते कामः कामात्क्रोधोऽभिजायते॥\n\nक्रोधाद्भवति सम्मोहः सम्मोहात्स्मृतिविभ्रमः।\nस्मृतिभ्रंशाद् बुद्धिनाशो बुद्धिनाशात्प्रणश्यति॥",
+      "transliteration": "dhyāyato viṣhayān puṁsaḥ saṅgas teṣhūpajāyate |\nsaṅgāt sañjāyate kāmaḥ kāmāt krodho 'bhijāyate ||\n\nkrodhād bhavati sammohaḥ sammohāt smṛiti-vibhramaḥ |\nsmṛiti-bhraṁśhād buddhi-nāśho buddhi-nāśhāt praṇaśhyati ||",
+      "hindiMeaning": "विषयों का चिंतन करने से उनमें आसक्ति होती है, आसक्ति से कामना जन्म लेती है, और कामना से क्रोध उत्पन्न होता है।\n\nक्रोध से मोह होता है, मोह से स्मृति भ्रष्ट होती है, स्मृति नष्ट होने से बुद्धि का नाश होता है, और बुद्धि के नाश से मनुष्य स्वयं नष्ट हो जाता है।\n\nभाव: पतन की यह सीढ़ी एक छोटे से विचार से शुरू होती है। इसीलिए मन पर पहरा रखना आवश्यक है।",
+      "gujaratiMeaning": "વિષયોનું ચિંતન કરવાથી તેમાં આસક્તિ થાય છે, આસક્તિથી કામના જન્મે છે, અને કામનાથી ક્રોધ ઉત્પન્ન થાય છે.\n\nક્રોધથી મોહ થાય છે, મોહથી સ્મૃતિ ભ્રષ્ટ થાય છે, સ્મૃતિ નષ્ટ થવાથી બુદ્ધિનો નાશ થાય છે, અને બુદ્ધિના નાશથી મનુષ્ય સ્વયં નષ્ટ થઈ જાય છે.\n\nભાવાર્થ: પતનની આ સીડી એક નાનકડા વિચારથી શરૂ થાય છે. તેથી જ મન પર પહેરો રાખવો આવશ્યક છે."
+    }
+  },
+  {
+    "id": "bg_6_5",
+    "categoryId": "bhagavad_gita",
+    "title": "Uddhared Atmanatmanam",
+    "subtitle": "Chapter 6 · Verse 5 · Be Your Own Friend",
+    "order": 8,
+    "tags": ["self", "mind", "discipline", "motivation"],
+    "translations": {
+      "sanskrit": "उद्धरेदात्मनात्मानं नात्मानमवसादयेत्।\nआत्मैव ह्यात्मनो बन्धुरात्मैव रिपुरात्मनः॥",
+      "transliteration": "uddhared ātmanātmānaṁ nātmānam avasādayet |\nātmaiva hyātmano bandhur ātmaiva ripur ātmanaḥ ||",
+      "hindiMeaning": "मनुष्य स्वयं ही अपना उद्धार करे, स्वयं को गिरने न दे। क्योंकि वह स्वयं ही अपना मित्र है और स्वयं ही अपना शत्रु।\n\nभाव: कोई बाहर से आकर तुम्हें नहीं उठाएगा। जो मन तुम्हें गिराता है, वही मन तुम्हें ऊपर भी उठा सकता है।",
+      "gujaratiMeaning": "મનુષ્ય પોતે જ પોતાનો ઉદ્ધાર કરે, પોતાને પડવા ન દે. કારણ કે તે પોતે જ પોતાનો મિત્ર છે અને પોતે જ પોતાનો શત્રુ.\n\nભાવાર્થ: કોઈ બહારથી આવીને તમને ઉઠાવશે નહીં. જે મન તમને પાડે છે, તે જ મન તમને ઉપર પણ ઉઠાવી શકે છે."
+    }
+  },
+  {
+    "id": "bg_2_13",
+    "categoryId": "bhagavad_gita",
+    "title": "Dehino Asmin Yatha Dehe",
+    "subtitle": "Chapter 2 · Verse 13 · Changing Bodies",
+    "order": 9,
+    "tags": ["atma", "soul", "rebirth", "childhood", "old age"],
+    "translations": {
+      "sanskrit": "देहिनोऽस्मिन्यथा देहे कौमारं यौवनं जरा।\nतथा देहान्तरप्राप्तिर्धीरस्तत्र न मुह्यति॥",
+      "transliteration": "dehino 'smin yathā dehe kaumāraṁ yauvanaṁ jarā |\ntathā dehāntara-prāptir dhīras tatra na muhyati ||",
+      "hindiMeaning": "जैसे इस शरीर में आत्मा बालपन, जवानी और वृद्धावस्था को प्राप्त होती है, वैसे ही वह दूसरा शरीर प्राप्त करती है। धीर पुरुष इसमें मोहित नहीं होता।\n\nभाव: शरीर बदलना उतना ही स्वाभाविक है जितना बच्चे का बड़ा होना। मृत्यु अंत नहीं, वस्त्र बदलना है।",
+      "gujaratiMeaning": "જેમ આ શરીરમાં આત્મા બાળપણ, યુવાની અને વૃદ્ધાવસ્થાને પ્રાપ્ત થાય છે, તેમ જ તે બીજું શરીર પ્રાપ્ત કરે છે. ધીર પુરુષ તેમાં મોહિત થતો નથી.\n\nભાવાર્થ: શરીર બદલવું એટલું જ સ્વાભાવિક છે જેટલું બાળકનું મોટા થવું. મૃત્યુ અંત નથી, વસ્ત્ર બદલવું છે."
+    }
+  },
+  {
+    "id": "bg_12_13_14",
+    "categoryId": "bhagavad_gita",
+    "title": "Adveshta Sarva Bhutanam",
+    "subtitle": "Chapter 12 · Verses 13–14 · The Beloved Devotee",
+    "order": 10,
+    "tags": ["bhakti", "devotee", "qualities", "compassion"],
+    "translations": {
+      "sanskrit": "अद्वेष्टा सर्वभूतानां मैत्रः करुण एव च।\nनिर्ममो निरहङ्कारः समदुःखसुखः क्षमी॥\n\nसन्तुष्टः सततं योगी यतात्मा दृढनिश्चयः।\nमय्यर्पितमनोबुद्धिर्यो मद्भक्तः स मे प्रियः॥",
+      "transliteration": "adveṣhṭā sarva-bhūtānāṁ maitraḥ karuṇa eva cha |\nnirmamo nirahaṅkāraḥ sama-duḥkha-sukhaḥ kṣhamī ||\n\nsantuṣhṭaḥ satataṁ yogī yatātmā dṛiḍha-niśhchayaḥ |\nmayy arpita-mano-buddhir yo mad-bhaktaḥ sa me priyaḥ ||",
+      "hindiMeaning": "जो किसी प्राणी से द्वेष नहीं करता, सबका मित्र और करुणामय है, ममता और अहंकार से रहित है, सुख-दुःख में समान और क्षमाशील है —\n\nजो सदा संतुष्ट, संयमी, दृढ़ निश्चय वाला है, और जिसने अपना मन तथा बुद्धि मुझे अर्पित कर दी है — वह भक्त मुझे प्रिय है।\n\nभाव: भगवान को कर्मकांड नहीं, चरित्र प्रिय है।",
+      "gujaratiMeaning": "જે કોઈ પ્રાણી પ્રત્યે દ્વેષ કરતો નથી, સૌનો મિત્ર અને કરુણામય છે, મમતા અને અહંકારથી રહિત છે, સુખ-દુઃખમાં સમાન અને ક્ષમાશીલ છે —\n\nજે સદા સંતુષ્ટ, સંયમી, દૃઢ નિશ્ચયવાળો છે, અને જેણે પોતાનું મન તથા બુદ્ધિ મને અર્પણ કરી દીધાં છે — તે ભક્ત મને પ્રિય છે.\n\nભાવાર્થ: ભગવાનને કર્મકાંડ નહીં, ચારિત્ર્ય પ્રિય છે."
+    }
+  }
+]

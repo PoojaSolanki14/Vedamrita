@@ -1,0 +1,186 @@
+[
+  {
+    "id": "bhagavad_gita",
+    "title": "Bhagavad Gita",
+    "sanskritTitle": "श्रीमद्भगवद्गीता",
+    "subtitle": "The Song of the Lord",
+    "description": "Seven hundred verses spoken between two armies, to a man who has put down his bow and does not want to fight. Arjuna's question is not abstract — he is looking at his own teachers and cousins and cannot see how killing them could be right. What follows is the most sustained answer Hindu thought has given to the question of how to act when every choice costs something.",
+    "emoji": "🕉",
+    "order": 1,
+    "categoryId": "bhagavad_gita",
+    "chapterNoun": "Chapter",
+    "source": "Traditional recension; the Sanskrit follows the Gita Press text, which is the one most Indian households have on a shelf.",
+    "isComplete": true,
+    "gradient": ["#3D5A98", "#7B9BD4"],
+    "chapters": [
+      {
+        "number": 1,
+        "title": "Arjuna's Despair",
+        "sanskritTitle": "अर्जुनविषादयोग",
+        "subtitle": "The Yoga of Arjuna's Grief",
+        "summary": "The armies are drawn up and the conches sound. Arjuna asks Krishna to drive his chariot between the two sides so he can see who he has come to fight — and seeing them, his hands shake, his bow slips, and he sits down in the chariot and refuses. The chapter is entirely his collapse. Nothing is answered in it.",
+        "verseCount": 47
+      },
+      {
+        "number": 2,
+        "title": "The Yoga of Knowledge",
+        "sanskritTitle": "साङ्ख्ययोग",
+        "subtitle": "The Gita in Miniature",
+        "summary": "Arjuna stops arguing and asks to be taught, and the answer begins. Krishna first takes away the grounds for grief — the self is never born and never dies — and then, halfway through, changes the subject from what is true to what to do. Everything the remaining sixteen chapters unfold is stated here in compressed form: act without clinging to the fruit, and hold steady. It ends with the portrait of the sthitaprajña, the one whose understanding does not move.",
+        "verseCount": 72
+      },
+      {
+        "number": 3,
+        "title": "The Yoga of Action",
+        "sanskritTitle": "कर्मयोग",
+        "subtitle": "Why No One Can Stop Acting",
+        "summary": "Arjuna takes Krishna's praise of understanding as permission to walk away, and asks the obvious question: if knowledge is higher, why push me into this terrible work? The answer is that not acting is not available — no one stands still for a moment — and that the hands can be stopped while the mind runs on, which is worse than acting. It ends by naming what actually forces a man into what he does not want: desire, and the anger it turns into when blocked.",
+        "verseCount": 43
+      },
+      {
+        "number": 4,
+        "title": "The Yoga of Knowledge and Action",
+        "sanskritTitle": "ज्ञानकर्मसंन्यासयोग",
+        "subtitle": "Why the Divine Takes Birth",
+        "summary": "Krishna says he taught this yoga at the beginning of time, and Arjuna — who grew up beside him — asks the obvious question of how that could be. The answer is the Gita's account of avatāra: whenever dharma declines, he takes form, by his own will rather than by karma. The chapter then turns to the hardest idea in the book, seeing action in inaction, lists the many forms sacrifice can take, and ends by handing Arjuna a sword meant for his own doubt.",
+        "verseCount": 42
+      },
+      {
+        "number": 5,
+        "title": "The Yoga of Renunciation",
+        "sanskritTitle": "कर्मसंन्यासयोग",
+        "subtitle": "The Lotus Leaf in Water",
+        "summary": "Arjuna asks again which is better — giving up action, or acting — and this time gets a plain answer: both arrive, but acting is the surer road, because renunciation without it is hard to reach. The chapter's image is the lotus leaf, which lives in the water without being wetted: the point was never to leave the world. It closes with the equal vision that sees the same thing in a brahmin, a cow and an outcaste, and with the gentlest of Krishna's names for himself — friend of all beings.",
+        "verseCount": 29
+      },
+      {
+        "number": 6,
+        "title": "The Yoga of Meditation",
+        "sanskritTitle": "आत्मसंयमयोग",
+        "subtitle": "A Lamp in a Windless Place",
+        "summary": "The most practical chapter in the Gita. It gives the seat, the posture, the gaze, and the warning that this works for neither the man who eats too much nor the one who fasts — moderation in food, sleep and effort is the condition. Arjuna objects that the mind is as hard to hold as the wind, and is not contradicted: yes, Krishna says, but practice and dispassion hold it. It ends with the question every serious beginner asks — what happens if I try and fail — and the gentlest answer in the book.",
+        "verseCount": 47
+      },
+      {
+        "number": 7,
+        "title": "The Yoga of Knowledge and Realisation",
+        "sanskritTitle": "ज्ञानविज्ञानयोग",
+        "subtitle": "Beads on a Thread",
+        "summary": "Krishna turns from method to himself. He divides his nature into the eight things that make up matter — including mind and ego — and the conscious nature that holds the world up, then names himself the taste in water, the light of the sun, the fragrance of the earth. Four kinds of people come to him, and the one in trouble is listed first. Most striking is his answer to those who worship other gods: whatever form a person approaches with faith, it is he who makes that faith firm.",
+        "verseCount": 30
+      },
+      {
+        "number": 8,
+        "title": "The Yoga of the Imperishable",
+        "sanskritTitle": "अक्षरब्रह्मयोग",
+        "subtitle": "Remember Me and Fight",
+        "summary": "Arjuna asks seven terms to be defined, but the question he cares about is the last one: how is God to be known at the hour of death? The answer is that the final thought is not chosen — it rises from what a life has been steeped in, which is why the instruction is to remember always and fight anyway. The chapter then opens out to cosmic time, where a thousand ages make one day of Brahma and even the highest world sends you back, and closes on the two paths, of light and of smoke.",
+        "verseCount": 28
+      },
+      {
+        "number": 9,
+        "title": "The Yoga of Royal Knowledge",
+        "sanskritTitle": "राजविद्याराजगुह्ययोग",
+        "subtitle": "A Leaf, a Flower, a Fruit, Water",
+        "summary": "Called the king of sciences and the king of secrets, and — unusually — said to be pleasant to practise and knowable directly rather than on trust. Krishna holds all beings without being held by them, as space holds wind. Then the chapter turns unmistakably warm: he carries what his devotees lack and keeps what they have, he accepts a leaf or a cup of water offered with love, and the door stands open to everyone, including those the society of the time shut out.",
+        "verseCount": 34
+      },
+      {
+        "number": 10,
+        "title": "The Yoga of Divine Glories",
+        "sanskritTitle": "विभूतियोग",
+        "subtitle": "Wherever You See Splendour",
+        "summary": "Arjuna, who once questioned how Krishna could have taught the sun, now says plainly that he believes all of it — and asks a practical question instead: in what forms should I hold you in mind? The answer is a long list — the sun among lights, the Ganga among rivers, silence among secrets, and, disarmingly, Arjuna himself among the Pandavas. It ends by turning the list into a rule: wherever anything is glorious or powerful, that is a spark of him.",
+        "verseCount": 42
+      },
+      {
+        "number": 11,
+        "title": "The Vision of the Universal Form",
+        "sanskritTitle": "विश्वरूपदर्शनयोग",
+        "subtitle": "I Am Time, Destroyer of Worlds",
+        "summary": "Arjuna asks to see what he has been told, and is given divine eyes to see it with. What follows is the most frightening passage in the Gita: a form with no beginning or end, brighter than a thousand suns, into whose burning mouths the warriors of both armies are rushing like moths. When he asks who this is, the answer is one word — Time. He is told the men he fears to kill are already dead, and that he is to be the instrument. Then he begs for the familiar face back, and gets it.",
+        "verseCount": 55
+      },
+      {
+        "number": 12,
+        "title": "The Yoga of Devotion",
+        "sanskritTitle": "भक्तियोग",
+        "subtitle": "If You Cannot Do That, Then This",
+        "summary": "Having just seen the formless and been unable to bear it, Arjuna asks whether worshipping God with form is the lesser path. It is not, he is told — it is the surer one, because the formless is hard for anyone who has a body. Then comes the Gita's kindest passage: four ways down, each easier than the last, so that no one is left without a door. It ends with the portrait of the devotee — beginning not with ritual but with bearing no hatred towards any living thing.",
+        "verseCount": 20
+      },
+      {
+        "number": 13,
+        "title": "The Field and Its Knower",
+        "sanskritTitle": "क्षेत्रक्षेत्रज्ञविभागयोग",
+        "subtitle": "The Body Is a Field; Something Knows It",
+        "summary": "The body is called a field, and what knows it is called the knower — and the knower in every body is one. What follows is the Gita's most analytical chapter: what the field is made of (mind and ego included), what the knower is (neither being nor non-being, far away and very near), and, remarkably, a definition of knowledge that contains no facts at all — only humility, sincerity, non-violence, patience. It ends by saying that even those who merely hear this from others cross over.",
+        "verseCount": 34
+      },
+      {
+        "number": 14,
+        "title": "The Three Strands of Nature",
+        "sanskritTitle": "गुणत्रयविभागयोग",
+        "subtitle": "Even Goodness Is a Golden Chain",
+        "summary": "Everything in a person is woven from three strands — clarity, restlessness, and inertia — and all three bind, including the good one, which binds by happiness and by knowledge. The chapter gives the signs of each so a person can tell which is uppermost in them at any hour, and notes that they trade places constantly, which is why no one is permanently anything. Freedom comes not from fighting them but from seeing that they, and not you, are what acts.",
+        "verseCount": 27
+      },
+      {
+        "number": 15,
+        "title": "The Yoga of the Supreme Person",
+        "sanskritTitle": "पुरुषोत्तमयोग",
+        "subtitle": "The Tree With Its Roots Above",
+        "summary": "The shortest chapter, and one of the most quoted. The world is an inverted fig tree — roots above, branches spreading downward, secondary roots binding into human action — and the axe for it is non-attachment. Then the chapter turns warm and close: the soul is an eternal fragment of him, carried from body to body as wind carries scent; he is the light in the sun, the sap in plants, and the fire that digests the food in every stomach.",
+        "verseCount": 20
+      },
+      {
+        "number": 16,
+        "title": "The Divine and the Demonic",
+        "sanskritTitle": "दैवासुरसम्पद्विभागयोग",
+        "subtitle": "Three Gates of Hell",
+        "summary": "Two kinds of people, divided not by birth or belief but by temperament. Twenty-six qualities are listed on one side, beginning with fearlessness and including such small things as not carrying tales; six on the other, all growing from one root — thinking oneself large. The chapter then does something unusual: it speaks in the demonic man's own voice, and the voice is uncomfortably familiar. It ends by naming the three gates through which all of it enters — desire, anger, greed.",
+        "verseCount": 24
+      },
+      {
+        "number": 17,
+        "title": "The Three Kinds of Faith",
+        "sanskritTitle": "श्रद्धात्रयविभागयोग",
+        "subtitle": "A Man Is What His Faith Is",
+        "summary": "Arjuna asks what becomes of people who worship sincerely but without knowing the rules, and the answer reframes the question: faith itself comes in three kinds, and a person is whatever his faith is. The chapter then becomes surprisingly domestic — food, offerings, austerity and charity each sorted three ways, so that the same act done for display, or grudgingly, or with contempt, becomes a different thing. It ends where it began: without faith, none of it counts.",
+        "verseCount": 28
+      },
+      {
+        "number": 18,
+        "title": "The Yoga of Liberation",
+        "sanskritTitle": "मोक्षसंन्यासयोग",
+        "subtitle": "Reflect, and Do as You Wish",
+        "summary": "The longest chapter, and the one that gathers everything. Arjuna asks his last question — what is the difference between giving up work and giving up its fruit — and the answer is the Gita's whole argument in one word: only the fruit. Knowledge, action, doer, understanding, firmness and happiness are each sorted three ways, work becomes worship, and then, after seven hundred verses, Krishna hands the decision back: reflect on this fully, and do as you wish. What follows is the promise, the final surrender, and Arjuna's four quiet words — I will do it.",
+        "verseCount": 78
+      }
+    ]
+  },
+  {
+    "id": "isha_upanishad",
+    "title": "Isha Upanishad",
+    "sanskritTitle": "ईशोपनिषद्",
+    "subtitle": "Eighteen verses, and the whole of Vedanta",
+    "description": "The shortest of the principal Upanishads and, by tradition, the first — it sits inside the Shukla Yajurveda rather than after it, which no other Upanishad does. Eighteen verses that begin by placing everything inside the divine and end asking the sun to move its disc aside. Gandhi said that if every other scripture were lost and only the first verse of this one survived, Hinduism would live on.",
+    "emoji": "📜",
+    "order": 2,
+    "categoryId": "gayatri",
+    "chapterNoun": "Part",
+    "source": "Shukla Yajurveda, Vajasaneyi Samhita, adhyaya 40 — the Kanva recension.",
+    "isComplete": true,
+    "gradient": ["#B8860B", "#F2D06B"],
+    "chapters": [
+      {
+        "number": 1,
+        "title": "Isha Upanishad",
+        "sanskritTitle": "ईशावास्योपनिषद्",
+        "subtitle": "The complete text",
+        "summary": "All eighteen verses, preceded by the shanti mantra that traditionally opens and closes them. Short enough to read at one sitting, and meant to be.",
+        "verseCount": 19
+      }
+    ]
+  }
+]

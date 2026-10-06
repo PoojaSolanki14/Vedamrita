@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_name">Today\'s Shloka</string>
+    <string name="widget_description">The verse of the day, with its meaning.</string>
+
+    <!-- Shown before the app has ever run and stored a verse. Worded as a
+         prompt rather than as an error, because on a fresh install this is the
+         normal state and nothing has gone wrong. -->
+    <string name="widget_empty_title">Vedamrita</string>
+    <string name="widget_empty_sanskrit">ॐ</string>
+    <string name="widget_empty_meaning">Open the app to see today\'s shloka here.</string>
+</resources>

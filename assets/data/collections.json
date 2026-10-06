@@ -1,0 +1,191 @@
+[
+  {
+    "id": "beginners_path",
+    "title": "Beginner's Path",
+    "subtitle": "Start here",
+    "description": "Eight short, well-known verses that almost every Hindu household already recites. Nothing here is longer than a few lines, and each one is a complete prayer on its own — a good place to begin if you have never read scripture before.",
+    "emoji": "🌱",
+    "order": 1,
+    "isFeatured": true,
+    "gradient": ["#2E6B4F", "#7CC49A"],
+    "contentIds": [
+      "ganesha_vakratunda",
+      "gayatri_mantra",
+      "daily_karagre_vasate",
+      "shiva_mahamrityunjaya",
+      "saraswati_vandana",
+      "hanuman_manojavam",
+      "daily_sarve_bhavantu_sukhinah",
+      "krishna_mahamantra"
+    ]
+  },
+  {
+    "id": "morning_rituals",
+    "title": "Morning Rituals",
+    "subtitle": "From waking to the first meal",
+    "description": "The small prayers that traditionally shape the first hour of a day — looking at your hands on waking, asking the earth's forgiveness before standing, greeting the sun, and blessing food before eating.",
+    "emoji": "🌅",
+    "order": 2,
+    "isFeatured": true,
+    "gradient": ["#B8860B", "#F2D06B"],
+    "contentIds": [
+      "daily_karagre_vasate",
+      "daily_samudra_vasane",
+      "gayatri_mantra",
+      "gayatri_surya",
+      "daily_guru_brahma",
+      "daily_brahmarpanam"
+    ]
+  },
+  {
+    "id": "evening_stillness",
+    "title": "Evening Stillness",
+    "subtitle": "Winding down",
+    "description": "Verses for the end of a day — the universal peace mantras, the prayer for untroubled sleep, and the closing verse of complete refuge that traditionally ends an aarti.",
+    "emoji": "🌙",
+    "order": 3,
+    "gradient": ["#3A3A6B", "#8484BE"],
+    "contentIds": [
+      "daily_asato_ma",
+      "daily_sarve_bhavantu_sukhinah",
+      "daily_ram_skandam",
+      "daily_twameva_mata",
+      "vishnu_mangalam_bhagavan"
+    ]
+  },
+  {
+    "id": "for_courage",
+    "title": "For Courage",
+    "subtitle": "When you need strength",
+    "description": "Recited for centuries in moments of fear, difficulty and doubt. The Hanuman verses are the traditional choice for facing something hard; the Gita passages are for the moment before you act.",
+    "emoji": "🚩",
+    "order": 4,
+    "isFeatured": true,
+    "gradient": ["#B33A2B", "#EE8A4E"],
+    "contentIds": [
+      "hanuman_chalisa",
+      "hanuman_sankat_mochan",
+      "hanuman_bajrang_baan",
+      "bg_2_47",
+      "bg_6_5",
+      "rama_raksha_stotra"
+    ]
+  },
+  {
+    "id": "for_grief",
+    "title": "In Times of Loss",
+    "subtitle": "On death and what continues",
+    "description": "The verses traditionally turned to in bereavement. The Gita's teaching on the soul is the oldest and most direct consolation in the tradition — it does not deny the loss, it reframes what was lost.",
+    "emoji": "🪷",
+    "order": 5,
+    "gradient": ["#2E4A6B", "#6B93C0"],
+    "contentIds": [
+      "bg_2_20",
+      "bg_2_13",
+      "shiva_mahamrityunjaya",
+      "daily_asato_ma",
+      "vishnu_shantakaram"
+    ]
+  },
+  {
+    "id": "before_study",
+    "title": "Before Study",
+    "subtitle": "For students and exams",
+    "description": "What is traditionally recited before opening a book, beginning a new subject, or sitting an examination. Every one is short enough to say in the seconds before you start.",
+    "emoji": "📖",
+    "order": 6,
+    "isFeatured": true,
+    "gradient": ["#6A5AA8", "#BFAEE8"],
+    "contentIds": [
+      "saraswati_namastubhyam",
+      "saraswati_vandana",
+      "ganesha_vakratunda",
+      "daily_guru_brahma",
+      "daily_om_sahana_vavatu",
+      "saraswati_gayatri"
+    ]
+  },
+  {
+    "id": "the_five_gayatris",
+    "title": "The Gayatri Mantras",
+    "subtitle": "One metre, many deities",
+    "description": "The Gayatri metre is the most sacred in the Vedas, and each deity has a mantra composed in it. They share an identical three-part structure — 'we know', 'we meditate on', 'may that inspire us' — which makes them unusually easy to learn together.",
+    "emoji": "🔆",
+    "order": 7,
+    "gradient": ["#B8860B", "#F2D06B"],
+    "contentIds": [
+      "gayatri_mantra",
+      "ganesha_gayatri",
+      "shiva_gayatri",
+      "hanuman_gayatri",
+      "krishna_gayatri",
+      "rama_gayatri",
+      "lakshmi_gayatri",
+      "saraswati_gayatri",
+      "devi_durga_gayatri",
+      "gayatri_surya"
+    ]
+  },
+  {
+    "id": "the_great_stotras",
+    "title": "The Great Stotras",
+    "subtitle": "Longer works, worth the time",
+    "description": "The major devotional compositions — Tulsidas, Shankaracharya, Vallabhacharya and Ravana. These reward slow, repeated reading rather than a single pass.",
+    "emoji": "📜",
+    "order": 8,
+    "gradient": ["#8E2450", "#E0709A"],
+    "contentIds": [
+      "hanuman_chalisa",
+      "shiva_tandava",
+      "shiva_rudrashtakam",
+      "devi_mahishasura_mardini",
+      "lakshmi_kanakadhara",
+      "krishna_madhurashtakam",
+      "rama_shri_ram_stuti",
+      "navagraha_aditya_hridayam"
+    ]
+  },
+  {
+    "id": "gita_essentials",
+    "title": "Gita Essentials",
+    "subtitle": "Ten verses that carry the whole",
+    "description": "If you read only ten verses of the Bhagavad Gita, these are the ten. Between them they cover duty without attachment, the nature of the soul, why the divine descends, the ladder from desire to ruin, and the final teaching of surrender.",
+    "emoji": "🕉",
+    "order": 9,
+    "isFeatured": true,
+    "gradient": ["#3D5A98", "#7B9BD4"],
+    "contentIds": [
+      "bg_2_47",
+      "bg_2_13",
+      "bg_2_20",
+      "bg_2_62_63",
+      "bg_4_7",
+      "bg_4_8",
+      "bg_6_5",
+      "bg_9_22",
+      "bg_12_13_14",
+      "bg_18_66"
+    ]
+  },
+  {
+    "id": "one_minute",
+    "title": "One-Minute Verses",
+    "subtitle": "Short enough for any day",
+    "description": "Single-verse prayers you can read in under a minute. For the days when there is no time for anything longer — which is most days, and which is fine.",
+    "emoji": "⏳",
+    "order": 10,
+    "gradient": ["#9C5A18", "#ECAF62"],
+    "contentIds": [
+      "ganesha_vakratunda",
+      "daily_karagre_vasate",
+      "daily_samudra_vasane",
+      "saraswati_namastubhyam",
+      "devi_sarva_mangala",
+      "vishnu_mangalam_bhagavan",
+      "rama_shri_ram_jai_ram",
+      "hanuman_gayatri",
+      "krishna_vasudeva_sutam",
+      "daily_twameva_mata"
+    ]
+  }
+]

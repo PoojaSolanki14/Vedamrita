@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ic_launcher_background">#FFF8E7</color>
+    <!-- AppColors.ivory — matches SplashScreen so the handover is invisible. -->
+    <color name="launch_background">#FFF8E7</color>
+</resources>

@@ -1,0 +1,262 @@
+[
+  {
+    "id": "bhagavad_gita",
+    "title": "Bhagavad Gita",
+    "subtitle": "The Song of the Divine",
+    "description": "Krishna's counsel to Arjuna on the field of Kurukshetra — 700 verses on duty, detachment and devotion. Phase 1 carries the most beloved shlokas; the complete 18 chapters follow.",
+    "emoji": "🕉",
+    "order": 1,
+    "isFeatured": true,
+    "tags": [
+      "gita",
+      "geeta",
+      "krishna",
+      "arjuna",
+      "kurukshetra",
+      "bhagwad",
+      "bhagavat"
+    ]
+  },
+  {
+    "id": "shiva",
+    "title": "Shiva",
+    "subtitle": "Mahadeva · The Auspicious One",
+    "description": "Mantras and stotras for Bholenath — the Mahamrityunjaya, the thunderous Tandava Stotram of Ravana, and the gentle Lingashtakam.",
+    "emoji": "🔱",
+    "order": 2,
+    "isFeatured": true,
+    "tags": [
+      "shiv",
+      "mahadev",
+      "bholenath",
+      "shankar",
+      "rudra",
+      "neelkanth",
+      "shambhu"
+    ]
+  },
+  {
+    "id": "hanuman",
+    "title": "Hanuman",
+    "subtitle": "Sankat Mochan · Remover of Troubles",
+    "description": "Tulsidas's Chalisa and the great Hanuman stotras — recited for courage, protection and unwavering devotion.",
+    "emoji": "🚩",
+    "order": 3,
+    "isFeatured": true,
+    "tags": [
+      "hanumaan",
+      "bajrangbali",
+      "maruti",
+      "anjaneya",
+      "pavanputra",
+      "kesari nandan"
+    ]
+  },
+  {
+    "id": "krishna",
+    "title": "Krishna",
+    "subtitle": "Murlidhar · The Enchanter",
+    "description": "The sweetness of Vrindavan — Madhurashtakam, the Mahamantra, and verses to Damodara and Govinda.",
+    "emoji": "🦚",
+    "order": 4,
+    "isFeatured": true,
+    "tags": [
+      "krishn",
+      "kanha",
+      "govind",
+      "madhav",
+      "gopal",
+      "murari",
+      "damodar",
+      "vasudev"
+    ]
+  },
+  {
+    "id": "rama",
+    "title": "Rama",
+    "subtitle": "Maryada Purushottam",
+    "description": "Ram Raksha Stotra, Tulsidas's Ram Stuti and the mantras of the ideal king — the shield of the devoted.",
+    "emoji": "🏹",
+    "order": 5,
+    "isFeatured": true,
+    "tags": [
+      "ram",
+      "raghav",
+      "raghupati",
+      "sitaram",
+      "raghunandan",
+      "dasharathi"
+    ]
+  },
+  {
+    "id": "vishnu",
+    "title": "Vishnu",
+    "subtitle": "Narayana · The Preserver",
+    "description": "The dhyana verses of Vishnu, Achyutashtakam, and the opening of the Sahasranama — for peace and sustenance.",
+    "emoji": "🌀",
+    "order": 6,
+    "tags": [
+      "vishnu",
+      "narayan",
+      "hari",
+      "achyut",
+      "keshav",
+      "padmanabh",
+      "sahasranama"
+    ]
+  },
+  {
+    "id": "ganesha",
+    "title": "Ganesha",
+    "subtitle": "Vighnaharta · Remover of Obstacles",
+    "description": "Invoked before every beginning — Vakratunda Mahakaya, the Sankata Nashana Stotram and the Ganesha Gayatri.",
+    "emoji": "🪔",
+    "order": 7,
+    "isFeatured": true,
+    "tags": [
+      "ganesh",
+      "ganpati",
+      "vinayak",
+      "gajanan",
+      "lambodar",
+      "ekdant",
+      "vighnaharta"
+    ]
+  },
+  {
+    "id": "lakshmi",
+    "title": "Lakshmi",
+    "subtitle": "Shri · Goddess of Abundance",
+    "description": "Shri Suktam, Kanakadhara Stotram and the Mahalakshmi Ashtakam — for prosperity of both wealth and spirit.",
+    "emoji": "🌸",
+    "order": 8,
+    "tags": [
+      "laxmi",
+      "lakshmi",
+      "shri",
+      "sri",
+      "mahalakshmi",
+      "kamala",
+      "padma"
+    ]
+  },
+  {
+    "id": "saraswati",
+    "title": "Saraswati",
+    "subtitle": "Sharada · Goddess of Learning",
+    "description": "Prayers before study — the Vandana beginning 'Ya Kundendu', the Saraswati Gayatri and the student's invocation.",
+    "emoji": "📖",
+    "order": 9,
+    "tags": [
+      "saraswati",
+      "sarasvati",
+      "sharda",
+      "sharada",
+      "vagdevi",
+      "vidya",
+      "study"
+    ]
+  },
+  {
+    "id": "devi_shakti",
+    "title": "Devi & Shakti",
+    "subtitle": "Maa Durga · The Divine Mother",
+    "description": "The Mother in all her forms — Ya Devi Sarvabhuteshu, Mahishasura Mardini Stotram, Annapurna Stotram and the Durga mantras of Navratri.",
+    "emoji": "🌺",
+    "order": 10,
+    "isFeatured": true,
+    "tags": [
+      "durga",
+      "devi",
+      "shakti",
+      "ambe",
+      "bhavani",
+      "kali",
+      "chandi",
+      "navratri",
+      "amba",
+      "mataji"
+    ]
+  },
+  {
+    "id": "gayatri",
+    "title": "Gayatri",
+    "subtitle": "The Mother of the Vedas",
+    "description": "The supreme Vedic mantra to Savitr, and the deity-specific Gayatris that follow its metre.",
+    "emoji": "🔆",
+    "order": 11,
+    "tags": [
+      "gayatri",
+      "gaytri",
+      "savitri",
+      "vedmata",
+      "sandhya"
+    ]
+  },
+  {
+    "id": "navagraha",
+    "title": "Navagraha",
+    "subtitle": "The Nine Celestial Influences",
+    "description": "Aditya Hridayam and the nine graha mantras — Surya through Ketu — recited for balance and relief from planetary affliction.",
+    "emoji": "🪐",
+    "order": 12,
+    "tags": [
+      "navgrah",
+      "graha",
+      "surya",
+      "chandra",
+      "mangal",
+      "budh",
+      "guru",
+      "shukra",
+      "shani",
+      "rahu",
+      "ketu",
+      "planet"
+    ]
+  },
+  {
+    "id": "daily_prayers",
+    "title": "Daily Prayers",
+    "subtitle": "Morning to Night",
+    "description": "The small prayers that shape a day — on waking, before food, before study, before sleep, and the universal Shanti mantras.",
+    "emoji": "🙏",
+    "order": 13,
+    "isFeatured": true,
+    "tags": [
+      "daily",
+      "morning",
+      "evening",
+      "night",
+      "food",
+      "bhojan",
+      "shanti",
+      "peace",
+      "prarthana",
+      "nitya"
+    ]
+  },
+  {
+    "id": "khodiyar",
+    "title": "Khodiyar Maa",
+    "subtitle": "Kuldevi of Gujarat",
+    "description": "Khodiyar Maa, born Janbai in Bhavnagar, is among the most widely worshipped kuldevis of Gujarat and Saurashtra. Her aarti, chhand and stuti are sung in Gujarati rather than Sanskrit, and are given here in their own language.",
+    "emoji": "🌺",
+    "order": 14,
+    "isFeatured": false,
+    "tags": [
+      "khodiyar",
+      "khodal",
+      "janbai",
+      "kuldevi",
+      "gujarat",
+      "saurashtra",
+      "rajpara",
+      "matel",
+      "maa",
+      "mataji",
+      "ખોડિયાર",
+      "ખોડલ"
+    ]
+  }
+]

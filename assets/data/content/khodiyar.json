@@ -1,0 +1,19 @@
+[
+  {
+    "id": "khodiyar_namaskar",
+    "categoryId": "khodiyar",
+    "title": "Khodiyar Namaskar Mantra",
+    "subtitle": "The invocation · ॐ श्री खोडियार मातायै नमः",
+    "order": 1,
+    "isDaily": false,
+    "isFeatured": false,
+    "isPopular": false,
+    "tags": ["khodiyar", "khodal", "mantra", "namaskar", "kuldevi", "ખોડિયાર"],
+    "translations": {
+      "sanskrit": "ॐ श्री खोडियार मातायै नमः॥",
+      "transliteration": "oṁ śhrī khoḍiyār mātāyai namaḥ ||",
+      "hindiMeaning": "श्री खोडियार माता को नमस्कार। यह वह छोटी-सी वन्दना है जो पूजा से पहले, दीप जलाते समय, या दिन में कभी भी कही जाती है।",
+      "gujaratiMeaning": "શ્રી ખોડિયાર માતાને નમસ્કાર. આ એ નાનકડી વંદના છે જે પૂજા પહેલાં, દીવો પ્રગટાવતી વખતે, અથવા દિવસમાં ક્યારેય પણ બોલાય છે."
+    }
+  }
+]

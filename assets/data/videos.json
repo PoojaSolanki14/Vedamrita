@@ -1,0 +1,248 @@
+[
+  {
+    "_comment": "Videos, attached to EITHER one shloka (contentId) or a whole category (categoryId) — exactly one, never both. Paste the YouTube URL in whatever form you copied it: watch?v=, youtu.be/, shorts/ and a bare id all parse, and extra parameters like ?si=, &list=, &index= and &start_radio= are ignored. Rows whose id will not parse, or that name neither target, are dropped by the loader and caught by a test — so a bad paste fails at review rather than as a black rectangle on someone's phone.",
+    "_kinds": "recitation | bhajan | explanation | learn",
+    "_note": "Use contentId when the video IS that verse — a Chalisa recitation, a Tandava Stotram reading, the Madhurashtakam sung. Use categoryId when it is devotional music about the deity without being any particular shloka, which is most Gujarati bhajan, garba and dakla."
+  },
+
+  {
+    "contentId": "hanuman_chalisa",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=qwNS5KwwGeI&list=RDqwNS5KwwGeI&start_radio=1",
+        "title": "हनुमान चालीसा · Hanuman Chalisa",
+        "kind": "recitation"
+      }
+    ]
+  },
+  {
+    "categoryId": "hanuman",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=Abk7L9zmbG4&list=RDAbk7L9zmbG4&start_radio=1",
+        "title": "Aasman Ko Chukar Dekha",
+        "kind": "bhajan"
+      }
+    ]
+  },
+
+  {
+    "contentId": "shiva_tandava",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=2MZ2xZCX1BY&list=RD2MZ2xZCX1BY&start_radio=1",
+        "title": "Shiva Tandava Stotram — all 18 shlokas",
+        "kind": "recitation"
+      }
+    ]
+  },
+  {
+    "contentId": "shiva_rudrashtakam",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=081bLdQKX-Q&list=RD081bLdQKX-Q&start_radio=1",
+        "title": "Namami Shamishan",
+        "kind": "recitation"
+      }
+    ]
+  },
+  {
+    "categoryId": "shiva",
+    "videos": [
+      {
+        "url": "https://youtu.be/XIECYNQVMSc?si=YJyUQsWxsVWADpun",
+        "title": "Aadesh: Alakh Niranjan",
+        "kind": "bhajan"
+      }
+    ]
+  },
+
+  {
+    "contentId": "krishna_madhurashtakam",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=swv2suH2e5A&list=RDswv2suH2e5A&start_radio=1",
+        "title": "Adharam Madhuram",
+        "kind": "recitation"
+      }
+    ]
+  },
+  {
+    "categoryId": "krishna",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=JYLEyMvj6sE&list=RDJYLEyMvj6sE&start_radio=1&rv=DGQ-KoKKfRU",
+        "title": "Rang Bhini Radha",
+        "kind": "bhajan"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=4CMFhc8N6gk&list=RDJYLEyMvj6sE&index=3",
+        "title": "Dwarika No Naath",
+        "kind": "bhajan"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=iraezTzB938&list=RDiraezTzB938&start_radio=1",
+        "title": "Naagar Nandji Na Laal",
+        "kind": "bhajan"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=CBb0XBH_fT0&list=RDCBb0XBH_fT0&start_radio=1",
+        "title": "Radha Ne Kaan Kare Vaat",
+        "kind": "bhajan"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=pipwFnSK2RA&list=RDpipwFnSK2RA&start_radio=1",
+        "title": "Tulsishyam",
+        "kind": "bhajan"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=xVU2UDaFOfE&list=RDxVU2UDaFOfE&start_radio=1",
+        "title": "Radha Gori Gori",
+        "kind": "bhajan"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=Pl-7N9WwXBA&list=RDGMEM916WJxafRUGgOvd6dVJkeQ&start_radio=1&rv=90H4cSeFUcM",
+        "title": "Thakar Mane Jiv Thi Vala",
+        "kind": "bhajan"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=NyvMwQgTJ9E&list=RDGMEMPipJmhsMq3GHGrfqf4WIqA&index=20",
+        "title": "Dev Dwarika Vada",
+        "kind": "bhajan"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=rQbmzIwQd_k&list=RDGMEMPipJmhsMq3GHGrfqf4WIqA&index=26",
+        "title": "Dhanya Dhanya Dwarikawala",
+        "kind": "bhajan"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=B4qSyd48zTs&list=RDGMEMPipJmhsMq3GHGrfqf4WIqA&index=32",
+        "title": "Mathura Ma Vagi Morli",
+        "kind": "bhajan"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=46f6aPSXN7Y&list=RDGMEMPipJmhsMq3GHGrfqf4WIqA&index=32",
+        "title": "Halaji Tara Hath Vakhanu",
+        "kind": "bhajan"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=lrRgJP8DraA&list=RDlrRgJP8DraA&start_radio=1",
+        "title": "Maara Ghat Maa Birajta Shrinathji",
+        "kind": "bhajan"
+      }
+    ]
+  },
+
+  {
+    "contentId": "gayatri_mantra",
+    "videos": [
+      {
+        "url": "https://youtu.be/SarlTxrAbIY?si=rFQuQ-xBiUqm-C3O",
+        "title": "Gayatri Mantra — with meaning and significance",
+        "kind": "explanation"
+      }
+    ]
+  },
+
+  {
+    "categoryId": "devi_shakti",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=pwezb1oHfPA&list=RDpwezb1oHfPA&start_radio=1",
+        "title": "Dakla 2",
+        "kind": "bhajan"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=IgFJTKMV6Zc&list=RDIgFJTKMV6Zc&start_radio=1",
+        "title": "Mari Mata Na Pagla",
+        "kind": "bhajan"
+      },
+      {
+        "url": "https://youtu.be/1bxqnNoONUk?si=mqcmU4t4RnmdZjWU",
+        "title": "Aave Joganiyu",
+        "kind": "bhajan"
+      },
+      {
+        "url": "https://youtu.be/DGQ-KoKKfRU?si=khcqKLDXVGEAaklt",
+        "title": "Ramva Avo Madi",
+        "kind": "bhajan"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=N185XSEE9b4&list=RDN185XSEE9b4&start_radio=1",
+        "title": "Arji Suni Ne Aai",
+        "kind": "bhajan"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=3rFTwWxo4w4&list=RD3rFTwWxo4w4&start_radio=1",
+        "title": "Khamma Keje",
+        "kind": "bhajan"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=hSaay100K8w&list=RDhSaay100K8w&start_radio=1",
+        "title": "Jogmaya",
+        "kind": "bhajan"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=O1iSN1Ie7aY&list=RDGMEM916WJxafRUGgOvd6dVJkeQ&start_radio=1&rv=xVU2UDaFOfE",
+        "title": "Vaage Vaage 2",
+        "kind": "bhajan"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=zE0bBFKauMA",
+        "title": "Dammar Daak 5 — Dakla",
+        "kind": "bhajan"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=6h3laiydIbE",
+        "title": "Dammar Daak 4 — Dakla",
+        "kind": "bhajan"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=yKz6y4-LVPI",
+        "title": "Dammar Daak 3 — Dakla",
+        "kind": "bhajan"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=ZvFL2CD8w1c",
+        "title": "Dammar Daak 2 — Dakla",
+        "kind": "bhajan"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=fumITwjiF8I&list=RDfumITwjiF8I&start_radio=1",
+        "title": "Ha Baai",
+        "kind": "bhajan"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=DNXqsjthfpw&list=RDGMEMPipJmhsMq3GHGrfqf4WIqA&index=9",
+        "title": "Bhedi Raho Bhagwati",
+        "kind": "bhajan"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=90H4cSeFUcM&list=RD90H4cSeFUcM&start_radio=1",
+        "title": "Bhagvati 2.0",
+        "kind": "bhajan"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=UtCoPWdmYmQ&list=RDGMEMPipJmhsMq3GHGrfqf4WIqA&index=8",
+        "title": "Bheliyo",
+        "kind": "bhajan"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=ADrU6kxcIsk&list=RDADrU6kxcIsk&start_radio=1",
+        "title": "Mogal Maadi",
+        "kind": "bhajan"
+      }
+    ]
+  },
+
+  {
+    "categoryId": "khodiyar",
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=-qPKcri-Krs&list=RD-qPKcri-Krs&start_radio=1",
+        "title": "Khodiyar Ramva Ne Ave",
+        "kind": "bhajan"
+      }
+    ]
+  }
+]

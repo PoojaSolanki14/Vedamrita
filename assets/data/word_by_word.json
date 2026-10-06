@@ -1,0 +1,207 @@
+[
+  {
+    "contentId": "gayatri_mantra",
+    "note": "तत्सवितुर्वरेण्यं is three words run together: तत् + सवितुः + वरेण्यम्. The visarga of सवितुः becomes र् before व — the same change that turns भूः + भुवः into भूर्भुवः in the opening line.",
+    "words": [
+      { "word": "ॐ", "translit": "oṁ", "hindi": "प्रणव — परब्रह्म का नाद", "gujarati": "પ્રણવ — પરબ્રહ્મનો નાદ", "english": "the primordial sound" },
+      { "word": "भूः", "translit": "bhūḥ", "hindi": "पृथ्वी लोक", "gujarati": "પૃથ્વી લોક", "english": "the earthly realm" },
+      { "word": "भुवः", "translit": "bhuvaḥ", "hindi": "अन्तरिक्ष लोक", "gujarati": "અંતરિક્ષ લોક", "english": "the mid-realm" },
+      { "word": "स्वः", "translit": "svaḥ", "hindi": "द्युलोक, स्वर्ग", "gujarati": "દ્યુલોક, સ્વર્ગ", "english": "the heavenly realm" },
+      { "word": "तत्", "translit": "tat", "hindi": "उस", "gujarati": "તે", "english": "that" },
+      { "word": "सवितुः", "translit": "savituḥ", "hindi": "सविता (सूर्य) का", "gujarati": "સવિતા (સૂર્ય)નું", "english": "of Savitr, the impeller", "grammar": "genitive singular" },
+      { "word": "वरेण्यम्", "translit": "vareṇyam", "hindi": "वरण करने योग्य, श्रेष्ठ", "gujarati": "વરણ કરવા યોગ્ય, શ્રેષ્ઠ", "english": "most worthy of choosing" },
+      { "word": "भर्गः", "translit": "bhargaḥ", "hindi": "तेज — वह प्रकाश जो पाप को जला दे", "gujarati": "તેજ — એ પ્રકાશ જે પાપને બાળી નાખે", "english": "purifying radiance" },
+      { "word": "देवस्य", "translit": "devasya", "hindi": "देव का", "gujarati": "દેવનું", "english": "of the divine", "grammar": "genitive singular" },
+      { "word": "धीमहि", "translit": "dhīmahi", "hindi": "हम ध्यान करते हैं", "gujarati": "અમે ધ્યાન કરીએ છીએ", "english": "we meditate upon" },
+      { "word": "धियः", "translit": "dhiyaḥ", "hindi": "बुद्धियों को", "gujarati": "બુદ્ધિઓને", "english": "our intellects", "grammar": "accusative plural" },
+      { "word": "यः", "translit": "yaḥ", "hindi": "जो", "gujarati": "જે", "english": "who" },
+      { "word": "नः", "translit": "naḥ", "hindi": "हमारी", "gujarati": "અમારી", "english": "our" },
+      { "word": "प्रचोदयात्", "translit": "prachodayāt", "hindi": "प्रेरित करे", "gujarati": "પ્રેરિત કરે", "english": "may he impel", "grammar": "optative — a wish, not a demand" }
+    ]
+  },
+  {
+    "contentId": "shiva_mahamrityunjaya",
+    "note": "माऽमृतात् is मा + अमृतात्, and the ऽ marks the अ the join swallowed. बन्धनान् is बन्धनात् with its त् assimilated to the म् that follows.",
+    "words": [
+      { "word": "ॐ", "translit": "oṁ", "hindi": "प्रणव", "gujarati": "પ્રણવ", "english": "the primordial sound" },
+      { "word": "त्र्यम्बकम्", "translit": "tryambakam", "hindi": "तीन नेत्रों वाले (शिव) को", "gujarati": "ત્રણ નેત્રોવાળા (શિવ)ને", "english": "the three-eyed one" },
+      { "word": "यजामहे", "translit": "yajāmahe", "hindi": "हम पूजते हैं", "gujarati": "અમે પૂજીએ છીએ", "english": "we worship" },
+      { "word": "सुगन्धिम्", "translit": "sugandhim", "hindi": "सुगन्ध से युक्त को", "gujarati": "સુગંધથી યુક્તને", "english": "the fragrant one" },
+      { "word": "पुष्टिवर्धनम्", "translit": "puṣhṭi-vardhanam", "hindi": "पोषण बढ़ाने वाले को", "gujarati": "પોષણ વધારનારને", "english": "increaser of nourishment" },
+      { "word": "उर्वारुकम्", "translit": "urvārukam", "hindi": "ककड़ी के फल को", "gujarati": "કાકડીના ફળને", "english": "the ripe gourd" },
+      { "word": "इव", "translit": "iva", "hindi": "की तरह", "gujarati": "ની જેમ", "english": "like" },
+      { "word": "बन्धनात्", "translit": "bandhanāt", "hindi": "डंठल से, बन्धन से", "gujarati": "ડીંટથી, બંધનથી", "english": "from the stalk, from bondage", "grammar": "ablative singular" },
+      { "word": "मृत्योः", "translit": "mṛityoḥ", "hindi": "मृत्यु से", "gujarati": "મૃત્યુથી", "english": "from death", "grammar": "ablative singular" },
+      { "word": "मुक्षीय", "translit": "mukṣhīya", "hindi": "मैं मुक्त हो जाऊँ", "gujarati": "હું મુક્ત થાઉં", "english": "may I be freed" },
+      { "word": "मा", "translit": "mā", "hindi": "नहीं", "gujarati": "નહીં", "english": "not" },
+      { "word": "अमृतात्", "translit": "amṛitāt", "hindi": "अमरता से", "gujarati": "અમરતાથી", "english": "from immortality", "grammar": "ablative singular" }
+    ]
+  },
+  {
+    "contentId": "ganesha_vakratunda",
+    "note": "The first line is entirely vocative — three ways of addressing Ganesha before a single thing is asked for. The request waits until the second line.",
+    "words": [
+      { "word": "वक्रतुण्ड", "translit": "vakra-tuṇḍa", "hindi": "हे वक्र सूँड वाले", "gujarati": "હે વક્ર સૂંઢવાળા", "english": "O curved-trunked one", "grammar": "vocative" },
+      { "word": "महाकाय", "translit": "mahā-kāya", "hindi": "हे विशाल शरीर वाले", "gujarati": "હે વિશાળ શરીરવાળા", "english": "O mighty-bodied one", "grammar": "vocative" },
+      { "word": "सूर्यकोटिसमप्रभ", "translit": "sūrya-koṭi-sama-prabha", "hindi": "हे करोड़ों सूर्यों के समान तेज वाले", "gujarati": "હે કરોડો સૂર્યોના સમાન તેજવાળા", "english": "O one radiant as ten million suns", "grammar": "vocative" },
+      { "word": "निर्विघ्नम्", "translit": "nirvighnam", "hindi": "विघ्न रहित", "gujarati": "વિઘ્ન રહિત", "english": "free of obstacles" },
+      { "word": "कुरु", "translit": "kuru", "hindi": "कीजिए", "gujarati": "કરો", "english": "make", "grammar": "imperative" },
+      { "word": "मे", "translit": "me", "hindi": "मेरे लिए", "gujarati": "મારા માટે", "english": "for me" },
+      { "word": "देव", "translit": "deva", "hindi": "हे देव", "gujarati": "હે દેવ", "english": "O god", "grammar": "vocative" },
+      { "word": "सर्वकार्येषु", "translit": "sarva-kāryeṣhu", "hindi": "सब कार्यों में", "gujarati": "સર્વ કાર્યોમાં", "english": "in all undertakings", "grammar": "locative plural" },
+      { "word": "सर्वदा", "translit": "sarvadā", "hindi": "सदा", "gujarati": "સદા", "english": "always" }
+    ]
+  },
+  {
+    "contentId": "bg_2_47",
+    "note": "कर्मण्येवाधिकारस्ते packs four words into one written string: कर्मणि + एव + अधिकारः + ते. सङ्गोऽस्त्व is सङ्गः + अस्तु, with the avagraha again marking a lost अ.",
+    "words": [
+      { "word": "कर्मणि", "translit": "karmaṇi", "hindi": "कर्म में", "gujarati": "કર્મમાં", "english": "in action", "grammar": "locative singular" },
+      { "word": "एव", "translit": "eva", "hindi": "ही", "gujarati": "જ", "english": "only" },
+      { "word": "अधिकारः", "translit": "adhikāraḥ", "hindi": "अधिकार", "gujarati": "અધિકાર", "english": "entitlement" },
+      { "word": "ते", "translit": "te", "hindi": "तेरा", "gujarati": "તારો", "english": "your" },
+      { "word": "मा", "translit": "mā", "hindi": "कभी नहीं", "gujarati": "ક્યારેય નહીં", "english": "never" },
+      { "word": "फलेषु", "translit": "phaleṣhu", "hindi": "फलों में", "gujarati": "ફળોમાં", "english": "in the fruits", "grammar": "locative plural" },
+      { "word": "कदाचन", "translit": "kadāchana", "hindi": "कभी भी", "gujarati": "ક્યારેય પણ", "english": "at any time" },
+      { "word": "कर्मफलहेतुः", "translit": "karma-phala-hetuḥ", "hindi": "कर्मफल को कारण मानने वाला", "gujarati": "કર્મફળને કારણ માનનાર", "english": "one whose motive is the fruit of action" },
+      { "word": "भूः", "translit": "bhūḥ", "hindi": "हो", "gujarati": "થા", "english": "be", "grammar": "imperative" },
+      { "word": "सङ्गः", "translit": "saṅgaḥ", "hindi": "आसक्ति", "gujarati": "આસક્તિ", "english": "attachment" },
+      { "word": "अस्तु", "translit": "astu", "hindi": "हो", "gujarati": "થાઓ", "english": "let there be" },
+      { "word": "अकर्मणि", "translit": "akarmaṇi", "hindi": "अकर्म में, निष्क्रियता में", "gujarati": "અકર્મમાં, નિષ્ક્રિયતામાં", "english": "in inaction", "grammar": "locative singular" }
+    ]
+  },
+  {
+    "contentId": "bg_18_66",
+    "note": "मामेकं is माम् + एकम्. This is the verse traditionally called the charama shloka — the last word of the Gita's teaching.",
+    "words": [
+      { "word": "सर्वधर्मान्", "translit": "sarva-dharmān", "hindi": "सब धर्मों को", "gujarati": "સર્વ ધર્મોને", "english": "all duties", "grammar": "accusative plural" },
+      { "word": "परित्यज्य", "translit": "parityajya", "hindi": "छोड़कर", "gujarati": "છોડીને", "english": "having abandoned" },
+      { "word": "माम्", "translit": "mām", "hindi": "मेरी", "gujarati": "મારી", "english": "me" },
+      { "word": "एकम्", "translit": "ekam", "hindi": "एक ही की", "gujarati": "એક જની", "english": "alone" },
+      { "word": "शरणम्", "translit": "śharaṇam", "hindi": "शरण में", "gujarati": "શરણમાં", "english": "refuge" },
+      { "word": "व्रज", "translit": "vraja", "hindi": "जा", "gujarati": "જા", "english": "go", "grammar": "imperative" },
+      { "word": "अहम्", "translit": "aham", "hindi": "मैं", "gujarati": "હું", "english": "I" },
+      { "word": "त्वाम्", "translit": "tvām", "hindi": "तुझे", "gujarati": "તને", "english": "you" },
+      { "word": "सर्वपापेभ्यः", "translit": "sarva-pāpebhyaḥ", "hindi": "सब पापों से", "gujarati": "સર્વ પાપોથી", "english": "from all sins", "grammar": "ablative plural" },
+      { "word": "मोक्षयिष्यामि", "translit": "mokṣhayiṣhyāmi", "hindi": "मुक्त कर दूँगा", "gujarati": "મુક્ત કરી દઈશ", "english": "I shall liberate", "grammar": "future tense" },
+      { "word": "मा", "translit": "mā", "hindi": "मत", "gujarati": "ન", "english": "do not" },
+      { "word": "शुचः", "translit": "śhuchaḥ", "hindi": "शोक कर", "gujarati": "શોક કર", "english": "grieve" }
+    ]
+  },
+  {
+    "contentId": "daily_sarve_bhavantu_sukhinah",
+    "note": "Every verb here is a wish rather than a statement — भवन्तु, सन्तु, पश्यन्तु. The three closing शान्तिः address the three sources of trouble: what comes from oneself, what comes from other beings, and what no one controls.",
+    "words": [
+      { "word": "सर्वे", "translit": "sarve", "hindi": "सब", "gujarati": "સર્વ", "english": "all" },
+      { "word": "भवन्तु", "translit": "bhavantu", "hindi": "हों", "gujarati": "થાઓ", "english": "may they be", "grammar": "imperative, third person plural" },
+      { "word": "सुखिनः", "translit": "sukhinaḥ", "hindi": "सुखी", "gujarati": "સુખી", "english": "happy" },
+      { "word": "सन्तु", "translit": "santu", "hindi": "हों", "gujarati": "થાઓ", "english": "may they be" },
+      { "word": "निरामयाः", "translit": "nirāmayāḥ", "hindi": "रोग रहित", "gujarati": "રોગ રહિત", "english": "free from illness" },
+      { "word": "भद्राणि", "translit": "bhadrāṇi", "hindi": "कल्याणकारी बातें", "gujarati": "કલ્યાણકારી વાતો", "english": "auspicious things" },
+      { "word": "पश्यन्तु", "translit": "paśhyantu", "hindi": "देखें", "gujarati": "જુએ", "english": "may they see" },
+      { "word": "मा", "translit": "mā", "hindi": "न", "gujarati": "ન", "english": "not" },
+      { "word": "कश्चित्", "translit": "kaśhchit", "hindi": "कोई भी", "gujarati": "કોઈ પણ", "english": "anyone" },
+      { "word": "दुःखभाक्", "translit": "duḥkha-bhāk", "hindi": "दुःख का भागी", "gujarati": "દુઃખનો ભાગી", "english": "a sharer in sorrow" },
+      { "word": "भवेत्", "translit": "bhavet", "hindi": "हो", "gujarati": "થાય", "english": "may become", "grammar": "optative" },
+      { "word": "शान्तिः", "translit": "śhāntiḥ", "hindi": "शान्ति", "gujarati": "શાંતિ", "english": "peace" }
+    ]
+  },
+  {
+    "contentId": "daily_asato_ma",
+    "note": "मा here is not the usual negative particle — it is the short accusative of अस्मद्, meaning \"me\". Read as \"not\", the whole prayer inverts into its opposite.",
+    "words": [
+      { "word": "असतः", "translit": "asataḥ", "hindi": "असत् से — जो नहीं है उससे", "gujarati": "અસત્‌થી — જે નથી તેનાથી", "english": "from the unreal", "grammar": "ablative singular" },
+      { "word": "मा", "translit": "mā", "hindi": "मुझे", "gujarati": "મને", "english": "me", "grammar": "accusative of अस्मद्, not the negative particle" },
+      { "word": "सत्", "translit": "sat", "hindi": "सत् की ओर — जो है उसकी ओर", "gujarati": "સત્ તરફ — જે છે તેની તરફ", "english": "to the real" },
+      { "word": "गमय", "translit": "gamaya", "hindi": "ले चल", "gujarati": "લઈ જા", "english": "lead", "grammar": "causative imperative — \"cause me to go\"" },
+      { "word": "तमसः", "translit": "tamasaḥ", "hindi": "अन्धकार से", "gujarati": "અંધકારથી", "english": "from darkness", "grammar": "ablative singular" },
+      { "word": "ज्योतिः", "translit": "jyotiḥ", "hindi": "प्रकाश की ओर", "gujarati": "પ્રકાશ તરફ", "english": "to light" },
+      { "word": "मृत्योः", "translit": "mṛityoḥ", "hindi": "मृत्यु से", "gujarati": "મૃત્યુથી", "english": "from death", "grammar": "ablative singular" },
+      { "word": "अमृतम्", "translit": "amṛitam", "hindi": "अमरता की ओर", "gujarati": "અમરતા તરફ", "english": "to immortality" }
+    ]
+  },
+  {
+    "contentId": "ganesha_shuklambaradharam",
+    "note": "सर्वविघ्नोपशान्तये is सर्व + विघ्न + उपशान्तये, where विघ्न and उप merge into विघ्नो. Every word before ध्यायेत् describes the one being meditated on.",
+    "words": [
+      { "word": "शुक्लाम्बरधरम्", "translit": "śhuklāmbara-dharam", "hindi": "श्वेत वस्त्र धारण करने वाले को", "gujarati": "શ્વેત વસ્ત્ર ધારણ કરનારને", "english": "clad in white" },
+      { "word": "विष्णुम्", "translit": "viṣhṇum", "hindi": "सर्वव्यापी को", "gujarati": "સર્વવ્યાપીને", "english": "the all-pervading one" },
+      { "word": "शशिवर्णम्", "translit": "śhaśhi-varṇam", "hindi": "चन्द्रमा के रंग वाले को", "gujarati": "ચંદ્રમાના રંગવાળાને", "english": "moon-hued" },
+      { "word": "चतुर्भुजम्", "translit": "chatur-bhujam", "hindi": "चार भुजाओं वाले को", "gujarati": "ચાર ભુજાવાળાને", "english": "four-armed" },
+      { "word": "प्रसन्नवदनम्", "translit": "prasanna-vadanam", "hindi": "प्रसन्न मुख वाले को", "gujarati": "પ્રસન્ન મુખવાળાને", "english": "of gracious countenance" },
+      { "word": "ध्यायेत्", "translit": "dhyāyet", "hindi": "ध्यान करना चाहिए", "gujarati": "ધ્યાન કરવું જોઈએ", "english": "one should meditate", "grammar": "optative" },
+      { "word": "सर्वविघ्नोपशान्तये", "translit": "sarva-vighnopaśhāntaye", "hindi": "सब विघ्नों की शान्ति के लिए", "gujarati": "સર્વ વિઘ્નોની શાંતિ માટે", "english": "for the quelling of all obstacles", "grammar": "dative — the purpose" }
+    ]
+  },
+  {
+    "contentId": "daily_twameva_mata",
+    "note": "त्वमेव is त्वम् + एव, and it opens seven of the eight clauses. The verse works by repetition rather than by argument.",
+    "words": [
+      { "word": "त्वम्", "translit": "tvam", "hindi": "तू", "gujarati": "તું", "english": "you" },
+      { "word": "एव", "translit": "eva", "hindi": "ही", "gujarati": "જ", "english": "alone" },
+      { "word": "माता", "translit": "mātā", "hindi": "माता", "gujarati": "માતા", "english": "mother" },
+      { "word": "च", "translit": "cha", "hindi": "और", "gujarati": "અને", "english": "and" },
+      { "word": "पिता", "translit": "pitā", "hindi": "पिता", "gujarati": "પિતા", "english": "father" },
+      { "word": "बन्धुः", "translit": "bandhuḥ", "hindi": "बन्धु", "gujarati": "બંધુ", "english": "kinsman" },
+      { "word": "सखा", "translit": "sakhā", "hindi": "सखा, मित्र", "gujarati": "સખા, મિત્ર", "english": "friend" },
+      { "word": "विद्या", "translit": "vidyā", "hindi": "विद्या", "gujarati": "વિદ્યા", "english": "knowledge" },
+      { "word": "द्रविणम्", "translit": "draviṇam", "hindi": "धन", "gujarati": "ધન", "english": "wealth" },
+      { "word": "सर्वम्", "translit": "sarvam", "hindi": "सब कुछ", "gujarati": "સર્વ કંઈ", "english": "everything" },
+      { "word": "मम", "translit": "mama", "hindi": "मेरा", "gujarati": "મારું", "english": "my" },
+      { "word": "देवदेव", "translit": "deva-deva", "hindi": "हे देवों के देव", "gujarati": "હે દેવોના દેવ", "english": "O god of gods", "grammar": "vocative" }
+    ]
+  },
+  {
+    "contentId": "daily_guru_brahma",
+    "note": "गुरुर्ब्रह्मा, गुरुर्विष्णुः, गुरुर्देवो are all गुरुः with its visarga changed by what follows — र् before a voiced sound, and unchanged before the स् of साक्षात्.",
+    "words": [
+      { "word": "गुरुः", "translit": "guruḥ", "hindi": "गुरु", "gujarati": "ગુરુ", "english": "the guru" },
+      { "word": "ब्रह्मा", "translit": "brahmā", "hindi": "ब्रह्मा — सृष्टि करने वाले", "gujarati": "બ્રહ્મા — સૃષ્ટિ કરનાર", "english": "Brahma, the creator" },
+      { "word": "विष्णुः", "translit": "viṣhṇuḥ", "hindi": "विष्णु — पालन करने वाले", "gujarati": "વિષ્ણુ — પાલન કરનાર", "english": "Vishnu, the sustainer" },
+      { "word": "देवः", "translit": "devaḥ", "hindi": "देव", "gujarati": "દેવ", "english": "the god" },
+      { "word": "महेश्वरः", "translit": "maheśhvaraḥ", "hindi": "महेश्वर — संहार करने वाले", "gujarati": "મહેશ્વર — સંહાર કરનાર", "english": "Maheshvara, the dissolver" },
+      { "word": "साक्षात्", "translit": "sākṣhāt", "hindi": "प्रत्यक्ष रूप से", "gujarati": "પ્રત્યક્ષ રૂપે", "english": "verily, directly" },
+      { "word": "परब्रह्म", "translit": "para-brahma", "hindi": "परब्रह्म", "gujarati": "પરબ્રહ્મ", "english": "the supreme Brahman" },
+      { "word": "तस्मै", "translit": "tasmai", "hindi": "उस", "gujarati": "તે", "english": "to that one", "grammar": "dative singular" },
+      { "word": "श्रीगुरवे", "translit": "śhrī-gurave", "hindi": "श्री गुरु को", "gujarati": "શ્રી ગુરુને", "english": "to the revered guru", "grammar": "dative singular" },
+      { "word": "नमः", "translit": "namaḥ", "hindi": "नमस्कार", "gujarati": "નમસ્કાર", "english": "salutation" }
+    ]
+  },
+  {
+    "contentId": "hanuman_manojavam",
+    "note": "जितेन्द्रियम् is जित + इन्द्रियम्, where अ and इ coalesce into ए. Everything up to शरणं is a description of Hanuman; the speaker's own act is the single last word.",
+    "words": [
+      { "word": "मनोजवम्", "translit": "mano-javam", "hindi": "मन के समान वेग वाले को", "gujarati": "મનના સમાન વેગવાળાને", "english": "swift as thought" },
+      { "word": "मारुततुल्यवेगम्", "translit": "māruta-tulya-vegam", "hindi": "वायु के समान गति वाले को", "gujarati": "વાયુના સમાન ગતિવાળાને", "english": "with speed equal to the wind" },
+      { "word": "जितेन्द्रियम्", "translit": "jitendriyam", "hindi": "इन्द्रियों को जीत लेने वाले को", "gujarati": "ઇન્દ્રિયોને જીતી લેનારને", "english": "who has mastered the senses" },
+      { "word": "बुद्धिमताम्", "translit": "buddhimatām", "hindi": "बुद्धिमानों में", "gujarati": "બુદ્ધિમાનોમાં", "english": "among the wise", "grammar": "genitive plural" },
+      { "word": "वरिष्ठम्", "translit": "variṣhṭham", "hindi": "श्रेष्ठतम को", "gujarati": "શ્રેષ્ઠતમને", "english": "the foremost" },
+      { "word": "वातात्मजम्", "translit": "vātātmajam", "hindi": "वायु के पुत्र को", "gujarati": "વાયુના પુત્રને", "english": "son of the wind" },
+      { "word": "वानरयूथमुख्यम्", "translit": "vānara-yūtha-mukhyam", "hindi": "वानर सेना के मुखिया को", "gujarati": "વાનર સેનાના મુખિયાને", "english": "chief of the vanara host" },
+      { "word": "श्रीरामदूतम्", "translit": "śhrī-rāma-dūtam", "hindi": "श्री राम के दूत को", "gujarati": "શ્રી રામના દૂતને", "english": "messenger of Shri Rama" },
+      { "word": "शरणम्", "translit": "śharaṇam", "hindi": "शरण", "gujarati": "શરણ", "english": "refuge" },
+      { "word": "प्रपद्ये", "translit": "prapadye", "hindi": "मैं जाता हूँ", "gujarati": "હું જાઉં છું", "english": "I take, I approach" }
+    ]
+  },
+  {
+    "contentId": "saraswati_vandana",
+    "note": "ब्रह्माच्युत is ब्रह्मा + अच्युत; निःशेषजाड्यापहा is निःशेष + जाड्य + अपहा. The four या clauses all describe one subject, which the verse does not name until सरस्वती in the last line.",
+    "words": [
+      { "word": "या", "translit": "yā", "hindi": "जो (देवी)", "gujarati": "જે (દેવી)", "english": "she who" },
+      { "word": "कुन्देन्दुतुषारहारधवला", "translit": "kundendu-tuṣhāra-hāra-dhavalā", "hindi": "कुन्द के फूल, चन्द्रमा, हिम और मोती के हार जैसी श्वेत", "gujarati": "કુંદના ફૂલ, ચંદ્રમા, હિમ અને મોતીના હાર જેવી શ્વેત", "english": "white as jasmine, the moon, snow and a strand of pearls" },
+      { "word": "शुभ्रवस्त्रावृता", "translit": "śhubhra-vastrāvṛitā", "hindi": "श्वेत वस्त्र से आवृत", "gujarati": "શ્વેત વસ્ત્રથી આવૃત", "english": "robed in white" },
+      { "word": "वीणावरदण्डमण्डितकरा", "translit": "vīṇā-vara-daṇḍa-maṇḍita-karā", "hindi": "जिनका हाथ वीणा के श्रेष्ठ दण्ड से सुशोभित है", "gujarati": "જેમનો હાથ વીણાના શ્રેષ્ઠ દંડથી સુશોભિત છે", "english": "whose hand is graced by the vina's staff" },
+      { "word": "श्वेतपद्मासना", "translit": "śhveta-padmāsanā", "hindi": "श्वेत कमल पर विराजमान", "gujarati": "શ્વેત કમળ પર વિરાજમાન", "english": "seated on a white lotus" },
+      { "word": "ब्रह्माच्युतशङ्करप्रभृतिभिः", "translit": "brahmāchyuta-śhaṅkara-prabhṛitibhiḥ", "hindi": "ब्रह्मा, अच्युत, शङ्कर आदि के द्वारा", "gujarati": "બ્રહ્મા, અચ્યુત, શંકર આદિ દ્વારા", "english": "by Brahma, Achyuta, Shankara and the rest", "grammar": "instrumental plural" },
+      { "word": "देवैः", "translit": "devaiḥ", "hindi": "देवताओं के द्वारा", "gujarati": "દેવતાઓ દ્વારા", "english": "by the gods", "grammar": "instrumental plural" },
+      { "word": "सदा", "translit": "sadā", "hindi": "सदा", "gujarati": "સદા", "english": "always" },
+      { "word": "वन्दिता", "translit": "vanditā", "hindi": "वन्दित, पूजित", "gujarati": "વંદિત, પૂજિત", "english": "adored" },
+      { "word": "सा", "translit": "sā", "hindi": "वह", "gujarati": "તે", "english": "she" },
+      { "word": "माम्", "translit": "mām", "hindi": "मेरी", "gujarati": "મારી", "english": "me" },
+      { "word": "पातु", "translit": "pātu", "hindi": "रक्षा करे", "gujarati": "રક્ષા કરે", "english": "may she protect", "grammar": "imperative" },
+      { "word": "सरस्वती", "translit": "sarasvatī", "hindi": "सरस्वती", "gujarati": "સરસ્વતી", "english": "Sarasvati" },
+      { "word": "भगवती", "translit": "bhagavatī", "hindi": "भगवती", "gujarati": "ભગવતી", "english": "the blessed one" },
+      { "word": "निःशेषजाड्यापहा", "translit": "niḥśheṣha-jāḍyāpahā", "hindi": "समस्त जड़ता को दूर करने वाली", "gujarati": "સમસ્ત જડતાને દૂર કરનારી", "english": "remover of all dullness" }
+    ]
+  }
+]

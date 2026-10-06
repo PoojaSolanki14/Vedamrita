@@ -1,0 +1,147 @@
+{
+  "vowels": [
+    { "letter": "अ", "translit": "a", "sounds": "the u in 'but' — short, unstressed", "mistake": "Not the a in 'father'. That is the long आ, and swapping them changes words." },
+    { "letter": "आ", "translit": "ā", "sounds": "the a in 'father' — held about twice as long as अ" },
+    { "letter": "इ", "translit": "i", "sounds": "the i in 'sit'" },
+    { "letter": "ई", "translit": "ī", "sounds": "the ee in 'feet'" },
+    { "letter": "उ", "translit": "u", "sounds": "the u in 'put'" },
+    { "letter": "ऊ", "translit": "ū", "sounds": "the oo in 'boot'" },
+    { "letter": "ऋ", "translit": "ṛi", "sounds": "a brief r with a trace of i, as in 'ritu'", "mistake": "It is a vowel, not the consonant र. In कृष्ण the ऋ carries the syllable." },
+    { "letter": "ए", "translit": "e", "sounds": "the a in 'gate', without the glide at the end" },
+    { "letter": "ऐ", "translit": "ai", "sounds": "closer to the a in 'cat' than to the English 'eye'" },
+    { "letter": "ओ", "translit": "o", "sounds": "the o in 'go', without the glide" },
+    { "letter": "औ", "translit": "au", "sounds": "the ou in 'ought'" }
+  ],
+  "groups": [
+    {
+      "id": "kanthya",
+      "sanskritName": "कण्ठ्य",
+      "englishName": "Throat",
+      "description": "Made at the very back, where the tongue meets the soft palate.",
+      "tip": "The ङ is the ng in 'sing'. It almost never starts a word — it turns up inside conjuncts like शङ्कर and गङ्गा.",
+      "letters": [
+        { "letter": "क", "translit": "ka", "sounds": "k in 'skip' — no puff of air" },
+        { "letter": "ख", "translit": "kha", "sounds": "k in 'kite' — with a puff of air" },
+        { "letter": "ग", "translit": "ga", "sounds": "g in 'go'" },
+        { "letter": "घ", "translit": "gha", "sounds": "g with a puff of air behind it" },
+        { "letter": "ङ", "translit": "ṅa", "sounds": "ng in 'sing'" }
+      ]
+    },
+    {
+      "id": "talavya",
+      "sanskritName": "तालव्य",
+      "englishName": "Hard palate",
+      "description": "Made with the middle of the tongue against the roof of the mouth.",
+      "tip": "श is this row's sibilant — the sh of 'sheet', with the tongue further forward than the retroflex ष.",
+      "letters": [
+        { "letter": "च", "translit": "cha", "sounds": "ch in 'church'" },
+        { "letter": "छ", "translit": "chha", "sounds": "the same, with a puff of air" },
+        { "letter": "ज", "translit": "ja", "sounds": "j in 'jug'" },
+        { "letter": "झ", "translit": "jha", "sounds": "j with a puff of air" },
+        { "letter": "ञ", "translit": "ña", "sounds": "ny in 'canyon'" },
+        { "letter": "श", "translit": "śha", "sounds": "sh in 'sheet'" }
+      ]
+    },
+    {
+      "id": "murdhanya",
+      "sanskritName": "मूर्धन्य",
+      "englishName": "Retroflex",
+      "description": "The tongue curls back and its underside touches the ridge behind the teeth.",
+      "tip": "This whole row exists only to contrast with the dental row below it. English t and d sit roughly between the two, which is why English speakers hear no difference and Sanskrit hears a different word.",
+      "letters": [
+        { "letter": "ट", "translit": "ṭa", "sounds": "t with the tongue curled back", "mistake": "Not the same as त. कोटि (ten million) and कोति are not one word." },
+        { "letter": "ठ", "translit": "ṭha", "sounds": "the same, with a puff of air" },
+        { "letter": "ड", "translit": "ḍa", "sounds": "d with the tongue curled back" },
+        { "letter": "ढ", "translit": "ḍha", "sounds": "the same, with a puff of air" },
+        { "letter": "ण", "translit": "ṇa", "sounds": "n with the tongue curled back" },
+        { "letter": "ष", "translit": "ṣha", "sounds": "sh with the tongue curled back" }
+      ]
+    },
+    {
+      "id": "dantya",
+      "sanskritName": "दन्त्य",
+      "englishName": "Dental",
+      "description": "The tongue tip touches the back of the upper front teeth — further forward than any English t or d.",
+      "tip": "If you can feel your tongue on your teeth, it is dental. If you can feel it on the ridge behind them, you have said the retroflex instead.",
+      "letters": [
+        { "letter": "त", "translit": "ta", "sounds": "t with the tongue on the teeth" },
+        { "letter": "थ", "translit": "tha", "sounds": "the same, with a puff of air", "mistake": "Never the th of 'think'. That sound does not occur in Sanskrit." },
+        { "letter": "द", "translit": "da", "sounds": "d with the tongue on the teeth" },
+        { "letter": "ध", "translit": "dha", "sounds": "the same, with a puff of air", "mistake": "Not the th of 'this'." },
+        { "letter": "न", "translit": "na", "sounds": "n in 'not'" },
+        { "letter": "स", "translit": "sa", "sounds": "s in 'sun'" }
+      ]
+    },
+    {
+      "id": "oshthya",
+      "sanskritName": "ओष्ठ्य",
+      "englishName": "Lips",
+      "description": "Made with both lips.",
+      "letters": [
+        { "letter": "प", "translit": "pa", "sounds": "p in 'spin' — no puff of air" },
+        { "letter": "फ", "translit": "pha", "sounds": "p in 'pin' — with a puff of air", "mistake": "Not f. फल is 'phala', not 'fala'." },
+        { "letter": "ब", "translit": "ba", "sounds": "b in 'bat'" },
+        { "letter": "भ", "translit": "bha", "sounds": "b with a puff of air" },
+        { "letter": "म", "translit": "ma", "sounds": "m in 'man'" }
+      ]
+    },
+    {
+      "id": "antahstha",
+      "sanskritName": "अन्तःस्थ",
+      "englishName": "Semi-vowels and ह",
+      "description": "Sounds that sit between vowels and consonants, plus the breath ह.",
+      "tip": "व is closer to the v of 'vine' when it starts a word, and closer to a w inside a conjunct — स्वः is nearer 'swaha' than 'svaha'.",
+      "letters": [
+        { "letter": "य", "translit": "ya", "sounds": "y in 'yes'" },
+        { "letter": "र", "translit": "ra", "sounds": "a light tap of the tongue, as in Spanish 'pero'" },
+        { "letter": "ल", "translit": "la", "sounds": "l in 'let'" },
+        { "letter": "व", "translit": "va", "sounds": "between v and w" },
+        { "letter": "ह", "translit": "ha", "sounds": "h in 'hat', voiced from the chest" }
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "title": "Vowel length is not decoration",
+      "body": "A long vowel is held about twice as long as its short partner, and the difference distinguishes words rather than styles of speaking. Rushing आ into अ is the single most common way a verse stops meaning what it says.",
+      "example": "दिन · दीन",
+      "exampleTranslit": "dina (day) · dīna (wretched)"
+    },
+    {
+      "title": "Aspiration is a puff of air, not a heavier sound",
+      "body": "ख ग घ, थ ध, फ भ are not louder or longer versions of क ग, त द, प ब. They carry an audible breath after the consonant. Hold a palm in front of your mouth: on फ it should move, on प it should not.",
+      "example": "कर · खर",
+      "exampleTranslit": "kara (hand) · khara (harsh)"
+    },
+    {
+      "title": "The anusvara ं nasalises what follows",
+      "body": "It is not a fixed 'm'. It takes the nasal belonging to the sound after it — before a k-row consonant it is ङ, before a p-row consonant it is म. At the end of a line it settles as a hum.",
+      "example": "शान्तिं · वरेण्यं",
+      "exampleTranslit": "śhāntiṁ · vareṇyaṁ"
+    },
+    {
+      "title": "The visarga ः is a real breath",
+      "body": "A soft echo of the preceding vowel, breathed out — नमः ends closer to 'namaha' than to 'namah'. Dropping it entirely is the usual mistake; over-pronouncing it as a full syllable is the other one.",
+      "example": "नमः · दुःख",
+      "exampleTranslit": "namaḥ · duḥkha"
+    },
+    {
+      "title": "ज्ञ is not read as it is spelled",
+      "body": "The conjunct is ज् + ञ, but almost nobody says it that way. North Indian recitation reads it 'gya', the south reads it 'jña'. Both are accepted; pick one and stay with it.",
+      "example": "ज्ञान",
+      "exampleTranslit": "gyāna or jñāna"
+    },
+    {
+      "title": "A halanta ends the sound where it is written",
+      "body": "The small stroke under a consonant — as in प्रचोदयात् — removes the inherent 'a'. The word ends on the त, not on 'ta'. This is why the last syllable of so many verses sounds clipped.",
+      "example": "प्रचोदयात् · भवेत्",
+      "exampleTranslit": "prachodayāt · bhavet"
+    },
+    {
+      "title": "Read the written unit, then join",
+      "body": "Devanagari is written in aksharas — clusters that the eye takes in whole. Learning to see वि, तु, र्व as units rather than as strings of letters is most of what fluent reading is. The breakdown on each verse shows exactly these units.",
+      "example": "तत्सवितुर्वरेण्यं",
+      "exampleTranslit": "त · त्स · वि · तु · र्व · रे · ण्यं"
+    }
+  ]
+}

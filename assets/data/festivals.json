@@ -1,0 +1,683 @@
+[
+  {
+    "id": "makar_sankranti",
+    "title": "Makar Sankranti",
+    "sanskritTitle": "मकर संक्रान्ति",
+    "subtitle": "The sun turns north",
+    "description": "The one major festival fixed to the solar calendar rather than the moon. The sun enters Makara (Capricorn) and begins its northward journey, and the cold half of the year starts to loosen. It is kept as a day of light and open sky — kites, sesame and jaggery, a bath in flowing water, and a gift given to someone who needs it more than you do.",
+    "emoji": "🪁",
+    "order": 1,
+    "lunarRule": "Solar · the sun's entry into Makara",
+    "categoryId": "gayatri",
+    "greeting": "शुभ मकर संक्रान्ति",
+    "gradient": ["#B8860B", "#F2D06B"],
+    "durationDays": 1,
+    "dates": {
+      "2026": "2026-01-14",
+      "2027": "2027-01-14"
+    },
+    "observances": [
+      {
+        "title": "Face the sun at dawn",
+        "description": "Offer water to the rising sun and recite the Gayatri. The whole day is built around the sun turning, so the morning is its centre."
+      },
+      {
+        "title": "Til and gud",
+        "description": "Sesame and jaggery are shared with the words 'til-gud ghya, god god bola' — take this sweet, and speak sweetly."
+      },
+      {
+        "title": "Give something away",
+        "description": "Daan on Sankranti is traditionally food, warm cloth or grain. The point is that it reaches someone before the day ends."
+      }
+    ],
+    "contentIds": [
+      "gayatri_surya",
+      "gayatri_mantra",
+      "navagraha_aditya_hridayam",
+      "daily_karagre_vasate"
+    ]
+  },
+  {
+    "id": "vasant_panchami",
+    "title": "Vasant Panchami",
+    "sanskritTitle": "वसन्त पञ्चमी",
+    "subtitle": "Saraswati's day, and spring's first",
+    "description": "The fifth day of the bright fortnight of Magha, kept as the first day of spring and as the day of Saraswati — goddess of speech, learning and music. Children are traditionally taught to write their first letters on this morning. Yellow is worn everywhere, for the mustard fields that flower now.",
+    "emoji": "📖",
+    "order": 2,
+    "lunarRule": "Magha · Shukla Panchami",
+    "categoryId": "saraswati",
+    "greeting": "शुभ वसन्त पञ्चमी",
+    "gradient": ["#B8860B", "#F5DC7A"],
+    "durationDays": 1,
+    "dates": {
+      "2026": "2026-01-23",
+      "2027": "2027-02-11"
+    },
+    "observances": [
+      {
+        "title": "Vidyarambham",
+        "description": "A child's first letters are written today — traditionally in rice or on a slate, guided by an elder's hand."
+      },
+      {
+        "title": "Instruments and books at the altar",
+        "description": "Pens, books, tabla, veena and anything else you learn or make with are placed before Saraswati and left unused for the day."
+      },
+      {
+        "title": "Wear yellow",
+        "description": "The colour of the season's mustard flower, and of the light that is returning."
+      }
+    ],
+    "contentIds": [
+      "saraswati_vandana",
+      "saraswati_namastubhyam",
+      "saraswati_gayatri",
+      "daily_guru_brahma"
+    ]
+  },
+  {
+    "id": "maha_shivratri",
+    "title": "Mahashivratri",
+    "sanskritTitle": "महाशिवरात्रि",
+    "subtitle": "The great night of Shiva",
+    "description": "A night kept awake. Where most festivals are daylight and colour, Shivratri is dark, quiet and inward — fasting through the day, and four watches of the night marked by offerings of water and bilva leaves on the linga. It is the night Shiva is said to have drunk the poison that came out of the churning ocean, and held it in his throat rather than let it reach the world.",
+    "emoji": "🔱",
+    "order": 3,
+    "lunarRule": "Phalguna · Krishna Chaturdashi",
+    "categoryId": "shiva",
+    "greeting": "ॐ नमः शिवाय",
+    "gradient": ["#2E4A6B", "#6B93C0"],
+    "durationDays": 1,
+    "dates": {
+      "2026": "2026-02-15",
+      "2027": "2027-03-06"
+    },
+    "observances": [
+      {
+        "title": "Jagaran — stay awake",
+        "description": "The night is divided into four prahars, each with its own abhishek. Many keep only the first; the tradition is that whatever you keep, you keep honestly."
+      },
+      {
+        "title": "Abhishek with water and bilva",
+        "description": "Cool water, milk and bilva leaves over the linga. Nothing elaborate is asked for — this is the one festival with almost no requirement of wealth."
+      },
+      {
+        "title": "The Panchakshari",
+        "description": "Om Namah Shivaya, repeated. Five syllables are the whole liturgy of the night if you want them to be."
+      }
+    ],
+    "contentIds": [
+      "shiva_mahamrityunjaya",
+      "shiva_panchakshari",
+      "shiva_rudrashtakam",
+      "shiva_lingashtakam",
+      "shiva_bilvashtakam",
+      "shiva_tandava",
+      "shiva_gayatri"
+    ]
+  },
+  {
+    "id": "holi",
+    "title": "Holi",
+    "sanskritTitle": "होली",
+    "subtitle": "The bonfire, then the colour",
+    "description": "Two days. On the full-moon night of Phalguna a bonfire is lit — Holika Dahan, for the fire that burned the demoness and spared the boy Prahlada who would not stop saying the Name. The next morning is Dhulandi, when colour goes on everyone without regard for age, rank or how well you know each other. That levelling is the festival's actual content, not a side effect of it.",
+    "emoji": "🎨",
+    "order": 4,
+    "lunarRule": "Phalguna · Purnima, and the day after",
+    "categoryId": "krishna",
+    "greeting": "शुभ होली",
+    "gradient": ["#B03060", "#F0A0B8"],
+    "durationDays": 2,
+    "dates": {
+      "2026": "2026-03-03",
+      "2027": "2027-03-22"
+    },
+    "observances": [
+      {
+        "title": "Holika Dahan",
+        "description": "The bonfire on the first night. What no longer serves is named and put into it — the burning is meant to be literal about something."
+      },
+      {
+        "title": "Rang",
+        "description": "Colour the next morning, beginning with elders' feet and ending with whoever is still dry."
+      },
+      {
+        "title": "The Name that Prahlada kept",
+        "description": "The story under the fire is a boy who would not stop reciting through every threat. Reciting today is the older half of the festival."
+      }
+    ],
+    "contentIds": [
+      "krishna_madhurashtakam",
+      "krishna_mahamantra",
+      "krishna_achyutam_keshavam",
+      "vishnu_shantakaram",
+      "daily_asato_ma"
+    ]
+  },
+  {
+    "id": "gudi_padwa",
+    "title": "Gudi Padwa · Ugadi",
+    "sanskritTitle": "गुडी पाडवा · युगादि",
+    "subtitle": "The new year begins",
+    "description": "The first day of Chaitra, and the start of the traditional year across Maharashtra, Karnataka, Andhra and Telangana. A gudi — cloth, neem, sugar garland and a bright pot — is raised at the doorway. Chaitra Navratri also begins today and runs to Rama Navami, so the year opens with nine days already given to the Devi.",
+    "emoji": "🌾",
+    "order": 5,
+    "lunarRule": "Chaitra · Shukla Pratipada",
+    "categoryId": "devi_shakti",
+    "greeting": "नववर्षाभिनन्दन",
+    "gradient": ["#2E6B4F", "#8FCFA8"],
+    "durationDays": 1,
+    "dates": {
+      "2026": "2026-03-19",
+      "2027": "2027-04-07"
+    },
+    "observances": [
+      {
+        "title": "Raise the gudi",
+        "description": "At the door or window, facing the street, from sunrise until dusk — a flag for the household rather than for anyone watching."
+      },
+      {
+        "title": "Bevu-bella",
+        "description": "Neem and jaggery eaten together on the first morning: the year will hold both, and you agree to take it that way."
+      },
+      {
+        "title": "Read the panchang",
+        "description": "The year's almanac is read aloud at home — the oldest form of 'what is coming' there is."
+      }
+    ],
+    "contentIds": [
+      "devi_ya_devi_sarvabhuteshu",
+      "devi_sarva_mangala",
+      "daily_karagre_vasate",
+      "daily_sarve_bhavantu_sukhinah",
+      "ganesha_shuklambaradharam"
+    ]
+  },
+  {
+    "id": "rama_navami",
+    "title": "Rama Navami",
+    "sanskritTitle": "राम नवमी",
+    "subtitle": "The birth of Rama, at noon",
+    "description": "The ninth day of Chaitra's bright fortnight, and the last day of Chaitra Navratri. Rama is said to have been born at midday, so the observance peaks at noon rather than at dawn or midnight — households read the Ramayana through the morning and break the fast when the sun is highest.",
+    "emoji": "🏹",
+    "order": 6,
+    "lunarRule": "Chaitra · Shukla Navami",
+    "categoryId": "rama",
+    "greeting": "जय श्री राम",
+    "gradient": ["#2E6B4F", "#7CC49A"],
+    "durationDays": 1,
+    "dates": {
+      "2026": "2026-03-26",
+      "2027": "2027-04-15"
+    },
+    "observances": [
+      {
+        "title": "Read through the morning",
+        "description": "The Balakanda, or as much of the Ramayana as the household keeps, read aloud until noon."
+      },
+      {
+        "title": "Noon",
+        "description": "The birth moment. Aarti, the cradle rocked, and the fast broken."
+      },
+      {
+        "title": "Ram Raksha Stotra",
+        "description": "Recited today by households that keep it all year — the protective hymn that names Rama over every part of the body."
+      }
+    ],
+    "contentIds": [
+      "rama_shri_ram_stuti",
+      "rama_raksha_stotra",
+      "rama_shri_ram_jai_ram",
+      "rama_gayatri",
+      "daily_ram_skandam"
+    ]
+  },
+  {
+    "id": "hanuman_jayanti",
+    "title": "Hanuman Jayanti",
+    "sanskritTitle": "हनुमान जयन्ती",
+    "subtitle": "Strength in service",
+    "description": "The full moon of Chaitra, kept as Hanuman's birth. Temples open before dawn and the Chalisa is read straight through, often many times over. What is asked for is not power but the particular kind Hanuman has — enormous, and never once used for himself.",
+    "emoji": "🚩",
+    "order": 7,
+    "lunarRule": "Chaitra · Purnima",
+    "categoryId": "hanuman",
+    "greeting": "जय हनुमान",
+    "gradient": ["#B33A2B", "#EE8A4E"],
+    "durationDays": 1,
+    "dates": {
+      "2026": "2026-04-02",
+      "2027": "2027-04-21"
+    },
+    "observances": [
+      {
+        "title": "The Chalisa before sunrise",
+        "description": "Read at first light. Many keep a count — eleven, twenty-one, one hundred and eight — through the day."
+      },
+      {
+        "title": "Sindoor and oil",
+        "description": "Offered at the temple, for the story of Hanuman covering himself in it when he learned what it meant to Sita."
+      },
+      {
+        "title": "Feed someone",
+        "description": "Bhandara on this day is near-universal. Service, not ceremony, is the whole of what he is remembered for."
+      }
+    ],
+    "contentIds": [
+      "hanuman_chalisa",
+      "hanuman_sankat_mochan",
+      "hanuman_bajrang_baan",
+      "hanuman_manojavam",
+      "hanuman_gayatri"
+    ]
+  },
+  {
+    "id": "akshaya_tritiya",
+    "title": "Akshaya Tritiya",
+    "sanskritTitle": "अक्षय तृतीया",
+    "subtitle": "What is begun today does not diminish",
+    "description": "Akshaya means undiminishing. Anything started on this day — a venture, a practice, a gift — is said to keep growing rather than wear out, which is why it became the year's most auspicious day to begin. The older meaning is the plainer one: what you give away today is what does not run out.",
+    "emoji": "💛",
+    "order": 8,
+    "lunarRule": "Vaishakha · Shukla Tritiya",
+    "categoryId": "lakshmi",
+    "greeting": "शुभ अक्षय तृतीया",
+    "gradient": ["#B8860B", "#F2D06B"],
+    "durationDays": 1,
+    "dates": {
+      "2026": "2026-04-19",
+      "2027": "2027-05-08"
+    },
+    "observances": [
+      {
+        "title": "Begin something",
+        "description": "A new account, a new practice, the first line of a long piece of work. The day is for starting, not finishing."
+      },
+      {
+        "title": "Daan",
+        "description": "Water, fans, grain, footwear — the traditional gifts are all things that ease summer for someone walking."
+      },
+      {
+        "title": "Lakshmi and Kubera",
+        "description": "Invoked together, for the distinction the tradition insists on: wealth that circulates, not wealth that is held."
+      }
+    ],
+    "contentIds": [
+      "lakshmi_kanakadhara",
+      "lakshmi_shri_suktam",
+      "lakshmi_mahalakshmi_ashtakam",
+      "lakshmi_gayatri",
+      "vishnu_shantakaram"
+    ]
+  },
+  {
+    "id": "guru_purnima",
+    "title": "Guru Purnima",
+    "sanskritTitle": "गुरु पूर्णिमा",
+    "subtitle": "For whoever taught you",
+    "description": "The full moon of Ashadha, kept for Vyasa — who compiled the Vedas and wrote the Mahabharata — and through him for every teacher since. It is the one festival with no deity at its centre. What is honoured is the act of transmission itself: that someone took the trouble to hand something on to you.",
+    "emoji": "🙏",
+    "order": 9,
+    "lunarRule": "Ashadha · Purnima",
+    "categoryId": "daily_prayers",
+    "greeting": "गुरुर्ब्रह्मा गुरुर्विष्णुः",
+    "gradient": ["#6A5AA8", "#BFAEE8"],
+    "durationDays": 1,
+    "dates": {
+      "2026": "2026-07-29",
+      "2027": "2027-07-18"
+    },
+    "observances": [
+      {
+        "title": "Guru Brahma",
+        "description": "The verse that places the teacher alongside Brahma, Vishnu and Shiva — not above them, level with them."
+      },
+      {
+        "title": "Go and say so",
+        "description": "The observance is to actually tell a teacher. A message counts; the tradition cares that it is said, not how."
+      },
+      {
+        "title": "Vyasa Puja",
+        "description": "The seat of the teacher is honoured whether or not the teacher is living, and whether or not you ever met."
+      }
+    ],
+    "contentIds": [
+      "daily_guru_brahma",
+      "daily_twameva_mata",
+      "daily_om_sahana_vavatu",
+      "daily_asato_ma",
+      "saraswati_vandana"
+    ]
+  },
+  {
+    "id": "raksha_bandhan",
+    "title": "Raksha Bandhan",
+    "sanskritTitle": "रक्षा बन्धन",
+    "subtitle": "A thread, and what it promises",
+    "description": "On the full moon of Shravana a sister ties a rakhi on her brother's wrist and he undertakes to protect her. The thread has always been read more widely than that — tied to anyone whose safety you take on, and in some households tied by a priest, a friend, or a daughter to a father.",
+    "emoji": "🧵",
+    "order": 10,
+    "lunarRule": "Shravana · Purnima",
+    "categoryId": "rama",
+    "greeting": "शुभ रक्षाबन्धन",
+    "gradient": ["#B03060", "#F0A0B8"],
+    "durationDays": 1,
+    "dates": {
+      "2026": "2026-08-28",
+      "2027": "2027-08-17"
+    },
+    "observances": [
+      {
+        "title": "Tie the rakhi",
+        "description": "Right wrist, in the auspicious window, with a sweet given and something promised back."
+      },
+      {
+        "title": "Ram Raksha",
+        "description": "The protective stotra read on the day of a festival about protection — the two have been kept together for a long time."
+      },
+      {
+        "title": "For those who are far",
+        "description": "Rakhis have been posted for over a century. Distance was never considered to break it."
+      }
+    ],
+    "contentIds": [
+      "rama_raksha_stotra",
+      "hanuman_sankat_mochan",
+      "vishnu_shantakaram",
+      "daily_sarve_bhavantu_sukhinah"
+    ]
+  },
+  {
+    "id": "janmashtami",
+    "title": "Krishna Janmashtami",
+    "sanskritTitle": "कृष्ण जन्माष्टमी",
+    "subtitle": "Born at midnight, in a prison",
+    "description": "The eighth day of Bhadrapada's dark fortnight. Krishna is born at midnight in a cell, to parents in chains, and is carried out through a river that parts and guards that sleep. The fast runs until that midnight, which is when the conch sounds, the cradle is rocked, and the day turns.",
+    "emoji": "🦚",
+    "order": 11,
+    "lunarRule": "Bhadrapada · Krishna Ashtami",
+    "categoryId": "krishna",
+    "greeting": "जय श्री कृष्ण",
+    "gradient": ["#2F5E8C", "#63B3C9"],
+    "durationDays": 1,
+    "dates": {
+      "2026": "2026-09-04",
+      "2027": "2027-08-25"
+    },
+    "observances": [
+      {
+        "title": "Wait for midnight",
+        "description": "The fast is kept through the day and broken at the birth hour, not at sunset."
+      },
+      {
+        "title": "The cradle",
+        "description": "A jhula is set up and rocked at midnight. In many houses this is the children's whole memory of the festival."
+      },
+      {
+        "title": "Read the Gita",
+        "description": "The birth and the teaching are the same life. Chapter four, on why he comes at all, is the traditional reading."
+      }
+    ],
+    "contentIds": [
+      "krishna_mahamantra",
+      "krishna_madhurashtakam",
+      "krishna_vasudeva_sutam",
+      "krishna_achyutam_keshavam",
+      "krishna_gayatri",
+      "bg_4_7",
+      "bg_4_8",
+      "bg_9_22"
+    ]
+  },
+  {
+    "id": "ganesh_chaturthi",
+    "title": "Ganesh Chaturthi",
+    "sanskritTitle": "गणेश चतुर्थी",
+    "subtitle": "Ten days, and then the water",
+    "description": "Ganesha is installed at home and in the streets on the fourth day of Bhadrapada's bright fortnight, kept for ten days, and then carried to water and let go. The immersion is not an afterthought — a festival about beginnings ends by insisting that what you welcomed is returned. Everything made of clay dissolves; that is the design.",
+    "emoji": "🪔",
+    "order": 12,
+    "lunarRule": "Bhadrapada · Shukla Chaturthi",
+    "categoryId": "ganesha",
+    "greeting": "गणपति बप्पा मोरया",
+    "gradient": ["#C2451F", "#F2A25C"],
+    "durationDays": 10,
+    "dates": {
+      "2026": "2026-09-14",
+      "2027": "2027-09-04"
+    },
+    "observances": [
+      {
+        "title": "Sthapana",
+        "description": "The murti is installed on the first morning with durva grass, modak and red flowers."
+      },
+      {
+        "title": "Aarti, twice daily",
+        "description": "Morning and evening for as many days as the household keeps — one and a half, five, seven, or the full ten."
+      },
+      {
+        "title": "Visarjan",
+        "description": "Carried to water on Anant Chaturdashi. Clay and natural colour, if you have any say in it — the river is downstream of the devotion."
+      }
+    ],
+    "contentIds": [
+      "ganesha_vakratunda",
+      "ganesha_sankata_nashana",
+      "ganesha_shuklambaradharam",
+      "ganesha_gayatri"
+    ]
+  },
+  {
+    "id": "navratri",
+    "title": "Sharad Navratri",
+    "sanskritTitle": "शरद नवरात्रि",
+    "subtitle": "Nine nights of the Devi",
+    "description": "Nine nights and nine forms — Shailaputri through Siddhidatri, one for each night, moving from the mountain's daughter to the giver of every attainment. The first three are given to Durga, the next three to Lakshmi, the last three to Saraswati: what destroys, what sustains, what illuminates, in that order and not another.",
+    "emoji": "🌺",
+    "order": 13,
+    "lunarRule": "Ashwin · Shukla Pratipada to Navami",
+    "categoryId": "devi_shakti",
+    "greeting": "जय माता दी",
+    "gradient": ["#8E2450", "#E0709A"],
+    "durationDays": 9,
+    "dates": {
+      "2026": "2026-10-11",
+      "2027": "2027-09-30"
+    },
+    "observances": [
+      {
+        "title": "Ghatasthapana",
+        "description": "The pot and the barley sown on the first morning. What comes up by the ninth day is read as the year's answer."
+      },
+      {
+        "title": "A form a night",
+        "description": "Each night has its own name, colour and verse. Keeping the order is most of the observance."
+      },
+      {
+        "title": "Garba and dandiya",
+        "description": "Danced in a circle around the lamp — the still centre is the point of the shape."
+      },
+      {
+        "title": "Kanya Pujan",
+        "description": "On the eighth or ninth day young girls are fed and honoured as the Devi herself."
+      }
+    ],
+    "contentIds": [
+      "devi_ya_devi_sarvabhuteshu",
+      "devi_mahishasura_mardini",
+      "devi_sarva_mangala",
+      "devi_durga_gayatri",
+      "devi_annapurna_stotram",
+      "lakshmi_mahalakshmi_ashtakam",
+      "saraswati_vandana"
+    ]
+  },
+  {
+    "id": "dussehra",
+    "title": "Dussehra · Vijayadashami",
+    "sanskritTitle": "दशहरा · विजयादशमी",
+    "subtitle": "The tenth day",
+    "description": "The day after Navratri, kept as two victories at once — Rama over Ravana in the north, the Devi over Mahishasura in the east. Effigies are burned at dusk. Tools, books and instruments are honoured in the morning, and it is considered the most auspicious day in the year to start anything you have been putting off.",
+    "emoji": "🏹",
+    "order": 14,
+    "lunarRule": "Ashwin · Shukla Dashami",
+    "categoryId": "rama",
+    "greeting": "शुभ विजयादशमी",
+    "gradient": ["#B33A2B", "#EE8A4E"],
+    "durationDays": 1,
+    "dates": {
+      "2026": "2026-10-20",
+      "2027": "2027-10-09"
+    },
+    "observances": [
+      {
+        "title": "Ayudha Puja",
+        "description": "Tools, vehicles, instruments and books are cleaned and honoured — whatever you actually work with."
+      },
+      {
+        "title": "Ravana Dahan",
+        "description": "The effigies burn at dusk. Ten heads, and the tradition is clear that they are not someone else's."
+      },
+      {
+        "title": "Shami and Aparajita",
+        "description": "Leaves exchanged as gold, from the day the Pandavas took their weapons back down from the tree."
+      }
+    ],
+    "contentIds": [
+      "rama_shri_ram_stuti",
+      "rama_raksha_stotra",
+      "devi_mahishasura_mardini",
+      "bg_4_7",
+      "bg_4_8",
+      "bg_2_47"
+    ]
+  },
+  {
+    "id": "diwali",
+    "title": "Diwali",
+    "sanskritTitle": "दीपावली",
+    "subtitle": "A row of lamps",
+    "description": "Five days, with the new-moon night at the centre — the darkest night of the year, answered with as much light as a household can make. Dhanteras, Naraka Chaturdashi, Lakshmi Puja, Govardhan and Bhai Dooj. The lamps are said to be for Rama returning to Ayodhya after fourteen years, and for Lakshmi, who is understood to enter a house that has been cleaned, lit and opened.",
+    "emoji": "🪔",
+    "order": 15,
+    "lunarRule": "Kartika · Amavasya, with the two days either side",
+    "categoryId": "lakshmi",
+    "greeting": "शुभ दीपावली",
+    "gradient": ["#B03060", "#F0B060"],
+    "durationDays": 5,
+    "dates": {
+      "2026": "2026-11-06",
+      "2027": "2027-10-27"
+    },
+    "observances": [
+      {
+        "title": "Clean, then light",
+        "description": "In that order, and the order is the whole instruction. Lakshmi is said to arrive at a house that was made ready before it was decorated."
+      },
+      {
+        "title": "Lakshmi Puja on Amavasya",
+        "description": "The third night, at the darkest moment of the lunar month. Ganesha is invoked first, as always."
+      },
+      {
+        "title": "Diyas at the threshold",
+        "description": "At least one lamp facing out, so light falls on the street as well as the room."
+      },
+      {
+        "title": "Bhai Dooj",
+        "description": "The fifth day closes the festival on the same note as Raksha Bandhan, between siblings."
+      }
+    ],
+    "contentIds": [
+      "lakshmi_mahalakshmi_ashtakam",
+      "lakshmi_shri_suktam",
+      "lakshmi_kanakadhara",
+      "ganesha_vakratunda",
+      "daily_asato_ma",
+      "rama_shri_ram_stuti"
+    ]
+  },
+  {
+    "id": "kartik_purnima",
+    "title": "Kartik Purnima",
+    "sanskritTitle": "कार्तिक पूर्णिमा",
+    "subtitle": "Dev Deepawali — the lamps of the gods",
+    "description": "The full moon of Kartika, fifteen days after Diwali, when the ghats at Varanasi are lit end to end and the festival of lamps is kept a second time — this one said to be the gods' own. It is also Tripurari Purnima, for Shiva's destruction of the three cities, and the birth day of Guru Nanak.",
+    "emoji": "🌕",
+    "order": 16,
+    "lunarRule": "Kartika · Purnima",
+    "categoryId": "shiva",
+    "greeting": "शुभ कार्तिक पूर्णिमा",
+    "gradient": ["#3A3A6B", "#8484BE"],
+    "durationDays": 1,
+    "dates": {
+      "2026": "2026-11-24",
+      "2027": "2027-11-13"
+    },
+    "observances": [
+      {
+        "title": "A lamp on water",
+        "description": "Set afloat at dusk on any river, tank or bowl. The gesture is the same whether the ghat is at Varanasi or a balcony."
+      },
+      {
+        "title": "Snan at dawn",
+        "description": "A bath in a river or at home before sunrise, with the full month of Kartika considered to end here."
+      },
+      {
+        "title": "Tripurari",
+        "description": "Shiva's three cities of pride, illusion and attachment — the day is named for their burning."
+      }
+    ],
+    "contentIds": [
+      "shiva_lingashtakam",
+      "shiva_panchakshari",
+      "vishnu_shantakaram",
+      "daily_brahmarpanam",
+      "daily_asato_ma"
+    ]
+  },
+  {
+    "id": "gita_jayanti",
+    "title": "Gita Jayanti",
+    "sanskritTitle": "गीता जयन्ती",
+    "subtitle": "The day the Gita was spoken",
+    "description": "Mokshada Ekadashi in Margashirsha, kept as the day Krishna spoke the Bhagavad Gita to Arjuna between two armies. Seven hundred verses, delivered to a man who had put down his bow and did not want to fight. It is read straight through today wherever there are enough people to take turns.",
+    "emoji": "🕉",
+    "order": 17,
+    "lunarRule": "Margashirsha · Shukla Ekadashi",
+    "categoryId": "bhagavad_gita",
+    "greeting": "श्रीमद्भगवद्गीता जयन्ती",
+    "gradient": ["#3D5A98", "#7B9BD4"],
+    "durationDays": 1,
+    "dates": {
+      "2026": "2026-12-20",
+      "2027": "2027-12-09"
+    },
+    "observances": [
+      {
+        "title": "Akhanda Patha",
+        "description": "The whole Gita read without a break, in turns. Eighteen chapters take most of a day."
+      },
+      {
+        "title": "One chapter, honestly",
+        "description": "The tradition is emphatic that a chapter read and understood outweighs eighteen read quickly."
+      },
+      {
+        "title": "Ekadashi fast",
+        "description": "Mokshada Ekadashi is kept as a fast day in its own right, independent of the Gita."
+      }
+    ],
+    "contentIds": [
+      "bg_2_47",
+      "bg_2_20",
+      "bg_4_7",
+      "bg_4_8",
+      "bg_18_66",
+      "bg_9_22",
+      "bg_2_62_63",
+      "bg_6_5",
+      "bg_2_13",
+      "bg_12_13_14"
+    ]
+  }
+]

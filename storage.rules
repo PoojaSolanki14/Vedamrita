@@ -1,0 +1,42 @@
+rules_version = '2';
+
+// Firebase Storage rules for Vedamrita.
+//
+// Storage holds two things: recitation audio and deity artwork. Both are
+// public read (the app streams them without auth) and admin-only write.
+service firebase.storage {
+  match /b/{bucket}/o {
+
+    function isAdmin() {
+      return request.auth != null && request.auth.token.admin == true;
+    }
+
+    // Recitation audio referenced by ContentModel.audioUrl.
+    // Delete is split out from create/update because `request.resource` is
+    // null on a delete: folded into one `write` rule with size and type
+    // checks, deleting an object fails for admins too.
+    match /audio/{allPaths=**} {
+      allow read: if true;
+      allow delete: if isAdmin();
+      allow create, update: if isAdmin()
+                            && request.resource.size < 50 * 1024 * 1024
+                            && request.resource.contentType.matches('audio/.*');
+    }
+
+    // Category and content artwork.
+    //
+    // Raster formats only. `image/.*` would admit SVG, which is a script-capable
+    // document served publicly from the bucket's domain.
+    match /images/{allPaths=**} {
+      allow read: if true;
+      allow delete: if isAdmin();
+      allow create, update: if isAdmin()
+                            && request.resource.size < 5 * 1024 * 1024
+                            && request.resource.contentType.matches('image/(png|jpeg|webp|gif)');
+    }
+
+    match /{allPaths=**} {
+      allow read, write: if false;
+    }
+  }
+}

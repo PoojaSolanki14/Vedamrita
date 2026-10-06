@@ -1,0 +1,110 @@
+[
+  {
+    "contentId": "ganesha_vakratunda",
+    "title": "Ganesha, Please Help",
+    "emoji": "🐘",
+    "simpleMeaning": "Ganesha has a curly trunk, a big body, and shines like millions of suns. We ask him to take away the bumps in our path so everything we start goes well.",
+    "whenToSay": "Before you begin something new — a school year, a test, a drawing, a journey.",
+    "line": "वक्रतुण्ड महाकाय",
+    "story": "Ganesha is asked first, before any other god, because he is the one who clears the way. That is why you hear this at the start of weddings, of school days, and of almost every prayer book.",
+    "ageFrom": 4
+  },
+  {
+    "contentId": "daily_twameva_mata",
+    "title": "You Are My Everything",
+    "emoji": "🤍",
+    "simpleMeaning": "You are my mother and my father. You are my family and my friend. You are what I know and what I have. You are everything to me.",
+    "whenToSay": "At the end of the day, or any time you want to say thank you.",
+    "story": "This little verse names every person a child depends on — and then says all of them are one. It is often the first shloka taught, because a child already knows what a mother and a friend are.",
+    "ageFrom": 4
+  },
+  {
+    "contentId": "daily_sarve_bhavantu_sukhinah",
+    "title": "May Everyone Be Happy",
+    "emoji": "🌍",
+    "simpleMeaning": "May everyone be happy. May everyone be healthy. May everyone see good things. May no one be sad.",
+    "whenToSay": "At the end of a prayer, or when you are thinking of someone who is unwell.",
+    "story": "Notice it does not say 'may I be happy'. It says everyone — people you know, people you have never met, and animals too.",
+    "ageFrom": 5
+  },
+  {
+    "contentId": "daily_karagre_vasate",
+    "title": "Good Morning Hands",
+    "emoji": "🌅",
+    "simpleMeaning": "Lakshmi lives at my fingertips, Saraswati in the middle of my hand, and Govinda at its base. So I look at my hands first thing in the morning.",
+    "whenToSay": "The moment you wake up, before your feet touch the floor.",
+    "story": "The idea is simple and lovely: whatever you are going to do today, you will do with these hands. So you greet them first.",
+    "ageFrom": 4
+  },
+  {
+    "contentId": "daily_asato_ma",
+    "title": "Lead Me To The Light",
+    "emoji": "🪔",
+    "simpleMeaning": "Take me from what is not real to what is real. Take me from the dark to the light. Take me from dying to living forever.",
+    "whenToSay": "When you are frightened, or when something feels confusing.",
+    "story": "It is one of the oldest prayers there is, and it asks for only one thing three times over — to be led somewhere better.",
+    "ageFrom": 6
+  },
+  {
+    "contentId": "gayatri_mantra",
+    "title": "The Sun Prayer",
+    "emoji": "☀️",
+    "simpleMeaning": "We think about the beautiful light of the sun, which makes everything grow. May that light make our minds bright too.",
+    "whenToSay": "In the morning, facing the sun if you can see it.",
+    "story": "This is the most famous prayer in the Vedas. It does not ask for toys or food or luck — it asks for a clear mind, which is a very unusual thing to want.",
+    "ageFrom": 6
+  },
+  {
+    "contentId": "daily_guru_brahma",
+    "title": "Thank You, Teacher",
+    "emoji": "📖",
+    "simpleMeaning": "My teacher is like Brahma who makes things, like Vishnu who looks after things, and like Shiva. My teacher is the biggest thing there is, and I say thank you.",
+    "whenToSay": "At the start of a lesson, or on Guru Purnima.",
+    "story": "A teacher is not only someone at school. Anyone who shows you something you did not know is your guru for that moment.",
+    "ageFrom": 6
+  },
+  {
+    "contentId": "hanuman_manojavam",
+    "title": "Brave As Hanuman",
+    "emoji": "🐒",
+    "simpleMeaning": "He is as fast as your thoughts and as strong as the wind. He is the cleverest of all, the son of the wind, the leader of the monkeys, and Rama's messenger. I go to him.",
+    "whenToSay": "When you need to be brave.",
+    "story": "Hanuman could do anything, but he kept forgetting how strong he was until someone reminded him. Children are often told this one when they are scared of the dark.",
+    "ageFrom": 5
+  },
+  {
+    "contentId": "ganesha_shuklambaradharam",
+    "title": "The Calm Face",
+    "emoji": "🤍",
+    "simpleMeaning": "He wears white clothes, he is everywhere, he is the colour of the moon, he has four arms, and his face is happy and calm. We think about him so that troubles go quiet.",
+    "whenToSay": "Before eating, or before you start your homework.",
+    "ageFrom": 5
+  },
+  {
+    "contentId": "daily_brahmarpanam",
+    "title": "Before We Eat",
+    "emoji": "🍚",
+    "simpleMeaning": "The food, the fire that cooked it, the one who eats it, and the one who gave it are all part of the same thing.",
+    "whenToSay": "Just before your first bite.",
+    "story": "It is a way of remembering that food does not appear by itself. Rain, soil, sun and several people you will never meet all had a hand in your lunch.",
+    "ageFrom": 6
+  },
+  {
+    "contentId": "saraswati_namastubhyam",
+    "title": "Saraswati, Help Me Learn",
+    "emoji": "🎵",
+    "simpleMeaning": "I bow to Saraswati, who gives us blessings and grants our wishes. I am starting to study now — please let it go well.",
+    "whenToSay": "Before you open a book or pick up an instrument.",
+    "story": "Saraswati holds a veena, not a weapon. She is the only one whose power is music and learning.",
+    "ageFrom": 5
+  },
+  {
+    "contentId": "rama_shri_ram_jai_ram",
+    "title": "Rama's Name",
+    "emoji": "🏹",
+    "simpleMeaning": "Victory to Rama, victory again to Rama. That is the whole thing — just his name, said kindly.",
+    "whenToSay": "Any time. Walking, waiting, falling asleep.",
+    "story": "This is the shortest prayer in the whole app, and possibly the most repeated one in India. You do not have to understand anything to say it.",
+    "ageFrom": 4
+  }
+]

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Mirrors AppColors in lib/core/theme/app_colors.dart. Duplicated rather
+         than shared because a widget is drawn by the launcher with no Flutter
+         engine running, so it cannot read the Dart palette. Keep the two in
+         step by hand; a drift here shows up as a widget that does not look
+         like the app it belongs to. -->
+    <color name="widget_background">#FFFFF8E7</color>
+    <color name="widget_surface">#FFFFFFFF</color>
+    <color name="widget_border">#FFEADFC6</color>
+    <color name="widget_text_primary">#FF1A1512</color>
+    <color name="widget_text_secondary">#FF6B6259</color>
+    <color name="widget_saffron">#FFFF9933</color>
+</resources>

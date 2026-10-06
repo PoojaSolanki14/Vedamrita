@@ -1,0 +1,140 @@
+[
+  {
+    "id": "daily_karagre_vasate",
+    "categoryId": "daily_prayers",
+    "title": "Karagre Vasate Lakshmi",
+    "subtitle": "Morning · The First Prayer on Waking",
+    "order": 1,
+    "isDaily": true,
+    "isPopular": true,
+    "isFeatured": true,
+    "tags": ["morning", "prabhat", "waking", "karadarshan", "subah"],
+    "translations": {
+      "sanskrit": "कराग्रे वसते लक्ष्मीः करमध्ये सरस्वती।\nकरमूले तु गोविन्दः प्रभाते करदर्शनम्॥",
+      "transliteration": "karāgre vasate lakṣhmīḥ kara-madhye sarasvatī |\nkara-mūle tu govindaḥ prabhāte kara-darśhanam ||",
+      "hindiMeaning": "हाथ के अग्रभाग में लक्ष्मी का वास है, मध्य में सरस्वती का, और मूल में गोविंद का। इसलिए प्रातःकाल अपने हाथों का दर्शन करना चाहिए।\n\nभाव: आँख खुलते ही सबसे पहले अपनी हथेलियाँ देखने की परंपरा है। इसका भाव सुंदर है — तुम्हारे परिश्रम (हाथ) में ही धन, विद्या और ईश्वर तीनों बसते हैं।",
+      "gujaratiMeaning": "હાથના અગ્રભાગમાં લક્ષ્મીનો વાસ છે, મધ્યમાં સરસ્વતીનો, અને મૂળમાં ગોવિંદનો. તેથી પ્રાતઃકાળે પોતાના હાથનું દર્શન કરવું જોઈએ.\n\nભાવાર્થ: આંખ ખૂલતાં જ સૌથી પહેલાં પોતાની હથેળીઓ જોવાની પરંપરા છે. તેનો ભાવ સુંદર છે — તમારા પરિશ્રમ (હાથ)માં જ ધન, વિદ્યા અને ઈશ્વર ત્રણેય વસે છે."
+    }
+  },
+  {
+    "id": "daily_samudra_vasane",
+    "categoryId": "daily_prayers",
+    "title": "Samudra Vasane Devi",
+    "subtitle": "Morning · Before Setting Foot on the Earth",
+    "order": 2,
+    "isDaily": true,
+    "tags": ["morning", "bhumi", "earth", "prithvi", "waking"],
+    "translations": {
+      "sanskrit": "समुद्रवसने देवि पर्वतस्तनमण्डले।\nविष्णुपत्नि नमस्तुभ्यं पादस्पर्शं क्षमस्व मे॥",
+      "transliteration": "samudra-vasane devi parvata-stana-maṇḍale |\nviṣhṇu-patni namas tubhyaṁ pāda-sparśhaṁ kṣhamasva me ||",
+      "hindiMeaning": "हे देवी! समुद्र आपका वस्त्र है और पर्वत आपके वक्षस्थल हैं। हे विष्णुपत्नी पृथ्वी! आपको नमस्कार। मेरे चरणों के स्पर्श के लिए मुझे क्षमा कीजिए।\n\nभाव: बिस्तर से उतरकर धरती पर पैर रखने से पहले यह श्लोक बोला जाता है। पृथ्वी को माता मानकर उससे क्षमा माँगना — यह भारतीय दृष्टि की सबसे कोमल अभिव्यक्तियों में से एक है।",
+      "gujaratiMeaning": "હે દેવી! સમુદ્ર આપનું વસ્ત્ર છે અને પર્વત આપનાં વક્ષસ્થળ છે. હે વિષ્ણુપત્ની પૃથ્વી! આપને નમસ્કાર. મારા ચરણોના સ્પર્શ માટે મને ક્ષમા કરો.\n\nભાવાર્થ: પથારીમાંથી ઊતરીને ધરતી પર પગ મૂકતાં પહેલાં આ શ્લોક બોલાય છે. પૃથ્વીને માતા માનીને તેની ક્ષમા માંગવી — આ ભારતીય દૃષ્ટિની સૌથી કોમળ અભિવ્યક્તિઓમાંની એક છે."
+    }
+  },
+  {
+    "id": "daily_brahmarpanam",
+    "categoryId": "daily_prayers",
+    "title": "Brahmarpanam Brahma Havih",
+    "subtitle": "Before Food · Bhagavad Gita 4.24",
+    "order": 3,
+    "isPopular": true,
+    "tags": ["food", "bhojan", "before eating", "gita", "annam"],
+    "translations": {
+      "sanskrit": "ब्रह्मार्पणं ब्रह्म हविः\nब्रह्माग्नौ ब्रह्मणा हुतम्।\nब्रह्मैव तेन गन्तव्यं\nब्रह्मकर्मसमाधिना॥\n\nअन्नपूर्णे सदापूर्णे शङ्करप्राणवल्लभे।\nज्ञानवैराग्यसिद्ध्यर्थं भिक्षां देहि च पार्वति॥",
+      "transliteration": "brahmārpaṇaṁ brahma haviḥ\nbrahmāgnau brahmaṇā hutam |\nbrahmaiva tena gantavyaṁ\nbrahma-karma-samādhinā ||",
+      "hindiMeaning": "अर्पण करने का साधन ब्रह्म है, हवि (भोजन) ब्रह्म है, ब्रह्मरूपी अग्नि में ब्रह्म द्वारा अर्पित किया गया है। जो व्यक्ति कर्म में ब्रह्म का ही दर्शन करता है, वह ब्रह्म को ही प्राप्त होता है।\n\nहे अन्नपूर्णा! हे सदा परिपूर्ण! हे शंकर की प्राणवल्लभा! ज्ञान और वैराग्य की सिद्धि के लिए, हे पार्वती, मुझे भिक्षा दीजिए।\n\nभाव: भोजन से पहले यह श्लोक बोलने का अर्थ है — भोजन केवल पेट भरना नहीं, बल्कि एक यज्ञ है। भोजन, खाने वाला और खिलाने वाली शक्ति — तीनों एक ही ब्रह्म हैं।",
+      "gujaratiMeaning": "અર્પણ કરવાનું સાધન બ્રહ્મ છે, હવિ (ભોજન) બ્રહ્મ છે, બ્રહ્મરૂપી અગ્નિમાં બ્રહ્મ દ્વારા અર્પણ કરાયું છે. જે વ્યક્તિ કર્મમાં બ્રહ્મનું જ દર્શન કરે છે, તે બ્રહ્મને જ પ્રાપ્ત થાય છે.\n\nહે અન્નપૂર્ણા! હે સદા પરિપૂર્ણ! હે શંકરની પ્રાણવલ્લભા! જ્ઞાન અને વૈરાગ્યની સિદ્ધિ માટે, હે પાર્વતી, મને ભિક્ષા આપો.\n\nભાવાર્થ: ભોજન પહેલાં આ શ્લોક બોલવાનો અર્થ છે — ભોજન કેવળ પેટ ભરવું નથી, પણ એક યજ્ઞ છે. ભોજન, ખાનાર અને ખવડાવનારી શક્તિ — ત્રણેય એક જ બ્રહ્મ છે."
+    }
+  },
+  {
+    "id": "daily_guru_brahma",
+    "categoryId": "daily_prayers",
+    "title": "Guru Brahma Guru Vishnu",
+    "subtitle": "Before Study · The Guru Vandana",
+    "order": 4,
+    "isPopular": true,
+    "tags": ["guru", "study", "teacher", "guru purnima", "vandana"],
+    "translations": {
+      "sanskrit": "गुरुर्ब्रह्मा गुरुर्विष्णुः गुरुर्देवो महेश्वरः।\nगुरुः साक्षात् परब्रह्म तस्मै श्रीगुरवे नमः॥\n\nअखण्डमण्डलाकारं व्याप्तं येन चराचरम्।\nतत्पदं दर्शितं येन तस्मै श्रीगुरवे नमः॥",
+      "transliteration": "gurur brahmā gurur viṣhṇuḥ gurur devo maheśhvaraḥ |\nguruḥ sākṣhāt para-brahma tasmai śhrī-gurave namaḥ ||",
+      "hindiMeaning": "गुरु ही ब्रह्मा हैं, गुरु ही विष्णु हैं, गुरु ही देव महेश्वर हैं। गुरु ही साक्षात् परब्रह्म हैं — उन श्रीगुरु को नमस्कार।\n\nजिसने अखंड मंडल के आकार वाले, चर-अचर में व्याप्त उस परम तत्त्व का दर्शन कराया — उन श्रीगुरु को नमस्कार।\n\nभाव: गुरु पूर्णिमा और विद्यारंभ के समय यह श्लोक बोला जाता है।",
+      "gujaratiMeaning": "ગુરુ જ બ્રહ્મા છે, ગુરુ જ વિષ્ણુ છે, ગુરુ જ દેવ મહેશ્વર છે. ગુરુ જ સાક્ષાત્ પરબ્રહ્મ છે — તે શ્રીગુરુને નમસ્કાર.\n\nજેમણે અખંડ મંડળના આકારવાળા, ચર-અચરમાં વ્યાપ્ત તે પરમ તત્ત્વનું દર્શન કરાવ્યું — તે શ્રીગુરુને નમસ્કાર.\n\nભાવાર્થ: ગુરુ પૂર્ણિમા અને વિદ્યારંભ સમયે આ શ્લોક બોલાય છે."
+    }
+  },
+  {
+    "id": "daily_ram_skandam",
+    "categoryId": "daily_prayers",
+    "title": "Ram Skandam Hanumantam",
+    "subtitle": "Before Sleep · For Untroubled Rest",
+    "order": 5,
+    "tags": ["night", "sleep", "shayan", "bad dreams", "evening"],
+    "translations": {
+      "sanskrit": "रामस्कन्दं हनूमन्तं वैनतेयं वृकोदरम्।\nशयने यः स्मरेन्नित्यं दुःस्वप्नस्तस्य नश्यति॥",
+      "transliteration": "rāma-skandaṁ hanūmantaṁ vainateyaṁ vṛikodaram |\nśhayane yaḥ smaren nityaṁ duḥsvapnas tasya naśhyati ||",
+      "hindiMeaning": "जो व्यक्ति सोते समय राम, कार्तिकेय, हनुमान, गरुड़ और भीम का नित्य स्मरण करता है, उसके दुःस्वप्न नष्ट हो जाते हैं।\n\nभाव: सोने से पहले पाँच निर्भय वीरों का स्मरण — यह मन को भय से खाली करके निद्रा में जाने की सरल विधि है।",
+      "gujaratiMeaning": "જે વ્યક્તિ સૂતી વખતે રામ, કાર્તિકેય, હનુમાન, ગરુડ અને ભીમનું નિત્ય સ્મરણ કરે છે, તેનાં દુઃસ્વપ્ન નષ્ટ થઈ જાય છે.\n\nભાવાર્થ: સૂતાં પહેલાં પાંચ નિર્ભય વીરોનું સ્મરણ — આ મનને ભયથી ખાલી કરીને નિદ્રામાં જવાની સરળ વિધિ છે."
+    }
+  },
+  {
+    "id": "daily_sarve_bhavantu_sukhinah",
+    "categoryId": "daily_prayers",
+    "title": "Sarve Bhavantu Sukhinah",
+    "subtitle": "Shanti Mantra · May All Beings Be Happy",
+    "order": 6,
+    "isDaily": true,
+    "isPopular": true,
+    "isFeatured": true,
+    "tags": ["shanti", "peace", "universal", "prayer", "closing", "famous"],
+    "translations": {
+      "sanskrit": "ॐ सर्वे भवन्तु सुखिनः\nसर्वे सन्तु निरामयाः।\nसर्वे भद्राणि पश्यन्तु\nमा कश्चिद्दुःखभाग्भवेत्॥\n\nॐ शान्तिः शान्तिः शान्तिः॥",
+      "transliteration": "oṁ sarve bhavantu sukhinaḥ\nsarve santu nirāmayāḥ |\nsarve bhadrāṇi paśhyantu\nmā kaśhchid duḥkha-bhāg bhavet ||\n\noṁ śhāntiḥ śhāntiḥ śhāntiḥ ||",
+      "hindiMeaning": "सब सुखी हों, सब निरोग हों, सब कल्याण देखें, और कोई भी दुःख का भागी न बने।\n\nॐ शांति, शांति, शांति।\n\nभाव: यह भारत की सबसे उदार प्रार्थना है। ध्यान दें — इसमें 'मैं' या 'मेरा' शब्द एक बार भी नहीं आता। तीन बार 'शांति' कहने का अर्थ है — आधिदैविक, आधिभौतिक और आध्यात्मिक — तीनों प्रकार के तापों की शांति।",
+      "gujaratiMeaning": "સૌ સુખી થાય, સૌ નિરોગ થાય, સૌ કલ્યાણ જુએ, અને કોઈ પણ દુઃખનું ભાગી ન બને.\n\nૐ શાંતિ, શાંતિ, શાંતિ.\n\nભાવાર્થ: આ ભારતની સૌથી ઉદાર પ્રાર્થના છે. ધ્યાન આપો — તેમાં 'હું' કે 'મારું' શબ્દ એક વાર પણ આવતો નથી. ત્રણ વાર 'શાંતિ' કહેવાનો અર્થ છે — આધિદૈવિક, આધિભૌતિક અને આધ્યાત્મિક — ત્રણેય પ્રકારના તાપોની શાંતિ."
+    }
+  },
+  {
+    "id": "daily_asato_ma",
+    "categoryId": "daily_prayers",
+    "title": "Asato Ma Sadgamaya",
+    "subtitle": "Brihadaranyaka Upanishad 1.3.28 · Lead Me to Truth",
+    "order": 7,
+    "isDaily": true,
+    "isPopular": true,
+    "tags": ["asato ma", "upanishad", "truth", "light", "pavamana", "famous"],
+    "translations": {
+      "sanskrit": "ॐ असतो मा सद्गमय।\nतमसो मा ज्योतिर्गमय।\nमृत्योर्मा अमृतं गमय॥\n\nॐ शान्तिः शान्तिः शान्तिः॥",
+      "transliteration": "oṁ asato mā sad gamaya |\ntamaso mā jyotir gamaya |\nmṛityor mā amṛitaṁ gamaya ||\n\noṁ śhāntiḥ śhāntiḥ śhāntiḥ ||",
+      "hindiMeaning": "मुझे असत् से सत् की ओर ले चलो। मुझे अंधकार से प्रकाश की ओर ले चलो। मुझे मृत्यु से अमरता की ओर ले चलो।\n\nॐ शांति, शांति, शांति।\n\nभाव: बृहदारण्यक उपनिषद् का यह मंत्र मानव-सभ्यता की सबसे पुरानी प्रार्थनाओं में से एक है। यहाँ कुछ माँगा नहीं जा रहा — केवल दिशा माँगी जा रही है।",
+      "gujaratiMeaning": "મને અસત્માંથી સત્ તરફ લઈ જાઓ. મને અંધકારમાંથી પ્રકાશ તરફ લઈ જાઓ. મને મૃત્યુમાંથી અમરતા તરફ લઈ જાઓ.\n\nૐ શાંતિ, શાંતિ, શાંતિ.\n\nભાવાર્થ: બૃહદારણ્યક ઉપનિષદનો આ મંત્ર માનવ-સભ્યતાની સૌથી જૂની પ્રાર્થનાઓમાંનો એક છે. અહીં કંઈ માંગવામાં આવતું નથી — કેવળ દિશા માંગવામાં આવે છે."
+    }
+  },
+  {
+    "id": "daily_om_sahana_vavatu",
+    "categoryId": "daily_prayers",
+    "title": "Om Saha Navavatu",
+    "subtitle": "Taittiriya Upanishad · The Teacher and Student's Prayer",
+    "order": 8,
+    "tags": ["saha navavatu", "upanishad", "study", "teacher", "shanti"],
+    "translations": {
+      "sanskrit": "ॐ सह नाववतु।\nसह नौ भुनक्तु।\nसह वीर्यं करवावहै।\nतेजस्वि नावधीतमस्तु\nमा विद्विषावहै॥\n\nॐ शान्तिः शान्तिः शान्तिः॥",
+      "transliteration": "oṁ saha nāv avatu |\nsaha nau bhunaktu |\nsaha vīryaṁ karavāvahai |\ntejasvi nāv adhītam astu\nmā vidviṣhāvahai ||",
+      "hindiMeaning": "ॐ, वह हम दोनों की रक्षा करे। वह हम दोनों का पोषण करे। हम दोनों मिलकर सामर्थ्य से कार्य करें। हमारा अध्ययन तेजस्वी हो। हम आपस में द्वेष न करें।\n\nॐ शांति, शांति, शांति।\n\nभाव: यह गुरु और शिष्य की सम्मिलित प्रार्थना है। ध्यान दें — हर वाक्य में 'हम दोनों' है, 'मैं' नहीं। और अंतिम पंक्ति सबसे मार्मिक है — 'हम आपस में द्वेष न करें।'",
+      "gujaratiMeaning": "ૐ, તે અમને બંનેની રક્ષા કરે. તે અમને બંનેનું પોષણ કરે. અમે બંને મળીને સામર્થ્યથી કાર્ય કરીએ. અમારું અધ્યયન તેજસ્વી થાય. અમે પરસ્પર દ્વેષ ન કરીએ.\n\nૐ શાંતિ, શાંતિ, શાંતિ.\n\nભાવાર્થ: આ ગુરુ અને શિષ્યની સંયુક્ત પ્રાર્થના છે. ધ્યાન આપો — દરેક વાક્યમાં 'અમે બંને' છે, 'હું' નહીં. અને છેલ્લી પંક્તિ સૌથી માર્મિક છે — 'અમે પરસ્પર દ્વેષ ન કરીએ.'"
+    }
+  },
+  {
+    "id": "daily_twameva_mata",
+    "categoryId": "daily_prayers",
+    "title": "Twameva Mata Cha Pita Twameva",
+    "subtitle": "The Prayer of Complete Refuge",
+    "order": 9,
+    "isPopular": true,
+    "tags": ["twameva", "refuge", "sharan", "aarti", "closing", "prarthana"],
+    "translations": {
+      "sanskrit": "त्वमेव माता च पिता त्वमेव\nत्वमेव बन्धुश्च सखा त्वमेव।\nत्वमेव विद्या द्रविणं त्वमेव\nत्वमेव सर्वं मम देवदेव॥",
+      "transliteration": "tvam eva mātā cha pitā tvam eva\ntvam eva bandhuśh cha sakhā tvam eva |\ntvam eva vidyā draviṇaṁ tvam eva\ntvam eva sarvaṁ mama deva-deva ||",
+      "hindiMeaning": "आप ही मेरी माता हैं और आप ही पिता। आप ही बंधु हैं और आप ही सखा। आप ही विद्या हैं और आप ही धन। हे देवों के देव! आप ही मेरा सर्वस्व हैं।\n\nभाव: आरती के अंत में यह श्लोक बोला जाता है। यह पूर्ण समर्पण की सबसे सरल और सबसे गहरी अभिव्यक्ति है।",
+      "gujaratiMeaning": "આપ જ મારી માતા છો અને આપ જ પિતા. આપ જ બંધુ છો અને આપ જ સખા. આપ જ વિદ્યા છો અને આપ જ ધન. હે દેવોના દેવ! આપ જ મારું સર્વસ્વ છો.\n\nભાવાર્થ: આરતીના અંતે આ શ્લોક બોલાય છે. તે પૂર્ણ સમર્પણની સૌથી સરળ અને સૌથી ઊંડી અભિવ્યક્તિ છે."
+    }
+  }
+]

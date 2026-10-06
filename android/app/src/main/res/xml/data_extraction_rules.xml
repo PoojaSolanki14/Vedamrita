@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Backup and device-transfer rules, Android 12 (API 31) and up.
+     Older versions read backup_rules.xml instead; keep the two in step.
+
+     Backup stays on: a guest's favourites, history and settings live only in
+     the Hive boxes, and turning backup off would lose them on every phone
+     change. What is excluded is what should not follow the user around:
+
+     * Firebase Auth's persisted session. Restoring it onto another device
+       would carry a live refresh token there without a sign-in. Signed-in
+       users sign in again and their data comes back from Firestore anyway.
+     * Downloaded recitation audio. It is re-downloadable, and Auto Backup
+       has a 25 MB quota — a few recitations would exceed it and the whole
+       backup, Hive data included, would silently stop being taken. -->
+<data-extraction-rules>
+    <cloud-backup>
+        <exclude domain="sharedpref" path="com.google.firebase.auth.api.Store.W0RFRkFVTFRd.xml"/>
+        <exclude domain="file" path="audio/"/>
+    </cloud-backup>
+    <device-transfer>
+        <exclude domain="sharedpref" path="com.google.firebase.auth.api.Store.W0RFRkFVTFRd.xml"/>
+        <exclude domain="file" path="audio/"/>
+    </device-transfer>
+</data-extraction-rules>

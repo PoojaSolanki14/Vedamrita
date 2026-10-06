@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Widget metadata.
+
+  updatePeriodMillis is deliberately 0. Android clamps any value under 30
+  minutes to 30 minutes anyway, and a periodic wake-up would achieve nothing
+  here: the widget renders text the app has already stored, and that text only
+  changes when the app runs. Letting the system poll a value that cannot have
+  changed is battery spent for no reason.
+
+  The app pushes an update instead — on launch, on resume, and when the day
+  rolls over. See WidgetService on the Dart side.
+-->
+<appwidget-provider xmlns:android="http://schemas.android.com/apk/res/android"
+    android:minWidth="180dp"
+    android:minHeight="110dp"
+    android:targetCellWidth="3"
+    android:targetCellHeight="2"
+    android:minResizeWidth="180dp"
+    android:minResizeHeight="110dp"
+    android:resizeMode="horizontal|vertical"
+    android:widgetCategory="home_screen"
+    android:initialLayout="@layout/widget_todays_shloka"
+    android:previewLayout="@layout/widget_todays_shloka"
+    android:description="@string/widget_description"
+    android:updatePeriodMillis="0" />

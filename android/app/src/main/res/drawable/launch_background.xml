@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  The window background shown between process start and Flutter's first frame.
+
+  It is the app's ivory rather than white so the handover to SplashScreen is
+  invisible: the Flutter splash paints the same colour, and a mismatch here
+  reads as a flash on every cold start.
+
+  This is the pre-v21 / light variant. See drawable-v21 for the themed one.
+-->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@color/launch_background" />
+    <item>
+        <bitmap
+            android:gravity="center"
+            android:src="@mipmap/launch_image" />
+    </item>
+</layer-list>

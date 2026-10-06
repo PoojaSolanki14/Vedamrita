@@ -1,0 +1,152 @@
+name: vedamrita
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.12.2
+
+dependencies:
+  audio_session: ^0.2.4
+  cached_network_image: ^3.4.1
+  cloud_firestore: ^6.7.1
+  connectivity_plus: ^7.3.1
+  firebase_analytics: ^12.4.5
+  firebase_auth: ^6.5.6
+  firebase_core: ^4.12.1
+  firebase_crashlytics: ^5.2.6
+  flutter:
+    sdk: flutter
+  flutter_animate: ^4.5.2
+  # Device coordinates for the Gujarati calendar. A tithi is evaluated at local
+  # sunrise, so the answer genuinely differs by where you are — this is not a
+  # nicety, it is the input the panchang is computed from.
+  geolocator: ^14.0.3
+  flutter_riverpod: 3.4.2
+  go_router: ^17.3.0
+  google_sign_in: ^7.2.0
+  hive_ce: ^2.19.3
+  hive_ce_flutter: ^2.3.4
+  intl: ^0.20.3
+  just_audio: ^0.10.6
+  package_info_plus: ^10.2.1
+  path_provider: ^2.1.6
+  share_plus: ^13.3.0
+  shimmer: ^3.0.0
+  url_launcher: ^6.3.2
+
+  characters: any
+  just_audio_background: ^0.0.1-beta.17
+  flutter_local_notifications: ^22.2.0
+  timezone: ^0.11.1
+  permission_handler: ^12.0.3
+  dio: ^5.11.0
+  home_widget: ^0.9.3
+  flutter_tts: ^4.2.5
+  youtube_player_iframe: ^6.0.2
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.14.4
+
+# App icon generation. Run after changing assets/icon/:
+#   dart run flutter_launcher_icons
+#
+# The adaptive foreground is a separately prepared file rather than the same
+# image: Android masks adaptive icons to a circle or squircle and reserves the
+# outer sixth of each edge as bleed, so artwork drawn to the frame edge loses
+# its extremities. `app_icon_foreground.png` is the mark inset into that safe
+# zone; `app_icon.png` is the full-bleed square for platforms that do not mask.
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/icon/app_icon.png"
+  # An image, not a flat colour. The mark is white, and on the ivory this
+  # used to be it was invisible on every Android 8+ launcher — the full-bleed
+  # icon looked fine in preview because it carries its own gradient, which is
+  # exactly why the bug survived a look.
+  adaptive_icon_background: "assets/icon/app_icon_background.png"
+  adaptive_icon_foreground: "assets/icon/app_icon_foreground.png"
+  remove_alpha_ios: true
+  web:
+    generate: true
+    image_path: "assets/icon/app_icon.png"
+    background_color: "#FFF8E7"
+    theme_color: "#FF9933"
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    # Bundled scripture. Ships inside the binary so a first launch with no
+    # network still has a complete, usable library.
+    - assets/data/
+    - assets/data/content/
+
+    # Deity artwork for the Library cards and reader headers. Partial by
+    # design — a category without a picture keeps its emoji over its gradient,
+    # so art can arrive one deity at a time. See AppColors.deityArt.
+    - assets/images/
+
+    # The complete-texts corpus. Flutter's asset globbing is one level deep —
+    # `assets/data/` does not reach `assets/data/scripture/index.json`, and
+    # `assets/data/scripture/` does not reach the chapter bodies inside each
+    # work. So every work directory is listed. A test asserts this list covers
+    # every work in the index, because the failure is invisible in debug (where
+    # the bundle is served off disk) and only shows up as an empty scripture
+    # library in a release build.
+    - assets/data/scripture/
+    - assets/data/scripture/bhagavad_gita/
+    - assets/data/scripture/isha_upanishad/
+
+  # Fonts are bundled rather than fetched.
+  #
+  # `google_fonts` was dropped in favour of declaring these directly, because
+  # the flag that disables its network fetching is a flag someone can flip back.
+  # Shipping the files makes a first launch in airplane mode render Devanagari
+  # correctly by construction rather than by configuration — which matters here
+  # more than in most apps, since a fallback face for Devanagari and Gujarati is
+  # not a slightly different look, it is unreadable or missing glyphs.
+  #
+  # Every weight the app actually asks for is present. A missing weight does not
+  # fail loudly; Flutter silently substitutes the nearest one, so the list below
+  # is checked by a test against the weights used in code.
+  fonts:
+    - family: CormorantGaramond
+      fonts:
+        - asset: assets/fonts/CormorantGaramond-600.ttf
+          weight: 600
+        - asset: assets/fonts/CormorantGaramond-700.ttf
+          weight: 700
+
+    - family: PlusJakartaSans
+      fonts:
+        - asset: assets/fonts/PlusJakartaSans-400.ttf
+          weight: 400
+        - asset: assets/fonts/PlusJakartaSans-400Italic.ttf
+          weight: 400
+          style: italic
+        - asset: assets/fonts/PlusJakartaSans-500.ttf
+          weight: 500
+        - asset: assets/fonts/PlusJakartaSans-600.ttf
+          weight: 600
+        - asset: assets/fonts/PlusJakartaSans-700.ttf
+          weight: 700
+        - asset: assets/fonts/PlusJakartaSans-800.ttf
+          weight: 800
+
+    - family: NotoSerifDevanagari
+      fonts:
+        - asset: assets/fonts/NotoSerifDevanagari-500.ttf
+          weight: 500
+
+    - family: NotoSansDevanagari
+      fonts:
+        - asset: assets/fonts/NotoSansDevanagari-400.ttf
+          weight: 400
+
+    - family: NotoSansGujarati
+      fonts:
+        - asset: assets/fonts/NotoSansGujarati-400.ttf
+          weight: 400

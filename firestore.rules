@@ -1,0 +1,308 @@
+rules_version = '2';
+
+// Firestore security rules for Vedamrita.
+//
+// Deploy with:  firebase deploy --only firestore:rules
+//
+// Threat model in one line: scripture is public and read-only to clients;
+// personal data is private to its owner and writable only by that owner.
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // -----------------------------------------------------------------
+    // Helpers
+    // -----------------------------------------------------------------
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isOwner(userId) {
+      return isSignedIn() && request.auth.uid == userId;
+    }
+
+    // Only the fields the client is ever allowed to send.
+    function hasOnly(fields) {
+      return request.resource.data.keys().hasOnly(fields);
+    }
+
+    function isString(value, maxLength) {
+      return value is string && value.size() <= maxLength;
+    }
+
+    // The one check that decides whether the public library is writable.
+    //
+    // The claim is set server-side with the Admin SDK and carried in the ID
+    // token. The in-app panel reads the same claim to decide what to show, but
+    // that is a convenience — this is the only thing standing between a
+    // modified client and every reader's scripture.
+    function isAdmin() {
+      return isSignedIn() && request.auth.token.admin == true;
+    }
+
+    // Optional field: absent, null, or a string within the cap.
+    function optionalString(data, field, maxLength) {
+      return !(field in data)
+             || data[field] == null
+             || isString(data[field], maxLength);
+    }
+
+    // A list, capped in count.
+    //
+    // Field validation on an admin-only collection is not about the admin. It
+    // is about what a stolen token or a bug in the panel can do before anyone
+    // notices, and the answer should be "write a wrong verse", not "fill the
+    // project with data you pay to store".
+    function isBoundedList(value, maxCount) {
+      return value is list && value.size() <= maxCount;
+    }
+
+    // -----------------------------------------------------------------
+    // Public content
+    //
+    // Readable by everyone, including signed-out users — the app's guest
+    // mode depends on it. Writable only from the Firebase console, the
+    // Admin SDK, or the in-app admin panel via the custom claim.
+    //
+    // Every write here is field-validated, which on an owner-only
+    // collection would be belt and braces and here is not: these documents
+    // are served to every device, and a malformed one is a broken screen
+    // for everyone rather than for one person.
+    //
+    // Note what is *not* validated: whether a Hindi meaning is present,
+    // whether a category id resolves, whether a festival date is real.
+    // Those are the panel's job — see ContentValidator. Rules can only
+    // check the shape of one document in isolation, and duplicating the
+    // corpus-wide checks here badly would be worse than not having them.
+    // -----------------------------------------------------------------
+
+    match /categories/{categoryId} {
+      allow read: if true;
+      allow delete: if isAdmin();
+      allow create, update: if isAdmin()
+                            && hasOnly(['title', 'subtitle', 'description', 'emoji',
+                                        'order', 'imageUrl', 'isFeatured', 'tags',
+                                        'updatedAt'])
+                            && isString(request.resource.data.title, 120)
+                            && isString(request.resource.data.subtitle, 300)
+                            && isString(request.resource.data.emoji, 16)
+                            && request.resource.data.order is int
+                            && optionalString(request.resource.data, 'description', 2000)
+                            && optionalString(request.resource.data, 'imageUrl', 1000)
+                            && (!('tags' in request.resource.data)
+                                || isBoundedList(request.resource.data.tags, 40));
+    }
+
+    match /content/{contentId} {
+      allow read: if true;
+      allow delete: if isAdmin();
+      allow create, update: if isAdmin()
+                            && hasOnly(['categoryId', 'title', 'subtitle',
+                                        'translations', 'order', 'audioUrl',
+                                        'thumbnail', 'tags', 'isFeatured',
+                                        'isPopular', 'isDaily', 'updatedAt',
+                                        'position', 'scriptureRef',
+                                        // Written by ContentModel.toJson for any
+                                        // non-Sanskrit source. Missing from this
+                                        // list, it made every such save — and any
+                                        // import batch containing one — fail.
+                                        'originalLanguage'])
+                            && isString(request.resource.data.categoryId, 128)
+                            && isString(request.resource.data.title, 300)
+                            && request.resource.data.order is int
+                            && request.resource.data.translations is map
+                            && request.resource.data.translations.keys().size() <= 10
+                            && optionalString(request.resource.data, 'originalLanguage', 16)
+                            && optionalString(request.resource.data, 'subtitle', 500)
+                            && optionalString(request.resource.data, 'audioUrl', 1000)
+                            && optionalString(request.resource.data, 'thumbnail', 1000)
+                            && optionalString(request.resource.data, 'scriptureRef', 128)
+                            && (!('tags' in request.resource.data)
+                                || isBoundedList(request.resource.data.tags, 40));
+    }
+
+    // Festivals.
+    //
+    // Added so the date table can be extended past its last authored year
+    // without an app release. Every festival here falls on a tithi, so the
+    // dates are transcribed from a panchang rather than computed — which is
+    // exactly why they have to be changeable server-side: the table is
+    // finite by construction and expires on a known schedule.
+    match /festivals/{festivalId} {
+      allow read: if true;
+      allow delete: if isAdmin();
+      allow create, update: if isAdmin()
+                            && hasOnly(['title', 'sanskritTitle', 'subtitle',
+                                        'description', 'emoji', 'order',
+                                        'lunarRule', 'dates', 'durationDays',
+                                        'categoryId', 'contentIds', 'observances',
+                                        'greeting', 'gradient', 'updatedAt'])
+                            && isString(request.resource.data.title, 120)
+                            && isString(request.resource.data.emoji, 16)
+                            && request.resource.data.order is int
+                            && request.resource.data.dates is map
+                            // One row per year. A century is far beyond any
+                            // plausible authored table and still bounded.
+                            && request.resource.data.dates.keys().size() <= 100
+                            && request.resource.data.durationDays is int
+                            && request.resource.data.durationDays >= 1
+                            && request.resource.data.durationDays <= 31
+                            && optionalString(request.resource.data, 'description', 4000)
+                            && optionalString(request.resource.data, 'lunarRule', 300)
+                            && optionalString(request.resource.data, 'categoryId', 128)
+                            && (!('contentIds' in request.resource.data)
+                                || isBoundedList(request.resource.data.contentIds, 200))
+                            && (!('observances' in request.resource.data)
+                                || isBoundedList(request.resource.data.observances, 30))
+                            && (!('gradient' in request.resource.data)
+                                || isBoundedList(request.resource.data.gradient, 8));
+    }
+
+    match /daily_shloka/{docId} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+
+    match /festival_content/{docId} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+
+    // -----------------------------------------------------------------
+    // Audit log
+    //
+    // Append-only, and that is the whole point: update and delete are
+    // denied to *everyone*, including admins. A log its own subject can
+    // rewrite answers no question worth asking. Correcting a bad entry is
+    // done by writing another one.
+    //
+    // Not readable by ordinary users either — it carries editor email
+    // addresses, which are nobody else's business.
+    // -----------------------------------------------------------------
+
+    match /admin_audit/{entryId} {
+      allow read: if isAdmin();
+      allow create: if isAdmin()
+                    && hasOnly(['action', 'collection', 'documentId', 'at',
+                                'actorUid', 'actorEmail', 'summary'])
+                    && isString(request.resource.data.collection, 64)
+                    && isString(request.resource.data.documentId, 128)
+                    && isString(request.resource.data.action, 32)
+                    && isString(request.resource.data.at, 40)
+                    // The actor is taken from the token rather than trusted
+                    // from the body, so an entry cannot be filed under
+                    // somebody else's name.
+                    && request.resource.data.actorUid == request.auth.uid
+                    && optionalString(request.resource.data, 'actorEmail', 320)
+                    && optionalString(request.resource.data, 'summary', 500);
+      allow update, delete: if false;
+    }
+
+    // -----------------------------------------------------------------
+    // Per-user private data
+    // -----------------------------------------------------------------
+
+    match /users/{userId} {
+      allow read: if isOwner(userId);
+      allow create, update: if isOwner(userId)
+                            && hasOnly(['displayName', 'email', 'photoUrl', 'createdAt',
+                                        'updatedAt', 'lastActiveAt', 'lastDeviceId',
+                                        'preferences', 'preferencesUpdatedAt'])
+                            // Account-level preferences only. The client sends a
+                            // small flat map of strings; a cap here is what stops
+                            // a modified client turning the profile document into
+                            // storage you pay for.
+                            && (!('preferences' in request.resource.data)
+                                || (request.resource.data.preferences is map
+                                    && request.resource.data.preferences.keys().size() <= 20));
+      allow delete: if isOwner(userId);
+
+      // Bookmarks.
+      //
+      // Field-level validation matters here even though only the owner can
+      // write: it stops a compromised or modified client from stuffing
+      // megabytes of arbitrary data into a document you pay to store.
+      match /bookmarks/{contentId} {
+        allow read, delete: if isOwner(userId);
+        allow create, update: if isOwner(userId)
+                              && hasOnly(['contentId', 'categoryId', 'title', 'subtitle', 'createdAt'])
+                              && isString(request.resource.data.contentId, 128)
+                              && isString(request.resource.data.categoryId, 128)
+                              && isString(request.resource.data.title, 300)
+                              && isString(request.resource.data.subtitle, 300)
+                              // The document id must match the content id it
+                              // claims to be, so one bookmark cannot shadow
+                              // another.
+                              && request.resource.data.contentId == contentId;
+      }
+
+      // Reading history.
+      match /reading_history/{contentId} {
+        allow read, delete: if isOwner(userId);
+        allow create, update: if isOwner(userId)
+                              && hasOnly(['contentId', 'categoryId', 'title', 'subtitle',
+                                          'lastReadAt', 'progress', 'secondsRead', 'openCount'])
+                              && isString(request.resource.data.contentId, 128)
+                              && request.resource.data.contentId == contentId
+                              && request.resource.data.progress is number
+                              && request.resource.data.progress >= 0
+                              && request.resource.data.progress <= 1
+                              && request.resource.data.secondsRead is int
+                              && request.resource.data.secondsRead >= 0
+                              // A day of continuous reading is already
+                              // implausible; anything beyond it is a bug or an
+                              // attempt to game the statistics.
+                              && request.resource.data.secondsRead <= 86400
+                              && request.resource.data.openCount is int
+                              && request.resource.data.openCount >= 0;
+      }
+
+      // Per-day reading activity.
+      //
+      // One entry per device rather than a single total, so two devices used on
+      // the same day add up instead of overwriting each other. The device keys
+      // are opaque locally-generated ids, never hardware identifiers.
+      match /activity/{dateKey} {
+        allow read, delete: if isOwner(userId);
+        allow create, update: if isOwner(userId)
+                              && hasOnly(['devices', 'updatedAt'])
+                              && request.resource.data.devices is map
+                              // A person does not read on fifty devices. This is
+                              // the cap that stops the map growing without bound
+                              // if id generation ever goes wrong.
+                              && request.resource.data.devices.keys().size() <= 25;
+      }
+
+      // Scripture progress — one document per work, holding the set of verses
+      // read. Merged by union, so it only ever grows.
+      match /scripture_progress/{workId} {
+        allow read, delete: if isOwner(userId);
+        allow create, update: if isOwner(userId)
+                              && hasOnly(['verseIds', 'lastChapter', 'lastVerseId', 'updatedAt'])
+                              && request.resource.data.verseIds is list
+                              // The longest text the app will ever carry is the
+                              // Gita at 700 verses; the Vedas would be larger, so
+                              // this is deliberately generous rather than tight.
+                              && request.resource.data.verseIds.size() <= 20000
+                              && (!('lastVerseId' in request.resource.data)
+                                  || request.resource.data.lastVerseId == null
+                                  || isString(request.resource.data.lastVerseId, 128));
+      }
+
+      // Anything else under a user document is denied.
+      match /{document=**} {
+        allow read, write: if false;
+      }
+    }
+
+    // -----------------------------------------------------------------
+    // Default deny
+    //
+    // Any collection not named above is closed. New features must add an
+    // explicit rule rather than inheriting access by accident.
+    // -----------------------------------------------------------------
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

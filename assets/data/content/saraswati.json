@@ -1,0 +1,48 @@
+[
+  {
+    "id": "saraswati_vandana",
+    "categoryId": "saraswati",
+    "title": "Ya Kundendu Tushara Hara Dhavala",
+    "subtitle": "Saraswati Vandana · The Classic Invocation",
+    "order": 1,
+    "isDaily": true,
+    "isPopular": true,
+    "isFeatured": true,
+    "tags": ["vandana", "ya kundendu", "school", "prayer", "vasant panchami"],
+    "translations": {
+      "sanskrit": "या कुन्देन्दुतुषारहारधवला\nया शुभ्रवस्त्रावृता\nया वीणावरदण्डमण्डितकरा\nया श्वेतपद्मासना।\nया ब्रह्माच्युतशङ्करप्रभृतिभिः\nदेवैः सदा वन्दिता\nसा मां पातु सरस्वती भगवती\nनिःशेषजाड्यापहा॥",
+      "transliteration": "yā kundendu-tuṣhāra-hāra-dhavalā\nyā śhubhra-vastrāvṛitā\nyā vīṇā-vara-daṇḍa-maṇḍita-karā\nyā śhveta-padmāsanā |\nyā brahmāchyuta-śhaṅkara-prabhṛitibhiḥ\ndevaiḥ sadā vanditā\nsā māṁ pātu sarasvatī bhagavatī\nniḥśheṣha-jāḍyāpahā ||",
+      "hindiMeaning": "जो कुंद के फूल, चंद्रमा, हिम और मोतियों की माला के समान श्वेत हैं, जो शुभ्र वस्त्र धारण करती हैं, जिनके हाथ वीणा के सुंदर दंड से सुशोभित हैं, जो श्वेत कमल पर विराजमान हैं;\n\nजिनकी ब्रह्मा, विष्णु, शंकर आदि देवता सदा वंदना करते हैं — वे भगवती सरस्वती, जो समस्त जड़ता को दूर करती हैं, मेरी रक्षा करें।\n\nभाव: भारत के हज़ारों विद्यालयों में प्रार्थना-सभा इसी श्लोक से आरंभ होती है। 'जाड्य' का अर्थ है मंदबुद्धि — यहाँ प्रार्थना अज्ञान के अंधकार को हटाने की है।",
+      "gujaratiMeaning": "જે કુંદનાં ફૂલ, ચંદ્રમા, હિમ અને મોતીની માળા સમાન શ્વેત છે, જે શુભ્ર વસ્ત્ર ધારણ કરે છે, જેમના હાથ વીણાના સુંદર દંડથી શોભે છે, જે શ્વેત કમળ પર બિરાજમાન છે;\n\nજેમની બ્રહ્મા, વિષ્ણુ, શંકર આદિ દેવતાઓ સદા વંદના કરે છે — તે ભગવતી સરસ્વતી, જે સમસ્ત જડતાને દૂર કરે છે, મારી રક્ષા કરે.\n\nભાવાર્થ: ભારતની હજારો શાળાઓમાં પ્રાર્થના-સભા આ જ શ્લોકથી શરૂ થાય છે. 'જાડ્ય'નો અર્થ છે મંદબુદ્ધિ — અહીં પ્રાર્થના અજ્ઞાનના અંધકારને દૂર કરવાની છે."
+    }
+  },
+  {
+    "id": "saraswati_namastubhyam",
+    "categoryId": "saraswati",
+    "title": "Saraswati Namastubhyam",
+    "subtitle": "The Student's Prayer Before Study",
+    "order": 2,
+    "isPopular": true,
+    "tags": ["study", "vidyarambh", "exam", "student", "learning"],
+    "translations": {
+      "sanskrit": "सरस्वति नमस्तुभ्यं वरदे कामरूपिणि।\nविद्यारम्भं करिष्यामि सिद्धिर्भवतु मे सदा॥",
+      "transliteration": "sarasvati namas tubhyaṁ varade kāma-rūpiṇi |\nvidyārambhaṁ kariṣhyāmi siddhir bhavatu me sadā ||",
+      "hindiMeaning": "हे सरस्वती! आपको नमस्कार। हे वर देने वाली, इच्छानुसार रूप धारण करने वाली देवी! मैं विद्या का आरंभ कर रहा हूँ — मुझे सदा सिद्धि प्राप्त हो।\n\nभाव: पढ़ाई शुरू करने से पहले, परीक्षा से पहले, या किसी नई विद्या के आरंभ में यह श्लोक बोला जाता है।",
+      "gujaratiMeaning": "હે સરસ્વતી! આપને નમસ્કાર. હે વર આપનારી, ઇચ્છાનુસાર રૂપ ધારણ કરનારી દેવી! હું વિદ્યાનો આરંભ કરી રહ્યો છું — મને સદા સિદ્ધિ પ્રાપ્ત થાય.\n\nભાવાર્થ: ભણવાનું શરૂ કરતાં પહેલાં, પરીક્ષા પહેલાં, કે કોઈ નવી વિદ્યાના આરંભે આ શ્લોક બોલાય છે."
+    }
+  },
+  {
+    "id": "saraswati_gayatri",
+    "categoryId": "saraswati",
+    "title": "Saraswati Gayatri Mantra",
+    "subtitle": "The Gayatri of Vagdevi",
+    "order": 3,
+    "tags": ["gayatri", "vagdevi", "brahma putri", "japa"],
+    "translations": {
+      "sanskrit": "ॐ सरस्वत्यै च विद्महे ब्रह्मपुत्र्यै च धीमहि।\nतन्नो देवी प्रचोदयात्॥",
+      "transliteration": "oṁ sarasvatyai cha vidmahe brahma-putryai cha dhīmahi |\ntan no devī prachodayāt ||",
+      "hindiMeaning": "हम सरस्वती को जानते हैं, ब्रह्मा की पुत्री का ध्यान करते हैं। वे देवी हमारी बुद्धि को प्रेरित करें।",
+      "gujaratiMeaning": "અમે સરસ્વતીને જાણીએ છીએ, બ્રહ્માની પુત્રીનું ધ્યાન કરીએ છીએ. તે દેવી અમારી બુદ્ધિને પ્રેરે."
+    }
+  }
+]

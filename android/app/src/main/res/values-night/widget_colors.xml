@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- The dark half of the same palette. A widget that ignores the system
+         theme is the one element on the home screen that looks wrong at night. -->
+    <color name="widget_background">#FF111111</color>
+    <color name="widget_surface">#FF1A1917</color>
+    <color name="widget_border">#FF332F2B</color>
+    <color name="widget_text_primary">#FFF5EFE4</color>
+    <color name="widget_text_secondary">#FFB0A79A</color>
+    <color name="widget_saffron">#FFFF9933</color>
+</resources>
