@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "728831411745",
+    "project_id": "vedamrita-app-2026",
+    "storage_bucket": "vedamrita-app-2026.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:728831411745:android:a1d8fb7e291c16d127c560",
+        "android_client_info": {
+          "package_name": "com.vedamrita.vedamrita"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "728831411745-7poesd9ohf3j6j6ru2ognod334g3hkgb.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.vedamrita.vedamrita",
+            "certificate_hash": "acd39ad759a9fa7d48587cf76b228457ed5df19b"
+          }
+        },
+        {
+          "client_id": "728831411745-ql3sqr6gcc01t83n3bd7l2s0mcm9rj82.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyANS2MyBWM0UJmw7KgnHQk3J8eKMYFjkPE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "728831411745-ql3sqr6gcc01t83n3bd7l2s0mcm9rj82.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
