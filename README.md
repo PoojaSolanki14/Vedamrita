@@ -15,6 +15,7 @@ Read, understand, search, bookmark and listen to Hindu mantras, shlokas and stot
 ![Offline](https://img.shields.io/badge/Works-offline-success)
 ![Platform](https://img.shields.io/badge/Platform-Android-3DDC84?logo=android&logoColor=white)
 ![Version](https://img.shields.io/badge/version-0.1.0-blue)
+![License](https://img.shields.io/badge/license-All%20rights%20reserved-red)
 
 ### [⬇️ Download the APK](apk/Vedamrita-v0.1.0.apk)
 
@@ -253,6 +254,14 @@ Make sure a Hindi voice is installed in your phone's **Text-to-speech** settings
 
 **How do I switch between Hindi and Gujarati?**
 Settings → meaning language. The app's menus follow the same choice.
+
+---
+
+## 📜 License
+
+**Copyright © 2026 Pooja Solanki. All rights reserved.**
+
+You are welcome to **view** this code and **install the app** for personal use. You may **not** copy, modify, reuse, publish, sell or submit this project (or any part of it) as your own without written permission. See [LICENSE](LICENSE) for the full terms.
 
 ---
 
