@@ -49,3 +49,7 @@ app.*.map.json
 /android/key.properties
 *.jks
 *.keystore
+
+# Build output and local notes
+/android/build/
+PROJECT_NOTES.md
